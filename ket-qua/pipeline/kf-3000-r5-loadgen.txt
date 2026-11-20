@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-3000-r5: 3,000 log/s trong 90 giay = 270,000 log
+    5s  da gui 14,987  ok 14,985  loi 0  bo qua 0  worker dang ban 2/400
+   10s  da gui 29,968  ok 29,967  loi 0  bo qua 0  worker dang ban 2/400
+   15s  da gui 44,975  ok 44,975  loi 0  bo qua 0  worker dang ban 1/400
+   20s  da gui 59,995  ok 59,992  loi 0  bo qua 0  worker dang ban 4/400
+   25s  da gui 74,989  ok 74,989  loi 0  bo qua 0  worker dang ban 0/400
+   30s  da gui 89,998  ok 89,998  loi 0  bo qua 0  worker dang ban 0/400
+   35s  da gui 104,978  ok 104,944  loi 0  bo qua 0  worker dang ban 35/400
+   40s  da gui 119,973  ok 119,973  loi 0  bo qua 0  worker dang ban 2/400
+   45s  da gui 134,980  ok 134,980  loi 0  bo qua 0  worker dang ban 0/400
+   50s  da gui 149,987  ok 149,985  loi 0  bo qua 0  worker dang ban 2/400
+   55s  da gui 164,963  ok 164,914  loi 0  bo qua 0  worker dang ban 50/400
+   60s  da gui 179,967  ok 179,967  loi 0  bo qua 0  worker dang ban 0/400
+   65s  da gui 194,462  ok 194,432  loi 0  bo qua 512  worker dang ban 32/400
+   70s  da gui 209,454  ok 209,454  loi 0  bo qua 512  worker dang ban 0/400
+   75s  da gui 224,456  ok 224,456  loi 0  bo qua 512  worker dang ban 1/400
+   80s  da gui 239,421  ok 239,421  loi 0  bo qua 576  worker dang ban 0/400
+   85s  da gui 254,392  ok 254,392  loi 0  bo qua 576  worker dang ban 1/400
+   90s  da gui 269,385  ok 269,385  loi 0  bo qua 576  worker dang ban 1/400
+
+===== TONG KET kf-3000-r5 =====
+Tai dat (offered load) : 3,000 log/s, thuc te ban 3,000 log/s
+Tong so log can gui    : 270,000
+Gui di / OK / loi      : 269,424 / 269,424 / 0
+Bo qua (qua tai phia gui): 576   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-3000-r5.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-3000-r5.properties

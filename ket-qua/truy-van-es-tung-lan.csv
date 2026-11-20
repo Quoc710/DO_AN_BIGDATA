@@ -1,0 +1,51 @@
+nhan,cau,lan,took_ms,client_ms,ket_qua
+elasticsearch,Q1 tim chu forbidden,1,2,47.47,80000
+elasticsearch,Q1 tim chu forbidden,2,2,47.89,80000
+elasticsearch,Q1 tim chu forbidden,3,2,48.84,80000
+elasticsearch,Q1 tim chu forbidden,4,2,47.83,80000
+elasticsearch,Q1 tim chu forbidden,5,3,48.84,80000
+elasticsearch,Q1 tim chu forbidden,6,2,47.08,80000
+elasticsearch,Q1 tim chu forbidden,7,2,47.37,80000
+elasticsearch,Q1 tim chu forbidden,8,2,48.48,80000
+elasticsearch,Q1 tim chu forbidden,9,1,47.66,80000
+elasticsearch,Q1 tim chu forbidden,10,1,47.83,80000
+elasticsearch,Q2 tim cum error state,1,34,79.20,1347500
+elasticsearch,Q2 tim cum error state,2,57,102.63,1347500
+elasticsearch,Q2 tim cum error state,3,2,3.48,1347500
+elasticsearch,Q2 tim cum error state,4,1,45.16,1347500
+elasticsearch,Q2 tim cum error state,5,1,47.46,1347500
+elasticsearch,Q2 tim cum error state,6,2,44.76,1347500
+elasticsearch,Q2 tim cum error state,7,1,47.10,1347500
+elasticsearch,Q2 tim cum error state,8,2,44.93,1347500
+elasticsearch,Q2 tim cum error state,9,1,47.29,1347500
+elasticsearch,Q2 tim cum error state,10,1,44.18,1347500
+elasticsearch,Q3 dem theo level,1,2,48.63,2
+elasticsearch,Q3 dem theo level,2,2,48.34,2
+elasticsearch,Q3 dem theo level,3,3,48.26,2
+elasticsearch,Q3 dem theo level,4,3,47.92,2
+elasticsearch,Q3 dem theo level,5,2,47.33,2
+elasticsearch,Q3 dem theo level,6,2,48.03,2
+elasticsearch,Q3 dem theo level,7,3,48.87,2
+elasticsearch,Q3 dem theo level,8,2,47.10,2
+elasticsearch,Q3 dem theo level,9,2,48.55,2
+elasticsearch,Q3 dem theo level,10,2,48.02,2
+elasticsearch,Q4 dem theo service 1 ngay,1,5,48.06,6
+elasticsearch,Q4 dem theo service 1 ngay,2,5,48.34,6
+elasticsearch,Q4 dem theo service 1 ngay,3,3,49.63,6
+elasticsearch,Q4 dem theo service 1 ngay,4,5,53.17,6
+elasticsearch,Q4 dem theo service 1 ngay,5,4,51.17,6
+elasticsearch,Q4 dem theo service 1 ngay,6,4,48.39,6
+elasticsearch,Q4 dem theo service 1 ngay,7,3,47.51,6
+elasticsearch,Q4 dem theo service 1 ngay,8,4,48.12,6
+elasticsearch,Q4 dem theo service 1 ngay,9,4,48.05,6
+elasticsearch,Q4 dem theo service 1 ngay,10,3,47.57,6
+elasticsearch,Q5 100 log error moi nhat,1,11,57.29,100
+elasticsearch,Q5 100 log error moi nhat,2,9,54.83,100
+elasticsearch,Q5 100 log error moi nhat,3,10,56.29,100
+elasticsearch,Q5 100 log error moi nhat,4,10,55.70,100
+elasticsearch,Q5 100 log error moi nhat,5,9,55.89,100
+elasticsearch,Q5 100 log error moi nhat,6,10,56.30,100
+elasticsearch,Q5 100 log error moi nhat,7,10,56.18,100
+elasticsearch,Q5 100 log error moi nhat,8,13,58.51,100
+elasticsearch,Q5 100 log error moi nhat,9,8,51.98,100
+elasticsearch,Q5 100 log error moi nhat,10,10,53.21,100

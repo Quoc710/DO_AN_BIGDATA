@@ -1,15 +1,25 @@
-# Môi trường benchmark Log Analytics (tối ưu máy 8GB RAM, WSL2 giới hạn 5GB, 4 CPU)
+# Môi trường benchmark Log Analytics
 #
-# Nguyên tắc: dùng giá trị mặc định cho mọi tham số, chỉ khác mặc định ở 3 chỗ
-# do máy chỉ có 8GB RAM (ghi rõ lý do vào báo cáo):
+# Máy đo chính thức (đo cả A và B): AMD Ryzen 5 7535HS (6 nhân, 12 luồng), RAM 31 GB, Docker Engine 28.5.1.
+# Tổng giới hạn của hệ thống B (Kafka 1 + Elasticsearch 1,5 + Spark 1 + 0,75 + 0,75 + app 1,5)
+#   = 6,5 CPU và khoảng 6,4 GB RAM, nên KHÔNG đo trên máy có Docker chỉ 4 CPU / 5 GB (container sẽ tranh nhau).
+# Hệ thống A dùng PostgreSQL 1 CPU / 512 MB + app 1,5 CPU / 768 MB.
+#
+# Nguyên tắc: dùng giá trị mặc định cho mọi tham số, chỉ khác mặc định ở các chỗ ghi rõ:
 #   1. Giới hạn CPU/RAM từng container (mem_limit, cpus bên dưới)
-#   2. WSL2 memory / processors = 5GB / 4  (cấu hình ở file %UserProfile%\.wslconfig, không nằm trong file này)
-#   3. Heap của Kafka = 512MB (KAFKA_HEAP_OPTS bên dưới)
+#   2. Heap của Kafka = 512MB (KAFKA_HEAP_OPTS bên dưới)
+#   3. Topic logs có 2 partition (khớp 2 Spark worker), Elasticsearch 1 shard / 0 replica (máy đơn)
+#
+# Khi đo hệ thống A, tắt các container của B (docker compose --profile streaming stop)
+# vì Spark vẫn hỏi Kafka mỗi giây và tốn CPU nền.
 #
 # Cách bật theo giai đoạn:
 #   docker compose up -d                       -> chỉ PostgreSQL (làm baseline)
 #   docker compose --profile streaming up -d   -> thêm Kafka, Elasticsearch, Spark, Redis
 #   docker compose --profile app up -d --build -> thêm container Spring Boot (khi đã có ./app/Dockerfile)
+#
+# Công cụ đo 1 click (chỉ cần Docker): CHAY-CONG-CU.bat (Windows) hoặc ./chay-cong-cu.sh (Mac/Linux),
+#   rồi mở http://localhost:8090. CPU/RAM bên dưới là mặc định; trang web đổi được lúc chạy.
 #
 # Lúc phát triển, bạn có thể chạy Spring Boot thẳng từ IDE và kết nối localhost.
 name: log-analytics
@@ -31,8 +41,8 @@ services:
     # shared_buffers = 128MB (bằng mặc định, ghi rõ để dễ tái lập)
     # max_connections không đặt -> mặc định 100
     command: ["postgres", "-c", "shared_buffers=128MB"]
-    mem_limit: 512m
-    cpus: 1.0
+    mem_limit: ${PG_MEM:-512m}
+    cpus: ${PG_CPUS:-1.0}
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U loguser -d logdb"]
       interval: 10s
@@ -59,13 +69,13 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
-      # Số partition mặc định cho topic tạo tự động = 1 (theo bảng tham số)
+      # Topic logs có 2 partition (1 partition cho mỗi Spark worker); setup_topic.ps1 tạo/kiểm tra topic
       KAFKA_NUM_PARTITIONS: 2
       # Khác mặc định (1GB): container chỉ có 1GB nên heap phải hạ xuống 512MB,
       # nếu không container bị hệ thống kill vì thiếu RAM
       KAFKA_HEAP_OPTS: "-Xms512m -Xmx512m"
-    mem_limit: 1g
-    cpus: 1.0
+    mem_limit: ${KAFKA_MEM:-1g}
+    cpus: ${KAFKA_CPUS:-1.0}
     healthcheck:
       test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 > /dev/null 2>&1"]
       interval: 15s
@@ -82,11 +92,11 @@ services:
       - discovery.type=single-node
       - xpack.security.enabled=false
       # Không đặt ES_JAVA_OPTS: để ES tự tính heap (~50% giới hạn RAM container)
-      # refresh_interval (1s) và số shard/replica (1/1) là mặc định, đặt khi tạo index
+      # refresh_interval = 1s (mặc định), 1 shard, 0 replica (máy đơn): đặt trong index template ở spark-jobs/setup_es.py
     ports:
       - "9200:9200"
-    mem_limit: 1200m
-    cpus: 1.5
+    mem_limit: ${ES_MEM:-1200m}
+    cpus: ${ES_CPUS:-1.5}
     ulimits:
       memlock:
         soft: -1
@@ -113,8 +123,10 @@ services:
       - "8081:8080"
     volumes:
       - ./spark-jobs:/opt/spark-jobs
-    mem_limit: 768m
-    cpus: 0.5
+    # Master chạy cả driver của job (deploy-mode client). Ban đầu 0,5 CPU / 768 MB: chạy thử 1.000 log/s
+    # driver đã dùng ~87% CPU và 742/768 MB RAM, dễ thành nghẽn giả hoặc bị tắt vì hết RAM -> tăng lên 1 CPU / 1,5 GB.
+    mem_limit: ${SPARK_MASTER_MEM:-1536m}
+    cpus: ${SPARK_MASTER_CPUS:-1.0}
     depends_on:
       kafka:
         condition: service_healthy
@@ -130,8 +142,8 @@ services:
     command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://spark-master:7077", "--cores", "1", "--memory", "640m", "--webui-port", "8081"]
     ports:
       - "8082:8081"
-    mem_limit: 1g
-    cpus: 0.75
+    mem_limit: ${SPARK_WORKER_MEM:-1g}
+    cpus: ${SPARK_WORKER_CPUS:-0.75}
     depends_on:
       spark-master:
         condition: service_started
@@ -145,17 +157,17 @@ services:
     command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://spark-master:7077", "--cores", "1", "--memory", "768m", "--webui-port", "8081"]
     ports:
       - "8083:8081"
-    mem_limit: 1g
-    cpus: 0.75
+    mem_limit: ${SPARK_WORKER_MEM:-1g}
+    cpus: ${SPARK_WORKER_CPUS:-0.75}
     depends_on:
       spark-master:
         condition: service_started
 
-  # ---------- Redis (cache, tuỳ chọn, không nằm trong bảng tham số) ----------
+  # ---------- Redis (không dùng trong phép đo; tách profile riêng để không tốn tài nguyên khi đo) ----------
   redis:
     image: redis:7-alpine
     container_name: la-redis
-    profiles: ["streaming"]
+    profiles: ["redis"]
     ports:
       - "6379:6379"
     mem_limit: 128m
@@ -181,11 +193,28 @@ services:
       SPRING_KAFKA_PRODUCER_ACKS: all
       PIPELINE_KAFKA_TOPIC: logs
       SPRING_ELASTICSEARCH_URIS: http://elasticsearch:9200
-    mem_limit: 768m
-    cpus: 1.5
+    mem_limit: ${APP_MEM:-768m}
+    cpus: ${APP_CPUS:-1.5}
     depends_on:
       postgres:
         condition: service_healthy
+
+  # ---------- Cong cu do 1 click: web http://localhost:8090 ----------
+  # Dieu khien cac container tren qua Docker socket (doi CPU/RAM, khoi dong lai, chay lenh),
+  # chay bo ban tai LoadGen.java ben trong, tinh so va ve bieu do. Ket qua ghi vao ./ket-qua-cong-cu
+  bench:
+    build:
+      context: .
+      dockerfile: bench/Dockerfile
+    container_name: la-bench
+    profiles: ["bench"]
+    ports:
+      - "8090:8090"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./ket-qua-cong-cu:/data
+    mem_limit: 3g
+    cpus: ${LOADGEN_CPUS:-3.0}
 
 volumes:
   pgdata:

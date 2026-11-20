@@ -1,3 +1,12 @@
+# Cách nhanh nhất: công cụ đo một click
+
+Chỉ cần Docker Desktop. Bấm đúp `CHAY-CONG-CU.bat` (Mac, Linux: `./chay-cong-cu.sh`), trình duyệt tự mở http://localhost:8090.
+Chọn Nhanh hoặc Đầy đủ, nhập CPU và RAM cho từng thành phần (mặc định đúng cấu hình trong báo cáo), bấm Bắt đầu.
+Công cụ tự đo A ghi từng dòng, A ghi theo lô, B (Kafka, Spark, Elasticsearch), truy vấn trên 5 triệu dòng và chạy dài trên bảng lớn,
+rồi xuất báo cáo có biểu đồ vào `ket-qua-cong-cu/<thời-gian>-<tên>/bao-cao.html`. Chi tiết: mục 21 của `bao-cao/bao-cao-final.docx`.
+
+Phần bên dưới là cách chạy tay của đợt đo đầu. Các script PowerShell của đợt đó nằm trong `dot-do-dau/` (xem `dot-do-dau/DOC-TRUOC.md`).
+
 # Baseline: Spring Boot -> PostgreSQL
 
 Giải nén bộ này vào thư mục repo DO_AN_BIGDATA, cạnh file docker-compose.
@@ -119,3 +128,31 @@ curl.exe http://localhost:8085/clock
 
 Nếu app không phản hồi, kiểm tra container `la-app`. Nếu Spark chưa `RUNNING` hoặc thiếu worker `ALIVE`, chưa bắn tải. Không dùng `local[*]`, vì chế độ đó không gửi tác vụ tới hai worker.
 
+
+### 5. Đo tự động đủ 6 mức tải x 5 lần (dùng cho báo cáo)
+
+Sau khi làm xong bước 1 tới 3 (dịch vụ healthy, topic, template, job Spark `RUNNING`, 2 worker `ALIVE`), ở thư mục gốc repo:
+
+```powershell
+# chạy thử 1 lần
+powershell -ExecutionPolicy Bypass -File .\dot-do-dau\chay-pipeline.ps1 -Rates "1000" -Repeats 1 -Tag thu
+# chạy chính thức (khoảng 2 giờ)
+powershell -ExecutionPolicy Bypass -File .\dot-do-dau\chay-pipeline.ps1
+```
+
+Mỗi lần: bắn 90 giây vào `/logs-kafka`, ghi CPU/RAM từng container mỗi 5 giây, chờ 60 giây cho pipeline xả hết rồi chạy `metrics_pipeline.py`, xóa index của lần đó, nghỉ 30 giây. Kết quả: `ket-qua/tong-hop-pipeline.csv` (số đo) và `ket-qua/pipeline/docker-stats-tong-hop.csv` (CPU trung bình từng container trong 60 giây đo, để tìm chỗ nghẽn).
+
+Đo trên máy có đủ tài nguyên: hệ thống B xin tổng cộng 6 CPU và khoảng 5,7 GB RAM. Redis không dùng khi đo (đã tách sang profile `redis`).
+
+### 6. Đo 5 câu truy vấn trên Elasticsearch
+
+```powershell
+docker stop la-spark-master la-spark-worker-1 la-spark-worker-2 la-kafka la-app   # để ES không bị tranh CPU
+powershell -ExecutionPolicy Bypass -File .\dot-do-dau\chay-truy-van-es.ps1
+```
+
+Nạp 5 triệu document giống bảng `log_q` của PostgreSQL (`q-nap.sql`), force merge, chạy 5 câu (match_phrase, terms, range, sort), mỗi câu 2 lần khởi động + 10 lần đo, `request_cache=false`, lấy trung vị `took`. Số kết quả phải khớp PostgreSQL: 80.000; 1.347.500; 2 nhóm; 6 nhóm; 100 dòng. Kết quả: `ket-qua/truy-van-es.csv`.
+
+### Đo lại hệ thống A trên cùng máy
+
+Tắt các container của B trước (`docker compose --profile streaming stop`), rồi chạy các script baseline trong `dot-do-dau/` như cũ. App giờ ở cổng 8085.

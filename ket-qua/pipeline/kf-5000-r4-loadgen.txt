@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 2 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-5000-r4: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 18,843  ok 18,443  loi 0  bo qua 5,834  worker dang ban 400/400
+   10s  da gui 42,125  ok 41,790  loi 0  bo qua 7,801  worker dang ban 335/400
+   15s  da gui 66,866  ok 66,466  loi 0  bo qua 8,117  worker dang ban 400/400
+   20s  da gui 89,358  ok 89,027  loi 0  bo qua 10,661  worker dang ban 331/400
+   25s  da gui 114,269  ok 114,191  loi 0  bo qua 10,661  worker dang ban 79/400
+   30s  da gui 138,973  ok 138,803  loi 0  bo qua 10,986  worker dang ban 170/400
+   35s  da gui 161,537  ok 161,137  loi 0  bo qua 13,245  worker dang ban 400/400
+   40s  da gui 186,288  ok 186,062  loi 0  bo qua 13,711  worker dang ban 226/400
+   45s  da gui 209,358  ok 208,958  loi 0  bo qua 15,582  worker dang ban 400/400
+   50s  da gui 232,125  ok 231,868  loi 0  bo qua 17,809  worker dang ban 257/400
+   55s  da gui 255,075  ok 254,731  loi 0  bo qua 19,926  worker dang ban 344/400
+   60s  da gui 279,616  ok 279,216  loi 0  bo qua 20,272  worker dang ban 400/400
+   65s  da gui 303,407  ok 303,226  loi 0  bo qua 21,644  worker dang ban 182/400
+   70s  da gui 327,313  ok 326,913  loi 0  bo qua 22,568  worker dang ban 400/400
+   75s  da gui 350,596  ok 350,519  loi 0  bo qua 24,351  worker dang ban 77/400
+   80s  da gui 374,560  ok 374,502  loi 0  bo qua 25,395  worker dang ban 58/400
+   85s  da gui 399,286  ok 399,095  loi 0  bo qua 25,678  worker dang ban 191/400
+   90s  da gui 424,306  ok 424,119  loi 0  bo qua 25,678  worker dang ban 187/400
+
+===== TONG KET kf-5000-r4 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 4,999 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 424,322 / 424,322 / 0
+Bo qua (qua tai phia gui): 25,678   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-5000-r4.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-5000-r4.properties

@@ -1,0 +1,11 @@
+.git
+ket-qua
+ket-qua-cong-cu
+bao-cao
+_cap-nhat
+app/target
+loadgen/accepted-*
+loadgen/failed-*
+loadgen/skipped-*
+loadgen/run-*
+**/*.docx

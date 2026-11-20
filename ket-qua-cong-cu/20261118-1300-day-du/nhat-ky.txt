@@ -1,0 +1,448 @@
+13:00:45 == Giai doan A: PostgreSQL (tat cac container cua B de khong tranh CPU)
+13:00:51   la-postgres: 1.0 CPU, 512 MB
+13:00:52   la-app: 1.5 CPU, 768 MB
+13:01:14 Lam nong 1 lan o 1.000 log/s (khong tinh vao ket qua)
+13:03:16 pg-1000-r1: 1000 log/s vao /logs
+13:04:48   mat 0.000%  throughput 1000.0  p50 0.8 ms  p99 1.6 ms
+13:05:18 pgb-1000-r1: 1000 log/s vao /logs-batch
+13:06:50   mat 0.000%  throughput 1000.0  p50 1.1 ms  p99 1.9 ms
+13:07:20 pg-1000-r2: 1000 log/s vao /logs
+13:08:52   mat 0.000%  throughput 1000.0  p50 0.8 ms  p99 1.5 ms
+13:09:22 pgb-1000-r2: 1000 log/s vao /logs-batch
+13:10:56   mat 0.000%  throughput 1000.0  p50 1.1 ms  p99 13.0 ms
+13:11:26 pg-1000-r3: 1000 log/s vao /logs
+13:12:58   mat 0.000%  throughput 1000.0  p50 1.2 ms  p99 1.8 ms
+13:13:28 pgb-1000-r3: 1000 log/s vao /logs-batch
+13:15:01   mat 0.000%  throughput 1000.0  p50 1.1 ms  p99 1.7 ms
+13:15:31 pg-1000-r4: 1000 log/s vao /logs
+13:17:03   mat 0.000%  throughput 1000.0  p50 1.1 ms  p99 430.5 ms
+13:17:33 pgb-1000-r4: 1000 log/s vao /logs-batch
+13:19:06   mat 0.000%  throughput 1000.0  p50 0.7 ms  p99 1.7 ms
+13:19:36 pg-1000-r5: 1000 log/s vao /logs
+13:21:08   mat 0.000%  throughput 1000.0  p50 0.9 ms  p99 1.6 ms
+13:21:38 pgb-1000-r5: 1000 log/s vao /logs-batch
+13:23:11   mat 0.000%  throughput 1000.0  p50 1.0 ms  p99 1.7 ms
+13:23:41 pg-2000-r1: 2000 log/s vao /logs
+13:25:15   mat 0.000%  throughput 2000.0  p50 1.0 ms  p99 1.8 ms
+13:25:45 pgb-2000-r1: 2000 log/s vao /logs-batch
+13:27:17   mat 0.000%  throughput 2000.0  p50 1.0 ms  p99 2.6 ms
+13:27:47 pg-2000-r2: 2000 log/s vao /logs
+13:29:20   mat 0.000%  throughput 2000.0  p50 0.9 ms  p99 2.5 ms
+13:29:50 pgb-2000-r2: 2000 log/s vao /logs-batch
+13:31:22   mat 0.000%  throughput 2000.0  p50 0.9 ms  p99 2.5 ms
+13:31:52 pg-2000-r3: 2000 log/s vao /logs
+13:33:25   mat 0.000%  throughput 2000.0  p50 0.9 ms  p99 3.7 ms
+13:33:55 pgb-2000-r3: 2000 log/s vao /logs-batch
+13:35:27   mat 0.000%  throughput 2000.0  p50 0.9 ms  p99 2.2 ms
+13:35:57 pg-2000-r4: 2000 log/s vao /logs
+13:37:30   mat 0.000%  throughput 2000.0  p50 0.9 ms  p99 1.8 ms
+13:38:00 pgb-2000-r4: 2000 log/s vao /logs-batch
+13:39:32   mat 0.000%  throughput 2000.0  p50 0.9 ms  p99 2.1 ms
+13:40:02 pg-2000-r5: 2000 log/s vao /logs
+13:41:36   mat 0.000%  throughput 2000.0  p50 0.9 ms  p99 1.9 ms
+13:42:06 pgb-2000-r5: 2000 log/s vao /logs-batch
+13:43:38   mat 0.000%  throughput 2000.0  p50 1.0 ms  p99 2.0 ms
+13:44:08 pg-3000-r1: 3000 log/s vao /logs
+13:45:42   mat 0.000%  throughput 3000.0  p50 1.0 ms  p99 80.6 ms
+13:46:12 pgb-3000-r1: 3000 log/s vao /logs-batch
+13:47:46   mat 0.000%  throughput 3000.0  p50 1.0 ms  p99 14.7 ms
+13:48:16 pg-3000-r2: 3000 log/s vao /logs
+13:49:49   mat 0.000%  throughput 3000.0  p50 0.9 ms  p99 4.0 ms
+13:50:19 pgb-3000-r2: 3000 log/s vao /logs-batch
+13:51:53   mat 0.071%  throughput 2997.9  p50 1.0 ms  p99 26.3 ms
+13:52:23 pg-3000-r3: 3000 log/s vao /logs
+13:53:57   mat 0.000%  throughput 3000.0  p50 0.9 ms  p99 3.3 ms
+13:54:27 pgb-3000-r3: 3000 log/s vao /logs-batch
+13:55:59   mat 0.000%  throughput 3000.0  p50 1.0 ms  p99 2.9 ms
+13:56:29 pg-3000-r4: 3000 log/s vao /logs
+13:58:03   mat 0.000%  throughput 3000.0  p50 0.9 ms  p99 3.4 ms
+13:58:33 pgb-3000-r4: 3000 log/s vao /logs-batch
+14:00:07   mat 0.029%  throughput 2998.7  p50 1.0 ms  p99 6.5 ms
+14:00:37 pg-3000-r5: 3000 log/s vao /logs
+14:02:11   mat 0.000%  throughput 3000.0  p50 0.9 ms  p99 8.4 ms
+14:02:41 pgb-3000-r5: 3000 log/s vao /logs-batch
+14:04:14   mat 0.000%  throughput 3000.0  p50 1.0 ms  p99 3.6 ms
+14:04:44 pg-3500-r1: 3500 log/s vao /logs
+14:06:18   mat 0.000%  throughput 3500.0  p50 1.0 ms  p99 81.2 ms
+14:06:48 pgb-3500-r1: 3500 log/s vao /logs-batch
+14:08:21   mat 0.000%  throughput 3500.0  p50 1.0 ms  p99 18.0 ms
+14:08:51 pg-3500-r2: 3500 log/s vao /logs
+14:10:25   mat 0.000%  throughput 3500.0  p50 1.0 ms  p99 102.5 ms
+14:10:55 pgb-3500-r2: 3500 log/s vao /logs-batch
+14:12:29   mat 0.000%  throughput 3500.0  p50 1.1 ms  p99 21.7 ms
+14:12:59 pg-3500-r3: 3500 log/s vao /logs
+14:14:33   mat 10.066%  throughput 3135.9  p50 70.0 ms  p99 360.1 ms
+14:15:03 pgb-3500-r3: 3500 log/s vao /logs-batch
+14:16:37   mat 0.000%  throughput 3500.0  p50 1.2 ms  p99 32.8 ms
+14:17:07 pg-3500-r4: 3500 log/s vao /logs
+14:18:41   mat 0.000%  throughput 3497.3  p50 1.0 ms  p99 122.8 ms
+14:19:11 pgb-3500-r4: 3500 log/s vao /logs-batch
+14:20:45   mat 0.000%  throughput 3500.0  p50 1.3 ms  p99 33.3 ms
+14:21:15 pg-3500-r5: 3500 log/s vao /logs
+14:22:49   mat 0.117%  throughput 3495.9  p50 1.1 ms  p99 152.2 ms
+14:23:19 pgb-3500-r5: 3500 log/s vao /logs-batch
+14:24:52   mat 0.000%  throughput 3500.3  p50 1.1 ms  p99 21.2 ms
+14:25:22 pg-4000-r1: 4000 log/s vao /logs
+14:26:56   mat 0.055%  throughput 4002.7  p50 1.2 ms  p99 152.1 ms
+14:27:26 pgb-4000-r1: 4000 log/s vao /logs-batch
+14:29:00   mat 0.000%  throughput 4000.1  p50 1.5 ms  p99 45.2 ms
+14:29:30 pg-4000-r2: 4000 log/s vao /logs
+14:31:05   mat 0.024%  throughput 3994.8  p50 1.1 ms  p99 132.2 ms
+14:31:36 pgb-4000-r2: 4000 log/s vao /logs-batch
+14:33:10   mat 0.000%  throughput 4000.2  p50 1.2 ms  p99 25.0 ms
+14:33:40 pg-4000-r3: 4000 log/s vao /logs
+14:35:14   mat 0.005%  throughput 3999.8  p50 1.1 ms  p99 115.8 ms
+14:35:44 pgb-4000-r3: 4000 log/s vao /logs-batch
+14:37:18   mat 0.000%  throughput 4000.0  p50 1.3 ms  p99 34.2 ms
+14:37:48 pg-4000-r4: 4000 log/s vao /logs
+14:39:22   mat 0.000%  throughput 3999.5  p50 1.1 ms  p99 122.3 ms
+14:39:52 pgb-4000-r4: 4000 log/s vao /logs-batch
+14:41:26   mat 0.000%  throughput 4000.0  p50 1.4 ms  p99 40.5 ms
+14:41:56 pg-4000-r5: 4000 log/s vao /logs
+14:43:30   mat 0.038%  throughput 3998.8  p50 1.2 ms  p99 154.6 ms
+14:44:00 pgb-4000-r5: 4000 log/s vao /logs-batch
+14:45:34   mat 0.000%  throughput 4000.0  p50 1.6 ms  p99 40.6 ms
+14:46:04 pg-5000-r1: 5000 log/s vao /logs
+14:47:38   mat 5.179%  throughput 4740.9  p50 81.7 ms  p99 203.9 ms
+14:48:08 pgb-5000-r1: 5000 log/s vao /logs-batch
+14:49:42   mat 0.074%  throughput 4996.3  p50 7.1 ms  p99 66.1 ms
+14:50:12 pg-5000-r2: 5000 log/s vao /logs
+14:51:46   mat 19.256%  throughput 4035.8  p50 91.8 ms  p99 268.3 ms
+14:52:16 pgb-5000-r2: 5000 log/s vao /logs-batch
+14:53:51   mat 0.000%  throughput 5002.7  p50 6.1 ms  p99 59.3 ms
+14:54:21 pg-5000-r3: 5000 log/s vao /logs
+14:55:55   mat 6.841%  throughput 4661.2  p50 83.9 ms  p99 208.7 ms
+14:56:25 pgb-5000-r3: 5000 log/s vao /logs-batch
+14:57:59   mat 0.000%  throughput 5000.0  p50 5.4 ms  p99 54.9 ms
+14:58:29 pg-5000-r4: 5000 log/s vao /logs
+15:00:04   mat 4.461%  throughput 4777.4  p50 83.0 ms  p99 200.6 ms
+15:00:34 pgb-5000-r4: 5000 log/s vao /logs-batch
+15:02:08   mat 0.000%  throughput 4999.9  p50 6.7 ms  p99 66.0 ms
+15:02:38 pg-5000-r5: 5000 log/s vao /logs
+15:04:12   mat 1.366%  throughput 4930.9  p50 68.6 ms  p99 188.0 ms
+15:04:42 pgb-5000-r5: 5000 log/s vao /logs-batch
+15:06:16   mat 0.000%  throughput 5000.1  p50 6.7 ms  p99 66.9 ms
+15:06:46 pg-6000-r1: 6000 log/s vao /logs
+15:08:20   mat 18.269%  throughput 4905.1  p50 82.5 ms  p99 196.0 ms
+15:08:50 pgb-6000-r1: 6000 log/s vao /logs-batch
+15:10:25   mat 0.663%  throughput 5960.1  p50 18.2 ms  p99 106.4 ms
+15:10:55 pg-6000-r2: 6000 log/s vao /logs
+15:12:29   mat 16.698%  throughput 4997.8  p50 82.0 ms  p99 191.2 ms
+15:12:59 pgb-6000-r2: 6000 log/s vao /logs-batch
+15:14:34   mat 0.400%  throughput 5983.8  p50 18.4 ms  p99 106.8 ms
+15:15:04 pg-6000-r3: 6000 log/s vao /logs
+15:16:38   mat 22.525%  throughput 4648.7  p50 83.6 ms  p99 215.4 ms
+15:17:08 pgb-6000-r3: 6000 log/s vao /logs-batch
+15:18:44   mat 1.873%  throughput 5884.1  p50 20.3 ms  p99 124.9 ms
+15:19:14 pg-6000-r4: 6000 log/s vao /logs
+15:20:48   mat 21.187%  throughput 4728.5  p50 84.2 ms  p99 204.7 ms
+15:21:18 pgb-6000-r4: 6000 log/s vao /logs-batch
+15:22:53   mat 1.059%  throughput 5939.4  p50 18.4 ms  p99 110.5 ms
+15:23:23 pg-6000-r5: 6000 log/s vao /logs
+15:24:57   mat 23.306%  throughput 4601.9  p50 83.9 ms  p99 219.1 ms
+15:25:27 pgb-6000-r5: 6000 log/s vao /logs-batch
+15:27:01   mat 1.253%  throughput 5924.2  p50 19.3 ms  p99 113.9 ms
+15:27:31 pg-7000-r1: 7000 log/s vao /logs
+15:29:05   mat 31.931%  throughput 4765.1  p50 83.1 ms  p99 203.2 ms
+15:29:35 pgb-7000-r1: 7000 log/s vao /logs-batch
+15:31:10   mat 11.400%  throughput 6198.5  p50 25.3 ms  p99 143.0 ms
+15:31:40 pg-7000-r2: 7000 log/s vao /logs
+15:33:14   mat 31.388%  throughput 4802.6  p50 83.5 ms  p99 201.3 ms
+15:33:44 pgb-7000-r2: 7000 log/s vao /logs-batch
+15:35:19   mat 8.551%  throughput 6401.7  p50 24.1 ms  p99 135.8 ms
+15:35:49 pg-7000-r3: 7000 log/s vao /logs
+15:37:23   mat 31.748%  throughput 4778.1  p50 83.5 ms  p99 199.8 ms
+15:37:53 pgb-7000-r3: 7000 log/s vao /logs-batch
+15:39:28   mat 9.269%  throughput 6349.3  p50 25.6 ms  p99 135.4 ms
+15:39:58 pg-7000-r4: 7000 log/s vao /logs
+15:41:32   mat 31.090%  throughput 4823.7  p50 83.5 ms  p99 198.5 ms
+15:42:02 pgb-7000-r4: 7000 log/s vao /logs-batch
+15:43:36   mat 7.493%  throughput 6472.9  p50 23.2 ms  p99 138.1 ms
+15:44:06 pg-7000-r5: 7000 log/s vao /logs
+15:45:40   mat 35.262%  throughput 4531.6  p50 85.8 ms  p99 221.6 ms
+15:46:10 pgb-7000-r5: 7000 log/s vao /logs-batch
+15:47:45   mat 9.876%  throughput 6309.5  p50 23.9 ms  p99 139.5 ms
+15:48:15 pg-8000-r1: 8000 log/s vao /logs
+15:49:49   mat 40.430%  throughput 4765.8  p50 83.6 ms  p99 204.4 ms
+15:50:19 pgb-8000-r1: 8000 log/s vao /logs-batch
+15:51:54   mat 23.549%  throughput 6113.9  p50 28.9 ms  p99 148.0 ms
+15:52:25 pg-8000-r2: 8000 log/s vao /logs
+15:53:59   mat 40.202%  throughput 4783.9  p50 84.1 ms  p99 200.0 ms
+15:54:29 pgb-8000-r2: 8000 log/s vao /logs-batch
+15:56:03   mat 19.304%  throughput 6458.8  p50 22.7 ms  p99 142.3 ms
+15:56:33 pg-8000-r3: 8000 log/s vao /logs
+15:58:07   mat 41.590%  throughput 4671.2  p50 84.6 ms  p99 208.7 ms
+15:58:37 pgb-8000-r3: 8000 log/s vao /logs-batch
+16:00:12   mat 21.335%  throughput 6296.4  p50 25.6 ms  p99 139.3 ms
+16:00:42 pg-8000-r4: 8000 log/s vao /logs
+16:02:16   mat 39.707%  throughput 4823.8  p50 83.7 ms  p99 198.0 ms
+16:02:46 pgb-8000-r4: 8000 log/s vao /logs-batch
+16:04:20   mat 20.580%  throughput 6353.2  p50 24.7 ms  p99 143.6 ms
+16:04:51 pg-8000-r5: 8000 log/s vao /logs
+16:06:25   mat 39.094%  throughput 4872.8  p50 83.4 ms  p99 196.0 ms
+16:06:55 pgb-8000-r5: 8000 log/s vao /logs-batch
+16:08:29   mat 22.762%  throughput 6179.0  p50 26.7 ms  p99 146.7 ms
+16:08:59 == Do 5 cau truy van tren PostgreSQL
+16:09:00   nap 10 x 500.000 dong
+16:09:51   chay 5 cau khi CHUA co chi muc
+16:12:46   tao chi muc
+16:13:39   chay 5 cau khi CO chi muc
+16:15:10 == Giai doan B: Kafka, Spark, Elasticsearch
+16:15:10   la-kafka: 1.0 CPU, 1024 MB
+16:15:10   la-elasticsearch: 1.5 CPU, 1200 MB
+16:15:10   la-spark-master: 1.0 CPU, 1536 MB
+16:15:10   la-spark-worker-1: 0.75 CPU, 1024 MB
+16:15:10   la-spark-worker-2: 0.75 CPU, 1024 MB
+16:15:11   la-app: 1.5 CPU, 768 MB
+16:15:55   topic logs 2 partition, ingest pipeline va index template da san sang
+16:15:55   bat job Spark (lan dau tai thu vien, co the mat vai phut)
+16:16:35 Lam nong 1 lan o 1.000 log/s (khong tinh vao ket qua)
+16:19:13 kf-1000-r1: 1000 log/s vao /logs-kafka
+16:20:47   cho pipeline xa het 60 giay roi tinh so do
+16:21:51   expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+16:21:51   saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+16:21:51   E2E stored_ts-sent_ts: n=60000, p50=687.0 ms, p95=1146.0 ms, p99=1264.0 ms, max=1676.0 ms
+16:22:21 kf-1000-r2: 1000 log/s vao /logs-kafka
+16:23:54   cho pipeline xa het 60 giay roi tinh so do
+16:24:57   expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+16:24:57   saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+16:24:57   E2E stored_ts-sent_ts: n=60000, p50=678.0 ms, p95=1129.0 ms, p99=1233.0 ms, max=1619.0 ms
+16:25:27 kf-1000-r3: 1000 log/s vao /logs-kafka
+16:27:00   cho pipeline xa het 60 giay roi tinh so do
+16:28:03   expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+16:28:03   saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+16:28:03   E2E stored_ts-sent_ts: n=60000, p50=649.0 ms, p95=1103.0 ms, p99=1179.0 ms, max=1617.0 ms
+16:28:33 kf-1000-r4: 1000 log/s vao /logs-kafka
+16:30:06   cho pipeline xa het 60 giay roi tinh so do
+16:31:09   expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+16:31:09   saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+16:31:09   E2E stored_ts-sent_ts: n=60000, p50=651.0 ms, p95=1107.0 ms, p99=1278.0 ms, max=1653.0 ms
+16:31:39 kf-1000-r5: 1000 log/s vao /logs-kafka
+16:33:12   cho pipeline xa het 60 giay roi tinh so do
+16:34:15   expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+16:34:15   saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+16:34:15   E2E stored_ts-sent_ts: n=60000, p50=639.0 ms, p95=1093.0 ms, p99=1180.0 ms, max=1601.0 ms
+16:34:45 kf-2000-r1: 2000 log/s vao /logs-kafka
+16:36:18   cho pipeline xa het 60 giay roi tinh so do
+16:37:22   expected=120000; saved_by_deadline=120000; throughput=2000.0 logs/s; total_loss=0.000%
+16:37:22   saved from HTTP-2xx IDs=120000; silent_loss=0/120000 (0.0000%)
+16:37:22   E2E stored_ts-sent_ts: n=120000, p50=692.0 ms, p95=1149.0 ms, p99=1250.0 ms, max=1634.0 ms
+16:37:52 kf-2000-r2: 2000 log/s vao /logs-kafka
+16:39:25   cho pipeline xa het 60 giay roi tinh so do
+16:40:30   expected=120000; saved_by_deadline=120000; throughput=2000.0 logs/s; total_loss=0.000%
+16:40:30   saved from HTTP-2xx IDs=120000; silent_loss=0/120000 (0.0000%)
+16:40:30   E2E stored_ts-sent_ts: n=120000, p50=679.0 ms, p95=1134.0 ms, p99=1225.0 ms, max=1637.0 ms
+16:41:00 kf-2000-r3: 2000 log/s vao /logs-kafka
+16:42:33   cho pipeline xa het 60 giay roi tinh so do
+16:43:37   expected=120000; saved_by_deadline=120000; throughput=2000.0 logs/s; total_loss=0.000%
+16:43:37   saved from HTTP-2xx IDs=120000; silent_loss=0/120000 (0.0000%)
+16:43:37   E2E stored_ts-sent_ts: n=120000, p50=677.0 ms, p95=1130.0 ms, p99=1227.0 ms, max=1674.0 ms
+16:44:07 kf-2000-r4: 2000 log/s vao /logs-kafka
+16:45:41   cho pipeline xa het 60 giay roi tinh so do
+16:46:45   expected=120000; saved_by_deadline=120000; throughput=2000.0 logs/s; total_loss=0.000%
+16:46:45   saved from HTTP-2xx IDs=120000; silent_loss=0/120000 (0.0000%)
+16:46:45   E2E stored_ts-sent_ts: n=120000, p50=681.0 ms, p95=1136.0 ms, p99=1216.0 ms, max=1613.0 ms
+16:47:15 kf-2000-r5: 2000 log/s vao /logs-kafka
+16:48:48   cho pipeline xa het 60 giay roi tinh so do
+16:49:53   expected=120000; saved_by_deadline=120000; throughput=2000.0 logs/s; total_loss=0.000%
+16:49:53   saved from HTTP-2xx IDs=120000; silent_loss=0/120000 (0.0000%)
+16:49:53   E2E stored_ts-sent_ts: n=120000, p50=688.0 ms, p95=1139.0 ms, p99=1230.0 ms, max=1661.0 ms
+16:50:23 kf-3000-r1: 3000 log/s vao /logs-kafka
+16:51:56   cho pipeline xa het 60 giay roi tinh so do
+16:53:02   expected=180000; saved_by_deadline=180000; throughput=3000.0 logs/s; total_loss=0.000%
+16:53:02   saved from HTTP-2xx IDs=180000; silent_loss=0/180000 (0.0000%)
+16:53:02   E2E stored_ts-sent_ts: n=180000, p50=765.0 ms, p95=1237.0 ms, p99=1379.0 ms, max=1782.0 ms
+16:53:32 kf-3000-r2: 3000 log/s vao /logs-kafka
+16:55:05   cho pipeline xa het 60 giay roi tinh so do
+16:56:11   expected=180000; saved_by_deadline=180000; throughput=3000.0 logs/s; total_loss=0.000%
+16:56:11   saved from HTTP-2xx IDs=180000; silent_loss=0/180000 (0.0000%)
+16:56:11   E2E stored_ts-sent_ts: n=180000, p50=754.5 ms, p95=1215.0 ms, p99=1363.0 ms, max=1737.0 ms
+16:56:41 kf-3000-r3: 3000 log/s vao /logs-kafka
+16:58:14   cho pipeline xa het 60 giay roi tinh so do
+16:59:20   expected=180000; saved_by_deadline=180000; throughput=3000.0 logs/s; total_loss=0.000%
+16:59:20   saved from HTTP-2xx IDs=180000; silent_loss=0/180000 (0.0000%)
+16:59:20   E2E stored_ts-sent_ts: n=180000, p50=738.0 ms, p95=1201.0 ms, p99=1394.0 ms, max=1788.0 ms
+16:59:50 kf-3000-r4: 3000 log/s vao /logs-kafka
+17:01:23   cho pipeline xa het 60 giay roi tinh so do
+17:02:29   expected=180000; saved_by_deadline=180000; throughput=3000.0 logs/s; total_loss=0.000%
+17:02:29   saved from HTTP-2xx IDs=180000; silent_loss=0/180000 (0.0000%)
+17:02:29   E2E stored_ts-sent_ts: n=180000, p50=711.0 ms, p95=1161.0 ms, p99=1250.0 ms, max=1671.0 ms
+17:02:59 kf-3000-r5: 3000 log/s vao /logs-kafka
+17:04:32   cho pipeline xa het 60 giay roi tinh so do
+17:05:38   expected=180000; saved_by_deadline=180000; throughput=3000.0 logs/s; total_loss=0.000%
+17:05:38   saved from HTTP-2xx IDs=180000; silent_loss=0/180000 (0.0000%)
+17:05:38   E2E stored_ts-sent_ts: n=180000, p50=720.0 ms, p95=1175.0 ms, p99=1265.0 ms, max=1735.0 ms
+17:06:08 kf-3500-r1: 3500 log/s vao /logs-kafka
+17:07:41   cho pipeline xa het 60 giay roi tinh so do
+17:08:48   expected=210000; saved_by_deadline=210000; throughput=3500.0 logs/s; total_loss=0.000%
+17:08:48   saved from HTTP-2xx IDs=210000; silent_loss=0/210000 (0.0000%)
+17:08:48   E2E stored_ts-sent_ts: n=210000, p50=744.0 ms, p95=1214.0 ms, p99=1591.0 ms, max=1922.0 ms
+17:09:18 kf-3500-r2: 3500 log/s vao /logs-kafka
+17:10:51   cho pipeline xa het 60 giay roi tinh so do
+17:11:58   expected=210000; saved_by_deadline=209807; throughput=3496.8 logs/s; total_loss=0.092%
+17:11:58   saved from HTTP-2xx IDs=209807; silent_loss=0/209807 (0.0000%)
+17:11:58   E2E stored_ts-sent_ts: n=209807, p50=786.0 ms, p95=1249.0 ms, p99=1361.0 ms, max=2514.0 ms
+17:12:28 kf-3500-r3: 3500 log/s vao /logs-kafka
+17:14:01   cho pipeline xa het 60 giay roi tinh so do
+17:15:08   expected=210000; saved_by_deadline=210000; throughput=3500.0 logs/s; total_loss=0.000%
+17:15:08   saved from HTTP-2xx IDs=210000; silent_loss=0/210000 (0.0000%)
+17:15:08   E2E stored_ts-sent_ts: n=210000, p50=742.0 ms, p95=1203.0 ms, p99=1324.0 ms, max=2210.0 ms
+17:15:38 kf-3500-r4: 3500 log/s vao /logs-kafka
+17:17:11   cho pipeline xa het 60 giay roi tinh so do
+17:18:18   expected=210000; saved_by_deadline=210000; throughput=3500.0 logs/s; total_loss=0.000%
+17:18:18   saved from HTTP-2xx IDs=210000; silent_loss=0/210000 (0.0000%)
+17:18:18   E2E stored_ts-sent_ts: n=210000, p50=755.0 ms, p95=1220.0 ms, p99=1342.0 ms, max=1651.0 ms
+17:18:48 kf-3500-r5: 3500 log/s vao /logs-kafka
+17:20:21   cho pipeline xa het 60 giay roi tinh so do
+17:21:27   expected=210000; saved_by_deadline=210000; throughput=3500.0 logs/s; total_loss=0.000%
+17:21:28   saved from HTTP-2xx IDs=210000; silent_loss=0/210000 (0.0000%)
+17:21:28   E2E stored_ts-sent_ts: n=210000, p50=740.0 ms, p95=1204.0 ms, p99=1337.0 ms, max=2032.0 ms
+17:21:58 kf-4000-r1: 4000 log/s vao /logs-kafka
+17:23:31   cho pipeline xa het 60 giay roi tinh so do
+17:24:38   expected=240000; saved_by_deadline=240000; throughput=4000.0 logs/s; total_loss=0.000%
+17:24:38   saved from HTTP-2xx IDs=240000; silent_loss=0/240000 (0.0000%)
+17:24:38   E2E stored_ts-sent_ts: n=240000, p50=737.0 ms, p95=1202.0 ms, p99=1311.0 ms, max=2252.0 ms
+17:25:08 kf-4000-r2: 4000 log/s vao /logs-kafka
+17:26:42   cho pipeline xa het 60 giay roi tinh so do
+17:27:49   expected=240000; saved_by_deadline=240000; throughput=4000.0 logs/s; total_loss=0.000%
+17:27:49   saved from HTTP-2xx IDs=240000; silent_loss=0/240000 (0.0000%)
+17:27:49   E2E stored_ts-sent_ts: n=240000, p50=760.0 ms, p95=1220.0 ms, p99=1321.0 ms, max=1836.0 ms
+17:28:19 kf-4000-r3: 4000 log/s vao /logs-kafka
+17:29:52   cho pipeline xa het 60 giay roi tinh so do
+17:30:59   expected=240000; saved_by_deadline=240000; throughput=4000.0 logs/s; total_loss=0.000%
+17:30:59   saved from HTTP-2xx IDs=240000; silent_loss=0/240000 (0.0000%)
+17:30:59   E2E stored_ts-sent_ts: n=240000, p50=756.0 ms, p95=1220.0 ms, p99=1331.0 ms, max=1663.0 ms
+17:31:29 kf-4000-r4: 4000 log/s vao /logs-kafka
+17:33:04   cho pipeline xa het 60 giay roi tinh so do
+17:34:10   expected=240000; saved_by_deadline=240000; throughput=4000.0 logs/s; total_loss=0.000%
+17:34:10   saved from HTTP-2xx IDs=240000; silent_loss=0/240000 (0.0000%)
+17:34:10   E2E stored_ts-sent_ts: n=240000, p50=743.0 ms, p95=1208.0 ms, p99=1326.0 ms, max=1724.0 ms
+17:34:40 kf-4000-r5: 4000 log/s vao /logs-kafka
+17:36:15   cho pipeline xa het 60 giay roi tinh so do
+17:37:21   expected=240000; saved_by_deadline=240000; throughput=4000.0 logs/s; total_loss=0.000%
+17:37:21   saved from HTTP-2xx IDs=240000; silent_loss=0/240000 (0.0000%)
+17:37:21   E2E stored_ts-sent_ts: n=240000, p50=741.0 ms, p95=1208.0 ms, p99=1343.0 ms, max=1823.0 ms
+17:37:51 kf-5000-r1: 5000 log/s vao /logs-kafka
+17:39:25   cho pipeline xa het 60 giay roi tinh so do
+17:40:34   expected=300000; saved_by_deadline=298749; throughput=4979.1 logs/s; total_loss=0.417%
+17:40:34   saved from HTTP-2xx IDs=298749; silent_loss=0/298749 (0.0000%)
+17:40:34   E2E stored_ts-sent_ts: n=298749, p50=807.0 ms, p95=1285.0 ms, p99=1407.0 ms, max=2190.0 ms
+17:41:04 kf-5000-r2: 5000 log/s vao /logs-kafka
+17:42:38   cho pipeline xa het 60 giay roi tinh so do
+17:43:46   expected=300000; saved_by_deadline=299140; throughput=4985.7 logs/s; total_loss=0.287%
+17:43:46   saved from HTTP-2xx IDs=299140; silent_loss=0/299140 (0.0000%)
+17:43:46   E2E stored_ts-sent_ts: n=299140, p50=802.0 ms, p95=1272.0 ms, p99=1396.0 ms, max=2200.0 ms
+17:44:16 kf-5000-r3: 5000 log/s vao /logs-kafka
+17:45:50   cho pipeline xa het 60 giay roi tinh so do
+17:46:59   expected=300000; saved_by_deadline=299355; throughput=4989.2 logs/s; total_loss=0.215%
+17:46:59   saved from HTTP-2xx IDs=299355; silent_loss=0/299355 (0.0000%)
+17:46:59   E2E stored_ts-sent_ts: n=299355, p50=823.0 ms, p95=1298.0 ms, p99=1413.0 ms, max=2232.0 ms
+17:47:29 kf-5000-r4: 5000 log/s vao /logs-kafka
+17:49:03   cho pipeline xa het 60 giay roi tinh so do
+17:50:11   expected=300000; saved_by_deadline=299291; throughput=4988.2 logs/s; total_loss=0.236%
+17:50:11   saved from HTTP-2xx IDs=299291; silent_loss=0/299291 (0.0000%)
+17:50:11   E2E stored_ts-sent_ts: n=299291, p50=833.0 ms, p95=1300.0 ms, p99=1421.0 ms, max=2322.0 ms
+17:50:41 kf-5000-r5: 5000 log/s vao /logs-kafka
+17:52:14   cho pipeline xa het 60 giay roi tinh so do
+17:53:24   expected=300000; saved_by_deadline=299114; throughput=4985.2 logs/s; total_loss=0.295%
+17:53:24   saved from HTTP-2xx IDs=299114; silent_loss=0/299114 (0.0000%)
+17:53:24   E2E stored_ts-sent_ts: n=299114, p50=798.0 ms, p95=1266.0 ms, p99=1394.0 ms, max=2313.0 ms
+17:53:54 kf-6000-r1: 6000 log/s vao /logs-kafka
+17:55:28   cho pipeline xa het 60 giay roi tinh so do
+17:56:38   expected=360000; saved_by_deadline=349044; throughput=5817.4 logs/s; total_loss=3.043%
+17:56:38   saved from HTTP-2xx IDs=349044; silent_loss=0/349044 (0.0000%)
+17:56:38   E2E stored_ts-sent_ts: n=349044, p50=827.0 ms, p95=1313.0 ms, p99=1505.0 ms, max=2073.0 ms
+17:57:08 kf-6000-r2: 6000 log/s vao /logs-kafka
+17:58:42   cho pipeline xa het 60 giay roi tinh so do
+17:59:52   expected=360000; saved_by_deadline=351148; throughput=5852.5 logs/s; total_loss=2.459%
+17:59:52   saved from HTTP-2xx IDs=351148; silent_loss=0/351148 (0.0000%)
+17:59:52   E2E stored_ts-sent_ts: n=351148, p50=808.0 ms, p95=1285.0 ms, p99=1410.0 ms, max=1721.0 ms
+18:00:22 kf-6000-r3: 6000 log/s vao /logs-kafka
+18:01:56   cho pipeline xa het 60 giay roi tinh so do
+18:03:05   expected=360000; saved_by_deadline=344552; throughput=5742.5 logs/s; total_loss=4.291%
+18:03:05   saved from HTTP-2xx IDs=344552; silent_loss=0/344552 (0.0000%)
+18:03:05   E2E stored_ts-sent_ts: n=344552, p50=820.0 ms, p95=1298.0 ms, p99=1428.5 ms, max=1772.0 ms
+18:03:35 kf-6000-r4: 6000 log/s vao /logs-kafka
+18:05:10   cho pipeline xa het 60 giay roi tinh so do
+18:06:19   expected=360000; saved_by_deadline=350106; throughput=5835.1 logs/s; total_loss=2.748%
+18:06:19   saved from HTTP-2xx IDs=350106; silent_loss=0/350106 (0.0000%)
+18:06:19   E2E stored_ts-sent_ts: n=350106, p50=808.0 ms, p95=1289.0 ms, p99=1419.0 ms, max=1821.0 ms
+18:06:49 kf-6000-r5: 6000 log/s vao /logs-kafka
+18:08:23   cho pipeline xa het 60 giay roi tinh so do
+18:09:33   expected=360000; saved_by_deadline=347165; throughput=5786.1 logs/s; total_loss=3.565%
+18:09:33   saved from HTTP-2xx IDs=347165; silent_loss=0/347165 (0.0000%)
+18:09:33   E2E stored_ts-sent_ts: n=347165, p50=810.0 ms, p95=1283.0 ms, p99=1389.0 ms, max=1658.0 ms
+18:10:03 kf-7000-r1: 7000 log/s vao /logs-kafka
+18:11:37   cho pipeline xa het 60 giay roi tinh so do
+18:12:48   expected=420000; saved_by_deadline=387112; throughput=6451.9 logs/s; total_loss=7.830%
+18:12:48   saved from HTTP-2xx IDs=387112; silent_loss=0/387112 (0.0000%)
+18:12:48   E2E stored_ts-sent_ts: n=387112, p50=810.0 ms, p95=1287.0 ms, p99=1399.0 ms, max=1757.0 ms
+18:13:18 kf-7000-r2: 7000 log/s vao /logs-kafka
+18:14:52   cho pipeline xa het 60 giay roi tinh so do
+18:16:03   expected=420000; saved_by_deadline=371457; throughput=6190.9 logs/s; total_loss=11.558%
+18:16:03   saved from HTTP-2xx IDs=371457; silent_loss=0/371457 (0.0000%)
+18:16:03   E2E stored_ts-sent_ts: n=371457, p50=841.0 ms, p95=1320.0 ms, p99=1484.0 ms, max=1932.0 ms
+18:16:33 kf-7000-r3: 7000 log/s vao /logs-kafka
+18:18:07   cho pipeline xa het 60 giay roi tinh so do
+18:19:18   expected=420000; saved_by_deadline=365350; throughput=6089.2 logs/s; total_loss=13.012%
+18:19:18   saved from HTTP-2xx IDs=365350; silent_loss=0/365350 (0.0000%)
+18:19:18   E2E stored_ts-sent_ts: n=365350, p50=842.0 ms, p95=1326.0 ms, p99=1475.0 ms, max=1985.0 ms
+18:19:48 kf-7000-r4: 7000 log/s vao /logs-kafka
+18:21:22   cho pipeline xa het 60 giay roi tinh so do
+18:22:33   expected=420000; saved_by_deadline=385267; throughput=6421.1 logs/s; total_loss=8.270%
+18:22:33   saved from HTTP-2xx IDs=385267; silent_loss=0/385267 (0.0000%)
+18:22:33   E2E stored_ts-sent_ts: n=385267, p50=833.0 ms, p95=1316.0 ms, p99=1455.0 ms, max=1794.0 ms
+18:23:03 kf-7000-r5: 7000 log/s vao /logs-kafka
+18:24:38   cho pipeline xa het 60 giay roi tinh so do
+18:25:49   expected=420000; saved_by_deadline=376745; throughput=6279.1 logs/s; total_loss=10.299%
+18:25:49   saved from HTTP-2xx IDs=376745; silent_loss=0/376745 (0.0000%)
+18:25:49   E2E stored_ts-sent_ts: n=376745, p50=840.0 ms, p95=1323.0 ms, p99=1453.0 ms, max=1909.0 ms
+18:26:19 kf-8000-r1: 8000 log/s vao /logs-kafka
+18:27:53   cho pipeline xa het 60 giay roi tinh so do
+18:29:03   expected=480000; saved_by_deadline=367855; throughput=6130.9 logs/s; total_loss=23.364%
+18:29:03   saved from HTTP-2xx IDs=367855; silent_loss=0/367855 (0.0000%)
+18:29:03   E2E stored_ts-sent_ts: n=367855, p50=827.0 ms, p95=1310.0 ms, p99=1441.0 ms, max=1797.0 ms
+18:29:33 kf-8000-r2: 8000 log/s vao /logs-kafka
+18:31:07   cho pipeline xa het 60 giay roi tinh so do
+18:32:19   expected=480000; saved_by_deadline=376178; throughput=6269.6 logs/s; total_loss=21.630%
+18:32:19   saved from HTTP-2xx IDs=376178; silent_loss=0/376178 (0.0000%)
+18:32:19   E2E stored_ts-sent_ts: n=376178, p50=811.0 ms, p95=1293.0 ms, p99=1422.0 ms, max=1696.0 ms
+18:32:49 kf-8000-r3: 8000 log/s vao /logs-kafka
+18:34:23   cho pipeline xa het 60 giay roi tinh so do
+18:35:34   expected=480000; saved_by_deadline=356901; throughput=5948.4 logs/s; total_loss=25.646%
+18:35:34   saved from HTTP-2xx IDs=356901; silent_loss=0/356901 (0.0000%)
+18:35:34   E2E stored_ts-sent_ts: n=356901, p50=834.0 ms, p95=1338.0 ms, p99=2287.0 ms, max=3010.0 ms
+18:36:04 kf-8000-r4: 8000 log/s vao /logs-kafka
+18:37:38   cho pipeline xa het 60 giay roi tinh so do
+18:38:49   expected=480000; saved_by_deadline=365458; throughput=6091.0 logs/s; total_loss=23.863%
+18:38:49   saved from HTTP-2xx IDs=365458; silent_loss=0/365458 (0.0000%)
+18:38:49   E2E stored_ts-sent_ts: n=365458, p50=817.0 ms, p95=1293.0 ms, p99=1415.0 ms, max=1687.0 ms
+18:39:19 kf-8000-r5: 8000 log/s vao /logs-kafka
+18:40:53   cho pipeline xa het 60 giay roi tinh so do
+18:42:04   expected=480000; saved_by_deadline=374397; throughput=6239.9 logs/s; total_loss=22.001%
+18:42:04   saved from HTTP-2xx IDs=374397; silent_loss=0/374397 (0.0000%)
+18:42:04   E2E stored_ts-sent_ts: n=374397, p50=815.0 ms, p95=1292.0 ms, p99=1404.0 ms, max=1678.0 ms
+18:42:34 == Do 5 cau truy van tren Elasticsearch (tat Spark, Kafka, app de khong tranh CPU)
+18:42:45   la-elasticsearch: 1.5 CPU, 1200 MB
+18:43:12   Doc 500,000 dong, nap 5,000,000 document vao log_q ...
+18:43:26     500,000 / 5,000,000  (14 giay)
+18:43:37     1,000,000 / 5,000,000  (25 giay)
+18:43:48     1,500,000 / 5,000,000  (35 giay)
+18:43:59     2,000,000 / 5,000,000  (47 giay)
+18:44:12     2,500,000 / 5,000,000  (59 giay)
+18:44:24     3,000,000 / 5,000,000  (72 giay)
+18:44:34     3,500,000 / 5,000,000  (82 giay)
+18:44:47     4,000,000 / 5,000,000  (95 giay)
+18:44:57     4,500,000 / 5,000,000  (105 giay)
+18:45:08     5,000,000 / 5,000,000  (116 giay)
+18:45:08   Nap xong sau 116 giay. Refresh va force merge ...
+18:45:17   Force merge xong sau 8 giay.
+18:45:17   Index log_q: 5,000,000 document, 247 MB
+18:45:17   Q1 tim chu forbidden         took trung vi      1.00 ms  client      3.44 ms  ket qua 80,000
+18:45:17   Q2 tim cum error state       took trung vi      1.00 ms  client      2.19 ms  ket qua 1,347,500
+18:45:17   Q3 dem theo level            took trung vi      2.00 ms  client      3.44 ms  ket qua 2
+18:45:18   Q4 dem theo service 1 ngay   took trung vi     16.00 ms  client     17.83 ms  ket qua 6
+18:45:18   Q5 100 log error moi nhat    took trung vi     11.00 ms  client     14.11 ms  ket qua 100
+18:45:18   Da ghi ket-qua/truy-van-es.csv, truy-van-es-tung-lan.csv, truy-van-es-kich-thuoc.txt
+18:45:18 == Ve bieu do va tao bao cao
+18:45:21 XONG. Mo trang ket qua.

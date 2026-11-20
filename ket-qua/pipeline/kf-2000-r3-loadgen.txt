@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-2000-r3: 2,000 log/s trong 90 giay = 180,000 log
+    5s  da gui 9,978  ok 9,978  loi 0  bo qua 0  worker dang ban 1/400
+   10s  da gui 19,978  ok 19,978  loi 0  bo qua 0  worker dang ban 1/400
+   15s  da gui 29,994  ok 29,994  loi 0  bo qua 0  worker dang ban 1/400
+   20s  da gui 39,998  ok 39,998  loi 0  bo qua 0  worker dang ban 1/400
+   25s  da gui 50,000  ok 49,999  loi 0  bo qua 0  worker dang ban 2/400
+   30s  da gui 59,978  ok 59,976  loi 0  bo qua 0  worker dang ban 5/400
+   35s  da gui 69,972  ok 69,972  loi 0  bo qua 0  worker dang ban 0/400
+   40s  da gui 80,006  ok 79,992  loi 0  bo qua 0  worker dang ban 14/400
+   45s  da gui 89,979  ok 89,979  loi 0  bo qua 0  worker dang ban 0/400
+   50s  da gui 99,994  ok 99,993  loi 0  bo qua 0  worker dang ban 1/400
+   55s  da gui 109,975  ok 109,972  loi 0  bo qua 0  worker dang ban 4/400
+   60s  da gui 119,989  ok 119,989  loi 0  bo qua 0  worker dang ban 0/400
+   65s  da gui 129,971  ok 129,971  loi 0  bo qua 0  worker dang ban 1/400
+   70s  da gui 139,972  ok 139,972  loi 0  bo qua 0  worker dang ban 0/400
+   75s  da gui 149,992  ok 149,992  loi 0  bo qua 0  worker dang ban 0/400
+   80s  da gui 159,983  ok 159,983  loi 0  bo qua 0  worker dang ban 0/400
+   85s  da gui 169,976  ok 169,976  loi 0  bo qua 0  worker dang ban 1/400
+   90s  da gui 179,981  ok 179,981  loi 0  bo qua 0  worker dang ban 0/400
+
+===== TONG KET kf-2000-r3 =====
+Tai dat (offered load) : 2,000 log/s, thuc te ban 2,000 log/s
+Tong so log can gui    : 180,000
+Gui di / OK / loi      : 180,000 / 180,000 / 0
+Bo qua (qua tai phia gui): 0   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-2000-r3.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-2000-r3.properties

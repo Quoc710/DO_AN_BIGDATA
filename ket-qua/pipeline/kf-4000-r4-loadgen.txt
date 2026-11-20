@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-4000-r4: 4,000 log/s trong 90 giay = 360,000 log
+    5s  da gui 19,094  ok 18,694  loi 0  bo qua 837  worker dang ban 400/400
+   10s  da gui 39,195  ok 39,040  loi 0  bo qua 837  worker dang ban 156/400
+   15s  da gui 59,156  ok 59,149  loi 0  bo qua 837  worker dang ban 8/400
+   20s  da gui 79,110  ok 79,020  loi 0  bo qua 837  worker dang ban 90/400
+   25s  da gui 99,124  ok 99,123  loi 0  bo qua 837  worker dang ban 3/400
+   30s  da gui 119,113  ok 118,994  loi 0  bo qua 837  worker dang ban 120/400
+   35s  da gui 139,139  ok 139,139  loi 0  bo qua 837  worker dang ban 0/400
+   40s  da gui 159,144  ok 159,015  loi 0  bo qua 837  worker dang ban 129/400
+   45s  da gui 179,158  ok 179,158  loi 0  bo qua 837  worker dang ban 0/400
+   50s  da gui 199,149  ok 199,026  loi 0  bo qua 837  worker dang ban 123/400
+   55s  da gui 219,134  ok 219,134  loi 0  bo qua 837  worker dang ban 1/400
+   60s  da gui 239,160  ok 239,160  loi 0  bo qua 837  worker dang ban 0/400
+   65s  da gui 259,146  ok 259,146  loi 0  bo qua 837  worker dang ban 0/400
+   70s  da gui 279,119  ok 278,971  loi 0  bo qua 837  worker dang ban 149/400
+   75s  da gui 299,115  ok 299,115  loi 0  bo qua 837  worker dang ban 0/400
+   80s  da gui 319,126  ok 319,126  loi 0  bo qua 837  worker dang ban 0/400
+   85s  da gui 339,135  ok 339,135  loi 0  bo qua 837  worker dang ban 0/400
+   90s  da gui 359,161  ok 358,909  loi 0  bo qua 837  worker dang ban 252/400
+
+===== TONG KET kf-4000-r4 =====
+Tai dat (offered load) : 4,000 log/s, thuc te ban 3,999 log/s
+Tong so log can gui    : 360,000
+Gui di / OK / loi      : 359,163 / 359,163 / 0
+Bo qua (qua tai phia gui): 837   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-4000-r4.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-4000-r4.properties

@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-3500-r3: 3,500 log/s trong 90 giay = 315,000 log
+    5s  da gui 17,498  ok 17,495  loi 0  bo qua 0  worker dang ban 4/400
+   10s  da gui 34,987  ok 34,986  loi 0  bo qua 0  worker dang ban 1/400
+   15s  da gui 52,490  ok 52,411  loi 0  bo qua 0  worker dang ban 81/400
+   20s  da gui 69,949  ok 69,947  loi 0  bo qua 0  worker dang ban 3/400
+   25s  da gui 87,486  ok 87,486  loi 0  bo qua 0  worker dang ban 0/400
+   30s  da gui 105,007  ok 104,945  loi 0  bo qua 0  worker dang ban 62/400
+   35s  da gui 122,473  ok 122,472  loi 0  bo qua 0  worker dang ban 2/400
+   40s  da gui 140,026  ok 139,976  loi 0  bo qua 0  worker dang ban 50/400
+   45s  da gui 157,474  ok 157,474  loi 0  bo qua 0  worker dang ban 1/400
+   50s  da gui 174,988  ok 174,894  loi 0  bo qua 0  worker dang ban 94/400
+   55s  da gui 192,499  ok 192,445  loi 0  bo qua 0  worker dang ban 55/400
+   60s  da gui 209,993  ok 209,992  loi 0  bo qua 0  worker dang ban 1/400
+   65s  da gui 227,490  ok 227,490  loi 0  bo qua 0  worker dang ban 0/400
+   70s  da gui 244,974  ok 244,914  loi 0  bo qua 0  worker dang ban 60/400
+   75s  da gui 262,446  ok 262,410  loi 0  bo qua 0  worker dang ban 36/400
+   80s  da gui 280,046  ok 279,997  loi 0  bo qua 0  worker dang ban 49/400
+   85s  da gui 297,493  ok 297,493  loi 0  bo qua 0  worker dang ban 0/400
+   90s  da gui 314,952  ok 314,922  loi 0  bo qua 0  worker dang ban 30/400
+
+===== TONG KET kf-3500-r3 =====
+Tai dat (offered load) : 3,500 log/s, thuc te ban 3,500 log/s
+Tong so log can gui    : 315,000
+Gui di / OK / loi      : 315,000 / 315,000 / 0
+Bo qua (qua tai phia gui): 0   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-3500-r3.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-3500-r3.properties

@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 2 ms (sai so do 3 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-1000-khoidong-r1: 1,000 log/s trong 90 giay = 90,000 log
+    5s  da gui 2,213  ok 1,813  loi 0  bo qua 2,400  worker dang ban 400/400
+   10s  da gui 6,209  ok 5,809  loi 0  bo qua 3,564  worker dang ban 400/400
+   15s  da gui 11,425  ok 11,425  loi 0  bo qua 3,564  worker dang ban 0/400
+   20s  da gui 16,433  ok 16,433  loi 0  bo qua 3,564  worker dang ban 0/400
+   25s  da gui 21,432  ok 21,396  loi 0  bo qua 3,564  worker dang ban 36/400
+   30s  da gui 26,423  ok 26,423  loi 0  bo qua 3,564  worker dang ban 0/400
+   35s  da gui 31,434  ok 31,434  loi 0  bo qua 3,564  worker dang ban 1/400
+   40s  da gui 36,424  ok 36,424  loi 0  bo qua 3,564  worker dang ban 1/400
+   45s  da gui 41,425  ok 41,425  loi 0  bo qua 3,564  worker dang ban 2/400
+   50s  da gui 46,426  ok 46,426  loi 0  bo qua 3,564  worker dang ban 0/400
+   55s  da gui 51,424  ok 51,424  loi 0  bo qua 3,564  worker dang ban 0/400
+   60s  da gui 56,424  ok 56,424  loi 0  bo qua 3,564  worker dang ban 3/400
+   65s  da gui 61,429  ok 61,429  loi 0  bo qua 3,564  worker dang ban 0/400
+   70s  da gui 66,423  ok 66,423  loi 0  bo qua 3,564  worker dang ban 0/400
+   75s  da gui 71,427  ok 71,427  loi 0  bo qua 3,564  worker dang ban 0/400
+   80s  da gui 76,435  ok 76,435  loi 0  bo qua 3,564  worker dang ban 0/400
+   85s  da gui 81,435  ok 81,435  loi 0  bo qua 3,564  worker dang ban 0/400
+   90s  da gui 86,425  ok 86,425  loi 0  bo qua 3,564  worker dang ban 0/400
+
+===== TONG KET kf-1000-khoidong-r1 =====
+Tai dat (offered load) : 1,000 log/s, thuc te ban 1,000 log/s
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 86,436 / 86,436 / 0
+Bo qua (qua tai phia gui): 3,564   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-1000-khoidong-r1.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-1000-khoidong-r1.properties

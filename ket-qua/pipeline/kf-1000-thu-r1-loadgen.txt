@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 4 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-1000-thu-r1: 1,000 log/s trong 90 giay = 90,000 log
+    5s  da gui 2,060  ok 1,660  loi 0  bo qua 2,551  worker dang ban 400/400
+   10s  da gui 5,641  ok 5,241  loi 0  bo qua 3,971  worker dang ban 400/400
+   15s  da gui 10,894  ok 10,833  loi 0  bo qua 4,102  worker dang ban 61/400
+   20s  da gui 15,890  ok 15,844  loi 0  bo qua 4,102  worker dang ban 46/400
+   25s  da gui 20,892  ok 20,863  loi 0  bo qua 4,102  worker dang ban 30/400
+   30s  da gui 25,896  ok 25,881  loi 0  bo qua 4,102  worker dang ban 15/400
+   35s  da gui 30,884  ok 30,883  loi 0  bo qua 4,102  worker dang ban 1/400
+   40s  da gui 35,897  ok 35,835  loi 0  bo qua 4,102  worker dang ban 63/400
+   45s  da gui 40,895  ok 40,895  loi 0  bo qua 4,102  worker dang ban 4/400
+   50s  da gui 45,896  ok 45,896  loi 0  bo qua 4,102  worker dang ban 0/400
+   55s  da gui 50,896  ok 50,896  loi 0  bo qua 4,102  worker dang ban 2/400
+   60s  da gui 55,892  ok 55,890  loi 0  bo qua 4,102  worker dang ban 4/400
+   65s  da gui 60,889  ok 60,889  loi 0  bo qua 4,102  worker dang ban 0/400
+   70s  da gui 65,892  ok 65,892  loi 0  bo qua 4,102  worker dang ban 0/400
+   75s  da gui 70,895  ok 70,893  loi 0  bo qua 4,102  worker dang ban 2/400
+   80s  da gui 75,891  ok 75,891  loi 0  bo qua 4,102  worker dang ban 0/400
+   85s  da gui 80,895  ok 80,895  loi 0  bo qua 4,102  worker dang ban 0/400
+   90s  da gui 85,891  ok 85,891  loi 0  bo qua 4,102  worker dang ban 0/400
+
+===== TONG KET kf-1000-thu-r1 =====
+Tai dat (offered load) : 1,000 log/s, thuc te ban 1,000 log/s
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 85,898 / 85,898 / 0
+Bo qua (qua tai phia gui): 4,102   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-1000-thu-r1.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-1000-thu-r1.properties

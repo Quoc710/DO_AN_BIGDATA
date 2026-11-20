@@ -28,6 +28,7 @@ def main():
     ap=argparse.ArgumentParser(description='Compute report metrics after the common 60-second pipeline drain window.')
     ap.add_argument('--run-id',required=True); ap.add_argument('--rate',type=int,required=True)
     ap.add_argument('--es',default='http://localhost:9200'); ap.add_argument('--index',default=None)
+    ap.add_argument('--out',default=None,help='CSV file to append the result row to (default ket-qua/tong-hop-pipeline.csv)')
     ap.add_argument('--wait-drain',action='store_true',help='wait until LoadGen exit + 60 seconds + 2 seconds for refresh')
     args=ap.parse_args(); args.index=args.index or 'app-logs-'+args.run_id.lower(); meta=props(f'run-{args.run_id}.properties')
     rate=int(meta['rate'])
@@ -68,7 +69,8 @@ def main():
          'throughput_log_per_s':f'{saved_total/60:.1f}','p50_ms':'' if not latencies else f'{percentile(latencies,.50):.1f}',
          'p95_ms':'' if not latencies else f'{percentile(latencies,.95):.1f}','p99_ms':'' if not latencies else f'{percentile(latencies,.99):.1f}',
          'max_ms':'' if not latencies else f'{latencies[-1]:.1f}'}
-    save_row(str(Path(__file__).resolve().parents[1]/'ket-qua'/'tong-hop-pipeline.csv'),row)
+    if args.out: row.update({'http_2xx':len(accepted),'sender_skipped':len(skipped),'visible_errors':len(failed),'silent_loss':silent_lost,'late_after_drain':late_total})
+    save_row(args.out or str(Path(__file__).resolve().parents[1]/'ket-qua'/'tong-hop-pipeline.csv'),row)
     print(f'run_id={args.run_id}; offered={rate} logs/s; measured log_id={lo}..{hi}')
     print(f'expected={expected}; saved_by_deadline={saved_total}; throughput={saved_total/60:.1f} logs/s; total_loss={total_loss:.3f}%')
     print(f'HTTP 2xx={len(accepted)}; visible errors/timeouts={len(failed)}; sender skipped={len(skipped)}')

@@ -1,0 +1,70 @@
+{
+  "label": "chay-dai-30p",
+  "rates": [
+    1000,
+    2000,
+    3000,
+    3500,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000
+  ],
+  "repeats": 5,
+  "systems": {
+    "single": false,
+    "batch": false,
+    "pipeline": false,
+    "query_pg": false,
+    "query_es": false,
+    "long": true
+  },
+  "long": {
+    "rate": 2500,
+    "minutes": 30,
+    "preload": 10000000
+  },
+  "resources": {
+    "postgres": [
+      1.0,
+      512
+    ],
+    "app": [
+      1.5,
+      768
+    ],
+    "kafka": [
+      1.0,
+      1024
+    ],
+    "elasticsearch": [
+      1.5,
+      1200
+    ],
+    "spark_master": [
+      1.0,
+      1536
+    ],
+    "spark_worker_1": [
+      0.75,
+      1024
+    ],
+    "spark_worker_2": [
+      0.75,
+      1024
+    ]
+  },
+  "workers": 400,
+  "rest": 30,
+  "query_copies": 10,
+  "query_reps": 10,
+  "may": {
+    "cpus": 12,
+    "mem_gb": 15.3,
+    "os": "Docker Desktop",
+    "docker": "28.5.1",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2"
+  },
+  "bat_dau": "2026-11-20T03:21:07"
+}

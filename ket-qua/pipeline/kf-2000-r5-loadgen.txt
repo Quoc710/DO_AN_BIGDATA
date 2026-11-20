@@ -1,0 +1,31 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-2000-r5: 2,000 log/s trong 90 giay = 180,000 log
+    5s  da gui 9,974  ok 9,972  loi 2  bo qua 0  worker dang ban 1/400
+   10s  da gui 19,996  ok 19,994  loi 2  bo qua 0  worker dang ban 0/400
+   15s  da gui 29,981  ok 29,966  loi 2  bo qua 0  worker dang ban 15/400
+   20s  da gui 39,985  ok 39,983  loi 2  bo qua 0  worker dang ban 0/400
+   25s  da gui 49,996  ok 49,994  loi 2  bo qua 0  worker dang ban 0/400
+   30s  da gui 59,989  ok 59,985  loi 2  bo qua 0  worker dang ban 6/400
+   35s  da gui 69,982  ok 69,980  loi 2  bo qua 0  worker dang ban 0/400
+   40s  da gui 79,973  ok 79,971  loi 2  bo qua 0  worker dang ban 0/400
+   45s  da gui 89,997  ok 89,995  loi 2  bo qua 0  worker dang ban 0/400
+   50s  da gui 99,977  ok 99,975  loi 2  bo qua 0  worker dang ban 0/400
+   55s  da gui 109,984  ok 109,982  loi 2  bo qua 0  worker dang ban 1/400
+   60s  da gui 119,980  ok 119,978  loi 2  bo qua 0  worker dang ban 0/400
+   65s  da gui 129,978  ok 129,976  loi 2  bo qua 0  worker dang ban 1/400
+   70s  da gui 139,979  ok 139,977  loi 2  bo qua 0  worker dang ban 0/400
+   75s  da gui 149,996  ok 149,994  loi 2  bo qua 0  worker dang ban 0/400
+   80s  da gui 159,987  ok 159,985  loi 2  bo qua 0  worker dang ban 0/400
+   85s  da gui 169,986  ok 169,984  loi 2  bo qua 0  worker dang ban 0/400
+   90s  da gui 179,999  ok 179,966  loi 2  bo qua 0  worker dang ban 31/400
+
+===== TONG KET kf-2000-r5 =====
+Tai dat (offered load) : 2,000 log/s, thuc te ban 2,000 log/s
+Tong so log can gui    : 180,000
+Gui di / OK / loi      : 180,000 / 179,998 / 2
+Bo qua (qua tai phia gui): 0   Trung khoa (409): 0
+Cac loai loi           : ConnectException=2
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-2000-r5.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-2000-r5.properties

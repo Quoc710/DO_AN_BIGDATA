@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-3500-r1: 3,500 log/s trong 90 giay = 315,000 log
+    5s  da gui 17,480  ok 17,468  loi 0  bo qua 0  worker dang ban 12/400
+   10s  da gui 34,980  ok 34,980  loi 0  bo qua 0  worker dang ban 1/400
+   15s  da gui 52,490  ok 52,490  loi 0  bo qua 0  worker dang ban 1/400
+   20s  da gui 69,972  ok 69,969  loi 0  bo qua 0  worker dang ban 3/400
+   25s  da gui 87,487  ok 87,487  loi 0  bo qua 0  worker dang ban 0/400
+   30s  da gui 104,962  ok 104,962  loi 0  bo qua 0  worker dang ban 0/400
+   35s  da gui 122,485  ok 122,422  loi 0  bo qua 0  worker dang ban 63/400
+   40s  da gui 139,997  ok 139,997  loi 0  bo qua 0  worker dang ban 0/400
+   45s  da gui 157,481  ok 157,373  loi 0  bo qua 0  worker dang ban 109/400
+   50s  da gui 174,958  ok 174,958  loi 0  bo qua 0  worker dang ban 0/400
+   55s  da gui 192,493  ok 192,493  loi 0  bo qua 0  worker dang ban 0/400
+   60s  da gui 209,980  ok 209,980  loi 0  bo qua 0  worker dang ban 0/400
+   65s  da gui 227,578  ok 227,488  loi 0  bo qua 0  worker dang ban 90/400
+   70s  da gui 244,715  ok 244,714  loi 0  bo qua 239  worker dang ban 3/400
+   75s  da gui 262,235  ok 262,235  loi 0  bo qua 239  worker dang ban 1/400
+   80s  da gui 279,716  ok 279,716  loi 0  bo qua 239  worker dang ban 0/400
+   85s  da gui 297,217  ok 297,217  loi 0  bo qua 239  worker dang ban 0/400
+   90s  da gui 314,743  ok 314,742  loi 0  bo qua 239  worker dang ban 2/400
+
+===== TONG KET kf-3500-r1 =====
+Tai dat (offered load) : 3,500 log/s, thuc te ban 3,499 log/s
+Tong so log can gui    : 315,000
+Gui di / OK / loi      : 314,761 / 314,761 / 0
+Bo qua (qua tai phia gui): 239   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-3500-r1.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-3500-r1.properties

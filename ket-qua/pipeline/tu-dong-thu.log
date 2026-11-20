@@ -1,0 +1,177 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261107165049
+Username: LAPTOP-317TGIHG\ASUS
+RunAs User: LAPTOP-317TGIHG\ASUS
+Configuration Name: 
+Machine: LAPTOP-317TGIHG (Microsoft Windows NT 10.0.26200.0)
+Host Application: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\tu-dong-B.ps1 -Phase thu
+Process ID: 38292
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==> 16:50:49 Kiem tra code
+Code da cap nhat.
+
+==> 16:50:49 Kiem tra Python va Docker
+Python 3.11.9
+Docker dang chay.
+
+==> 16:50:50 Bat he thong B (lan dau tai image, co the mat 10-20 phut)
+#1 [internal] load local bake definitions
+#1 reading from stdin 580B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 378B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/maven:3.9.9-eclipse-temurin-17
+#3 DONE 2.0s
+
+#4 [internal] load metadata for docker.io/library/eclipse-temurin:17-jre
+#4 DONE 2.1s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [stage-1 1/3] FROM docker.io/library/eclipse-temurin:17-jre@sha256:2a996a534890f1bee252fab23a0c01e773e9e1dc0e4700e8f0f6a2697c6cbf76
+#6 resolve docker.io/library/eclipse-temurin:17-jre@sha256:2a996a534890f1bee252fab23a0c01e773e9e1dc0e4700e8f0f6a2697c6cbf76 0.0s done
+#6 DONE 0.0s
+
+#7 [build 1/6] FROM docker.io/library/maven:3.9.9-eclipse-temurin-17@sha256:f58d59b6273e785ac0a4477f6e9b5ba1d7731c75b906c0f7b34076f1851318cc
+#7 resolve docker.io/library/maven:3.9.9-eclipse-temurin-17@sha256:f58d59b6273e785ac0a4477f6e9b5ba1d7731c75b906c0f7b34076f1851318cc 0.0s done
+#7 DONE 0.0s
+
+#8 [internal] load build context
+#8 transferring context: 630B done
+#8 DONE 0.0s
+
+#9 [stage-1 2/3] WORKDIR /app
+#9 CACHED
+
+#10 [build 2/6] WORKDIR /src
+#10 CACHED
+
+#11 [build 3/6] COPY pom.xml .
+#11 CACHED
+
+#12 [build 6/6] RUN mvn -q package -DskipTests
+#12 CACHED
+
+#13 [build 5/6] COPY src ./src
+#13 CACHED
+
+#14 [build 4/6] RUN mvn -q dependency:go-offline
+#14 CACHED
+
+#15 [stage-1 3/3] COPY --from=build /src/target/app.jar app.jar
+#15 CACHED
+
+#16 exporting to image
+#16 exporting layers done
+#16 exporting manifest sha256:62d29f6c9b583585218503f1f18425ef830e8103f68dc8c47c5ed93f6053b3c3 done
+#16 exporting config sha256:5ea5c370e7411ced444eeb5e5bcd21f8d254fd0ab0585c02ff794b3fc229b445 done
+#16 exporting attestation manifest sha256:1f729757de2471584779eac18e2fd1c7c638e3d21c9a695653d551c817db9701 0.0s done
+#16 exporting manifest list sha256:f2c928c2e6f2c37c7b6af88af5e172cfe2982deb5feb55bdadcde88c0b7a9cb9
+#16 exporting manifest list sha256:f2c928c2e6f2c37c7b6af88af5e172cfe2982deb5feb55bdadcde88c0b7a9cb9 0.0s done
+#16 naming to docker.io/library/log-analytics-app:latest done
+#16 unpacking to docker.io/library/log-analytics-app:latest 0.0s done
+#16 DONE 0.1s
+
+#17 resolving provenance for metadata file
+#17 DONE 0.0s
+docker :  log-analytics-app  Built
+At C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\tu-dong-B.ps1:41 char:1
++ docker compose --profile streaming --profile app up -d --build 2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( log-analytics-app  Built:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+ Container la-postgres  Running
+ Container la-elasticsearch  Running
+ Container la-kafka  Running
+ Container la-app  Recreate
+ Container la-spark-master  Recreate
+ Container la-app  Recreated
+ Container la-spark-master  Recreated
+ Container la-spark-worker-1  Running
+ Container la-spark-worker-2  Running
+ Container la-postgres  Waiting
+ Container la-kafka  Waiting
+ Container la-elasticsearch  Waiting
+ Container la-postgres  Healthy
+ Container la-elasticsearch  Healthy
+ Container la-app  Starting
+ Container la-kafka  Healthy
+ Container la-spark-master  Starting
+ Container la-app  Started
+ Container la-spark-master  Started
+  la-kafka healthy
+  la-elasticsearch healthy
+PS>TerminatingError(Invoke-WebRequest): "The underlying connection was closed: The connection was closed unexpectedly."
+PS>TerminatingError(Invoke-WebRequest): "The underlying connection was closed: The connection was closed unexpectedly."
+App: {"db_ms":1794045063846}
+
+==> 16:51:04 Tao topic Kafka va cau hinh Elasticsearch
+Topic logs: 2 partition.
+Ready: ingest pipeline logs-ingest-time and one-index-per-run template (1 shard, 0 replicas, refresh 1s).
+
+==> 16:51:09 Bat job Spark
+Cho Spark doc Kafka on dinh 30 giay...
+Job Spark RUNNING, 2 worker ALIVE.
+
+==> 16:52:04 Chay thu 1 lan o 1000 log/s
+
+==> Kiem tra app, Elasticsearch, Kafka va Spark
+Moi thu san sang.
+
+==> kf-1000-thu-r1 : ban 1000 log/s trong 90 giay vao /logs-kafka
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 85,898 / 85,898 / 0
+Bo qua (qua tai phia gui): 4,102   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-1000-thu-r1.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-1000-thu-r1.properties
+  CPU trung binh la-app                   60.1%
+  CPU trung binh la-elasticsearch         13.5%
+  CPU trung binh la-kafka                 18.5%
+  CPU trung binh la-postgres               0.0%
+  CPU trung binh la-spark-master          30.2%
+  CPU trung binh la-spark-worker-1        16.3%
+  CPU trung binh la-spark-worker-2        15.2%
+Cho pipeline xa het (60 giay) roi tinh so do...
+Waiting 54.9s: 60-second drain plus 2-second Elasticsearch refresh margin
+run_id=kf-1000-thu-r1; offered=1000 logs/s; measured log_id=30001..90000
+expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+HTTP 2xx=60000; visible errors/timeouts=0; sender skipped=0
+saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+late after 60s drain: all=0; accepted IDs=0
+E2E stored_ts-sent_ts: n=60000, p50=767.0 ms, p95=1225.0 ms, p99=1306.0 ms, max=1650.0 ms
+Elasticsearch refresh_interval=1s
+Saved report row to ket-qua/tong-hop-pipeline.csv
+Nghi 30 giay...
+
+==> Tong hop
+
+run_id         rate can_nhan da_luu ti_le_mat_pct throughput_log_per_s p50_ms p95_ms p99_ms max_ms
+------         ---- -------- ------ ------------- -------------------- ------ ------ ------ ------
+kf-1000-thu-r1 1000 60000    60000  0.000         1000.0               1096.0 1993.0 2393.0 2767.0
+kf-1000-thu-r1 1000 60000    60000  0.000         1000.0               767.0  1225.0 1306.0 1650.0
+
+
+XONG. Gui file ket-qua\tong-hop-pipeline.csv va ket-qua\pipeline\docker-stats-tong-hop.csv cho Claude.
+
+==> 16:55:13 XONG. Claude se doc ket qua.
+**********************
+Windows PowerShell transcript end
+End time: 20261107165513
+**********************

@@ -1,4 +1,4 @@
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Continue"   # PowerShell 5.1: Stop bien stderr cua docker thanh loi dung script
 $topic = "logs"
 $partitions = 2
 $describe = docker exec la-kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --describe --topic $topic 2>&1

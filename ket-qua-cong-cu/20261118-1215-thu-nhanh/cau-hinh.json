@@ -1,0 +1,57 @@
+{
+  "label": "thu-nhanh",
+  "rates": [
+    1000,
+    4000
+  ],
+  "repeats": 2,
+  "systems": {
+    "single": true,
+    "batch": true,
+    "pipeline": true,
+    "query_pg": true,
+    "query_es": true
+  },
+  "resources": {
+    "postgres": [
+      1.0,
+      512
+    ],
+    "app": [
+      1.5,
+      768
+    ],
+    "kafka": [
+      1.0,
+      1024
+    ],
+    "elasticsearch": [
+      1.5,
+      1200
+    ],
+    "spark_master": [
+      1.0,
+      1536
+    ],
+    "spark_worker_1": [
+      0.75,
+      1024
+    ],
+    "spark_worker_2": [
+      0.75,
+      1024
+    ]
+  },
+  "workers": 400,
+  "rest": 30,
+  "query_copies": 2,
+  "query_reps": 5,
+  "may": {
+    "cpus": 12,
+    "mem_gb": 15.3,
+    "os": "Docker Desktop",
+    "docker": "28.5.1",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2"
+  },
+  "bat_dau": "2026-11-18T12:15:08"
+}

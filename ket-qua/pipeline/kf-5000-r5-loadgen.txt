@@ -1,0 +1,31 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-5000-r5: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,149  ok 20,509  loi 240  bo qua 3,800  worker dang ban 400/400
+   10s  da gui 44,898  ok 44,258  loi 240  bo qua 5,004  worker dang ban 400/400
+   15s  da gui 68,783  ok 68,143  loi 240  bo qua 6,089  worker dang ban 400/400
+   20s  da gui 92,088  ok 91,694  loi 240  bo qua 7,884  worker dang ban 155/400
+   25s  da gui 116,970  ok 116,444  loi 240  bo qua 8,040  worker dang ban 286/400
+   30s  da gui 140,998  ok 140,358  loi 240  bo qua 8,933  worker dang ban 400/400
+   35s  da gui 163,970  ok 163,330  loi 240  bo qua 10,907  worker dang ban 400/400
+   40s  da gui 188,063  ok 187,611  loi 240  bo qua 11,874  worker dang ban 212/400
+   45s  da gui 210,592  ok 209,952  loi 240  bo qua 14,044  worker dang ban 400/400
+   50s  da gui 235,847  ok 235,381  loi 240  bo qua 14,167  worker dang ban 226/400
+   55s  da gui 258,267  ok 257,627  loi 240  bo qua 16,489  worker dang ban 400/400
+   60s  da gui 282,720  ok 282,080  loi 240  bo qua 17,189  worker dang ban 400/400
+   65s  da gui 307,473  ok 306,833  loi 240  bo qua 17,402  worker dang ban 400/400
+   70s  da gui 331,875  ok 331,401  loi 240  bo qua 18,116  worker dang ban 234/400
+   75s  da gui 353,933  ok 353,337  loi 240  bo qua 21,062  worker dang ban 356/400
+   80s  da gui 378,960  ok 378,504  loi 240  bo qua 21,062  worker dang ban 216/400
+   85s  da gui 403,065  ok 402,482  loi 240  bo qua 21,935  worker dang ban 343/400
+   90s  da gui 427,879  ok 427,287  loi 240  bo qua 22,117  worker dang ban 352/400
+
+===== TONG KET kf-5000-r5 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 4,999 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 427,883 / 427,643 / 240
+Bo qua (qua tai phia gui): 22,117   Trung khoa (409): 0
+Cac loai loi           : ConnectException=240
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-5000-r5.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-5000-r5.properties

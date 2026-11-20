@@ -1,0 +1,4 @@
+run_id,container,cpu_tb_pct,cpu_max_pct,mem_max_mib,so_mau
+wl-2500,la-app,122.0,160.2,249.9,60
+wl-2500,la-bench,151.0,232.6,568.4,60
+wl-2500,la-postgres,70.9,84.8,72.1,60

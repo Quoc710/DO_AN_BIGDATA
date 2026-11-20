@@ -1,0 +1,3 @@
+run_id,nap_san,rate,phut,tong_dong_cuoi,dung_luong_mb,ti_le_mat_pct,throughput_log_per_s,p50_ms,p95_ms,p99_ms,p99_max_ms,pg_cpu_tb_pct,app_cpu_tb_pct,autovacuum_lan_thay,checkpoint_tang,http_2xx,sender_skipped,visible_errors
+pg-long-2500-trong,0,2500,30,4494306,944,0.085,2497.88,1.0,20.75,69.13,331.8,59.75,92.28,0,6,4494306,5694,0
+pg-long-2500,10000000,2500,30,14498559,2755,0.036,2499.11,0.97,7.59,38.7,268.8,58.97,89.5,5,6,4498559,1441,0

@@ -1,0 +1,11 @@
+nhan,cau,so_lan,trung_vi_ms,min_ms,max_ms,ket_qua
+khong-index,Q1 tim chu forbidden,10,4357.64,4023.16,4905.37,80000
+khong-index,Q2 tim cum error state,10,4442.73,4216.75,5110.01,1347500
+khong-index,Q3 dem theo level,10,1701.26,1632.09,1895.32,2
+khong-index,Q4 dem theo service 1 ngay,10,1294.44,1223.73,1383.10,6
+khong-index,Q5 100 log error moi nhat,10,1482.64,1414.16,1578.92,100
+co-index,Q1 tim chu forbidden,10,200.43,197.36,202.95,80000
+co-index,Q2 tim cum error state,10,4398.66,4281.34,4609.89,1347500
+co-index,Q3 dem theo level,10,1799.91,1720.50,2109.37,2
+co-index,Q4 dem theo service 1 ngay,10,97.30,31.63,178.46,6
+co-index,Q5 100 log error moi nhat,10,0.12,0.11,0.16,100

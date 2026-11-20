@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-3000-r1: 3,000 log/s trong 90 giay = 270,000 log
+    5s  da gui 14,176  ok 14,175  loi 0  bo qua 800  worker dang ban 2/400
+   10s  da gui 29,164  ok 29,164  loi 0  bo qua 800  worker dang ban 0/400
+   15s  da gui 44,164  ok 44,164  loi 0  bo qua 800  worker dang ban 1/400
+   20s  da gui 59,197  ok 59,195  loi 0  bo qua 800  worker dang ban 3/400
+   25s  da gui 74,217  ok 74,040  loi 0  bo qua 800  worker dang ban 177/400
+   30s  da gui 89,176  ok 89,176  loi 0  bo qua 800  worker dang ban 1/400
+   35s  da gui 104,193  ok 104,191  loi 0  bo qua 800  worker dang ban 2/400
+   40s  da gui 119,191  ok 119,189  loi 0  bo qua 800  worker dang ban 2/400
+   45s  da gui 134,195  ok 134,022  loi 0  bo qua 800  worker dang ban 173/400
+   50s  da gui 149,172  ok 149,172  loi 0  bo qua 800  worker dang ban 0/400
+   55s  da gui 164,164  ok 164,164  loi 0  bo qua 800  worker dang ban 1/400
+   60s  da gui 179,212  ok 179,167  loi 0  bo qua 800  worker dang ban 45/400
+   65s  da gui 194,197  ok 194,014  loi 0  bo qua 800  worker dang ban 183/400
+   70s  da gui 209,163  ok 209,163  loi 0  bo qua 800  worker dang ban 0/400
+   75s  da gui 224,161  ok 224,161  loi 0  bo qua 800  worker dang ban 0/400
+   80s  da gui 239,160  ok 238,944  loi 0  bo qua 800  worker dang ban 216/400
+   85s  da gui 254,171  ok 254,034  loi 0  bo qua 800  worker dang ban 137/400
+   90s  da gui 269,186  ok 269,186  loi 0  bo qua 800  worker dang ban 0/400
+
+===== TONG KET kf-3000-r1 =====
+Tai dat (offered load) : 3,000 log/s, thuc te ban 3,000 log/s
+Tong so log can gui    : 270,000
+Gui di / OK / loi      : 269,200 / 269,200 / 0
+Bo qua (qua tai phia gui): 800   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-3000-r1.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-3000-r1.properties

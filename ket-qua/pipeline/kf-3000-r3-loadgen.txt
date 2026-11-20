@@ -1,0 +1,31 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-3000-r3: 3,000 log/s trong 90 giay = 270,000 log
+    5s  da gui 14,960  ok 14,960  loi 0  bo qua 0  worker dang ban 2/400
+   10s  da gui 29,964  ok 29,964  loi 0  bo qua 0  worker dang ban 1/400
+   15s  da gui 44,975  ok 44,975  loi 0  bo qua 0  worker dang ban 1/400
+   20s  da gui 59,970  ok 59,967  loi 0  bo qua 0  worker dang ban 4/400
+   25s  da gui 74,974  ok 74,974  loi 0  bo qua 0  worker dang ban 0/400
+   30s  da gui 89,988  ok 89,988  loi 0  bo qua 0  worker dang ban 0/400
+   35s  da gui 104,998  ok 104,997  loi 0  bo qua 0  worker dang ban 2/400
+   40s  da gui 119,980  ok 119,978  loi 0  bo qua 0  worker dang ban 2/400
+   45s  da gui 134,980  ok 134,980  loi 0  bo qua 0  worker dang ban 0/400
+   50s  da gui 149,956  ok 149,914  loi 0  bo qua 0  worker dang ban 42/400
+   55s  da gui 164,998  ok 164,998  loi 0  bo qua 0  worker dang ban 1/400
+   60s  da gui 179,965  ok 179,965  loi 0  bo qua 0  worker dang ban 1/400
+   65s  da gui 194,988  ok 194,910  loi 78  bo qua 0  worker dang ban 0/400
+   70s  da gui 209,966  ok 209,888  loi 78  bo qua 0  worker dang ban 0/400
+   75s  da gui 224,996  ok 224,918  loi 78  bo qua 0  worker dang ban 0/400
+   80s  da gui 239,987  ok 239,909  loi 78  bo qua 0  worker dang ban 0/400
+   85s  da gui 254,975  ok 254,897  loi 78  bo qua 0  worker dang ban 0/400
+   90s  da gui 269,963  ok 269,885  loi 78  bo qua 0  worker dang ban 0/400
+
+===== TONG KET kf-3000-r3 =====
+Tai dat (offered load) : 3,000 log/s, thuc te ban 3,000 log/s
+Tong so log can gui    : 270,000
+Gui di / OK / loi      : 270,000 / 269,922 / 78
+Bo qua (qua tai phia gui): 0   Trung khoa (409): 0
+Cac loai loi           : ConnectException=78
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-3000-r3.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-3000-r3.properties

@@ -1,0 +1,71 @@
+12:15:08 == Giai doan A: PostgreSQL (tat cac container cua B de khong tranh CPU)
+12:15:15   la-postgres: 1.0 CPU, 512 MB
+12:15:15   la-app: 1.5 CPU, 768 MB
+12:15:37 Lam nong 1 lan o 1.000 log/s (khong tinh vao ket qua)
+12:17:39 pg-1000-r1: 1000 log/s vao /logs
+12:19:12   mat 0.000%  throughput 1000.0  p50 1.2 ms  p99 1.7 ms
+12:19:42 pgb-1000-r1: 1000 log/s vao /logs-batch
+12:21:14   mat 0.000%  throughput 1000.0  p50 1.6 ms  p99 6.0 ms
+12:21:44 pg-1000-r2: 1000 log/s vao /logs
+12:23:16   mat 0.000%  throughput 1000.0  p50 1.0 ms  p99 1.8 ms
+12:23:46 pgb-1000-r2: 1000 log/s vao /logs-batch
+12:25:18   mat 0.000%  throughput 1000.0  p50 0.8 ms  p99 1.6 ms
+12:25:48 pg-4000-r1: 4000 log/s vao /logs
+12:27:22   mat 0.000%  throughput 4000.0  p50 1.0 ms  p99 79.8 ms
+12:27:52 pgb-4000-r1: 4000 log/s vao /logs-batch
+12:29:25   mat 0.000%  throughput 4000.0  p50 1.1 ms  p99 20.1 ms
+12:29:55 pg-4000-r2: 4000 log/s vao /logs
+12:31:28   mat 0.000%  throughput 4000.0  p50 1.0 ms  p99 62.2 ms
+12:31:58 pgb-4000-r2: 4000 log/s vao /logs-batch
+12:33:32   mat 0.000%  throughput 4000.0  p50 1.2 ms  p99 23.1 ms
+12:34:02 == Do 5 cau truy van tren PostgreSQL
+12:34:02   nap 2 x 500.000 dong
+12:34:13   chay 5 cau khi CHUA co chi muc
+12:34:26   tao chi muc
+12:34:36   chay 5 cau khi CO chi muc
+12:34:41 == Giai doan B: Kafka, Spark, Elasticsearch
+12:34:41   la-kafka: 1.0 CPU, 1024 MB
+12:34:41   la-elasticsearch: 1.5 CPU, 1200 MB
+12:34:41   la-spark-master: 1.0 CPU, 1536 MB
+12:34:41   la-spark-worker-1: 0.75 CPU, 1024 MB
+12:34:41   la-spark-worker-2: 0.75 CPU, 1024 MB
+12:34:42   la-app: 1.5 CPU, 768 MB
+12:35:26   topic logs 2 partition, ingest pipeline va index template da san sang
+12:35:26   bat job Spark (lan dau tai thu vien, co the mat vai phut)
+12:36:06 Lam nong 1 lan o 1.000 log/s (khong tinh vao ket qua)
+12:38:44 kf-1000-r1: 1000 log/s vao /logs-kafka
+12:40:16   cho pipeline xa het 60 giay roi tinh so do
+12:41:21   expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+12:41:21   saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+12:41:21   E2E stored_ts-sent_ts: n=60000, p50=682.0 ms, p95=1135.0 ms, p99=1210.0 ms, max=1757.0 ms
+12:41:51 kf-1000-r2: 1000 log/s vao /logs-kafka
+12:43:23   cho pipeline xa het 60 giay roi tinh so do
+12:44:26   expected=60000; saved_by_deadline=60000; throughput=1000.0 logs/s; total_loss=0.000%
+12:44:26   saved from HTTP-2xx IDs=60000; silent_loss=0/60000 (0.0000%)
+12:44:26   E2E stored_ts-sent_ts: n=60000, p50=668.0 ms, p95=1121.0 ms, p99=1211.0 ms, max=1611.0 ms
+12:44:56 kf-4000-r1: 4000 log/s vao /logs-kafka
+12:46:28   cho pipeline xa het 60 giay roi tinh so do
+12:47:36   expected=240000; saved_by_deadline=240000; throughput=4000.0 logs/s; total_loss=0.000%
+12:47:36   saved from HTTP-2xx IDs=240000; silent_loss=0/240000 (0.0000%)
+12:47:36   E2E stored_ts-sent_ts: n=240000, p50=807.0 ms, p95=1280.0 ms, p99=1491.0 ms, max=1787.0 ms
+12:48:06 kf-4000-r2: 4000 log/s vao /logs-kafka
+12:49:38   cho pipeline xa het 60 giay roi tinh so do
+12:50:46   expected=240000; saved_by_deadline=240000; throughput=4000.0 logs/s; total_loss=0.000%
+12:50:46   saved from HTTP-2xx IDs=240000; silent_loss=0/240000 (0.0000%)
+12:50:46   E2E stored_ts-sent_ts: n=240000, p50=776.0 ms, p95=1244.0 ms, p99=1411.0 ms, max=1725.0 ms
+12:51:16 == Do 5 cau truy van tren Elasticsearch (tat Spark, Kafka, app de khong tranh CPU)
+12:51:24   la-elasticsearch: 1.5 CPU, 1200 MB
+12:51:51   Doc 500,000 dong, nap 1,000,000 document vao log_q ...
+12:52:05     500,000 / 1,000,000  (14 giay)
+12:52:15     1,000,000 / 1,000,000  (24 giay)
+12:52:15   Nap xong sau 24 giay. Refresh va force merge ...
+12:52:19   Force merge xong sau 4 giay.
+12:52:19   Index log_q: 1,000,000 document, 30 MB
+12:52:19   Q1 tim chu forbidden         took trung vi      1.00 ms  client      2.87 ms  ket qua 16,000   <-- KHAC PostgreSQL (80,000)
+12:52:20   Q2 tim cum error state       took trung vi      1.00 ms  client      3.08 ms  ket qua 269,500   <-- KHAC PostgreSQL (1,347,500)
+12:52:20   Q3 dem theo level            took trung vi      2.00 ms  client      3.89 ms  ket qua 2
+12:52:20   Q4 dem theo service 1 ngay   took trung vi      4.00 ms  client      6.21 ms  ket qua 6
+12:52:20   Q5 100 log error moi nhat    took trung vi     21.00 ms  client     23.91 ms  ket qua 100
+12:52:20   Da ghi ket-qua/truy-van-es.csv, truy-van-es-tung-lan.csv, truy-van-es-kich-thuoc.txt
+12:52:20 == Ve bieu do va tao bao cao
+12:52:22 XONG. Mo trang ket qua.

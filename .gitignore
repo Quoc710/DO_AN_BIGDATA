@@ -9,3 +9,13 @@ bao-cao/Bao-cao-baseline-de-hieu-v5.docx
 /loadgen/skipped-*.txt
 /loadgen/run-*.properties
 /loadgen/results.csv
+
+# Nhat ky Spark rat lon (hang chuc MB) va file chan doan tam, khong dua len repo
+/ket-qua/pipeline/spark-job.*.log
+/ket-qua/pipeline/chan-doan.txt
+/chan-doan.ps1
+/CHAN-DOAN.bat
+/dot-do-dau/chan-doan.ps1
+/dot-do-dau/CHAN-DOAN.bat
+/_cap-nhat/
+ket-qua-cong-cu/*/runs/

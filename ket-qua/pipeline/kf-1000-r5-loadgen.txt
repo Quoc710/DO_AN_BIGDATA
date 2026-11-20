@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 2 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=kf-1000-r5: 1,000 log/s trong 90 giay = 90,000 log
+    5s  da gui 4,999  ok 4,999  loi 0  bo qua 0  worker dang ban 2/400
+   10s  da gui 9,990  ok 9,990  loi 0  bo qua 0  worker dang ban 0/400
+   15s  da gui 14,985  ok 14,985  loi 0  bo qua 0  worker dang ban 0/400
+   20s  da gui 19,999  ok 19,999  loi 0  bo qua 0  worker dang ban 0/400
+   25s  da gui 24,991  ok 24,991  loi 0  bo qua 0  worker dang ban 0/400
+   30s  da gui 29,995  ok 29,995  loi 0  bo qua 0  worker dang ban 0/400
+   35s  da gui 34,993  ok 34,993  loi 0  bo qua 0  worker dang ban 0/400
+   40s  da gui 39,990  ok 39,990  loi 0  bo qua 0  worker dang ban 0/400
+   45s  da gui 44,992  ok 44,992  loi 0  bo qua 0  worker dang ban 0/400
+   50s  da gui 49,998  ok 49,998  loi 0  bo qua 0  worker dang ban 0/400
+   55s  da gui 54,988  ok 54,987  loi 0  bo qua 0  worker dang ban 2/400
+   60s  da gui 59,997  ok 59,996  loi 0  bo qua 0  worker dang ban 3/400
+   65s  da gui 64,998  ok 64,998  loi 0  bo qua 0  worker dang ban 1/400
+   70s  da gui 69,996  ok 69,996  loi 0  bo qua 0  worker dang ban 0/400
+   75s  da gui 74,999  ok 74,999  loi 0  bo qua 0  worker dang ban 0/400
+   80s  da gui 79,988  ok 79,988  loi 0  bo qua 0  worker dang ban 0/400
+   85s  da gui 84,998  ok 84,998  loi 0  bo qua 0  worker dang ban 0/400
+   90s  da gui 89,990  ok 89,990  loi 0  bo qua 0  worker dang ban 0/400
+
+===== TONG KET kf-1000-r5 =====
+Tai dat (offered load) : 1,000 log/s, thuc te ban 1,000 log/s
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 90,000 / 90,000 / 0
+Bo qua (qua tai phia gui): 0   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\accepted-kf-1000-r5.txt
+Metadata de tinh metrics: C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\loadgen\run-kf-1000-r5.properties
