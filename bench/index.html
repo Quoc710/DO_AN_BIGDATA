@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Công cụ đo Log Analytics</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log Analytics benchmark tool</title>
+<link rel="icon" href="data:,">
 <style>
+
 :root{--bg:#f6f5f1;--card:#fff;--fg:#1f1f1d;--mut:#6b6a63;--line:#e3e1da;--acc:#2a78d6;--warn:#b26b00;--err:#c0392b;--ok:#1a8f5a}
 @media (prefers-color-scheme: dark){:root{--bg:#191917;--card:#222220;--fg:#ecebe6;--mut:#a3a29b;--line:#363530;--acc:#5b9cf0;--warn:#e0a040;--err:#ef6b5b;--ok:#3fbf85}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -23,60 +25,87 @@ button.pri{background:var(--acc);border-color:var(--acc);color:#fff}button:disab
 pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;max-height:320px;overflow:auto;font-size:12.5px;white-space:pre-wrap;margin:0}
 .runs a{color:var(--acc)}.pill{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line);color:var(--mut)}
 .note{color:var(--mut);font-size:13px}
-</style></head><body><main>
-<h1>Công cụ đo Log Analytics</h1>
-<p class="sub">So sánh A (Spring Boot ghi thẳng PostgreSQL, từng dòng và theo lô) với B (Kafka, Spark, Elasticsearch) trên chính máy của bạn. Giá trị điền sẵn là cấu hình dùng trong bài báo.</p>
 
-<div class="card"><h2>1. Chế độ</h2>
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.lang{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut)}.lang select{padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}.runs .alt{font-size:12.5px;color:var(--mut)}.runs .alt a{margin-left:6px}
+</style></head><body><main>
+<div class="top"><h1 data-i18n>Log Analytics benchmark tool</h1>
+<div class="lang"><span data-i18n>Language</span><select id="lang" aria-label="Language"></select></div></div>
+<p class="sub" data-i18n>Compare A (Spring Boot writing straight to PostgreSQL, row by row and in batches) with B (Kafka, Spark, Elasticsearch) on your own machine. The pre-filled values are the configuration used in the paper.</p>
+
+<div class="card"><h2 data-i18n>1. Mode</h2>
 <div class="modes">
-<label><input type="radio" name="mode" value="quick" checked> Nhanh (2 mức tải, 2 lần, chạy dài 5 phút, khoảng 1 giờ)</label>
-<label><input type="radio" name="mode" value="full"> Đầy đủ (9 mức tới 8.000 log/s, 5 lần, chạy dài 30 phút, khoảng 7 giờ 30)</label>
+<label><input type="radio" name="mode" value="quick" checked> <span data-i18n>Quick (2 load levels, 2 runs, 5-minute long run, about 1 hour)</span></label>
+<label><input type="radio" name="mode" value="full"> <span data-i18n>Full (9 levels up to 8,000 logs/s, 5 runs, 30-minute long run, about 7.5 hours)</span></label>
 </div>
 <div class="grid" style="margin-top:14px">
-<div><label>Tên lần đo</label><input type="text" id="label" value="lan-do"></div>
-<div><label>Mức tải (log/s, cách nhau dấu phẩy)</label><input type="text" id="rates"></div>
-<div><label>Số lần mỗi mức</label><input type="number" id="repeats" min="1" max="20"></div>
-<div><label>Số dòng cho đo truy vấn (x 500.000)</label><input type="number" id="query_copies" min="1" max="20"></div>
+<div><label data-i18n>Run name</label><input type="text" id="label" value="my-run"></div>
+<div><label data-i18n>Load levels (logs/s, comma separated)</label><input type="text" id="rates"></div>
+<div><label data-i18n>Runs per level</label><input type="number" id="repeats" min="1" max="20"></div>
+<div><label data-i18n>Rows for the query test (x 500,000)</label><input type="number" id="query_copies" min="1" max="20"></div>
 </div>
-<div style="margin-top:14px"><label>Đo những gì</label><div class="checks">
-<label><input type="checkbox" data-s="single" checked> A ghi từng dòng</label>
-<label><input type="checkbox" data-s="batch" checked> A ghi theo lô</label>
-<label><input type="checkbox" data-s="pipeline" checked> B pipeline</label>
-<label><input type="checkbox" data-s="query_pg" checked> Truy vấn PostgreSQL</label>
-<label><input type="checkbox" data-s="query_es" checked> Truy vấn Elasticsearch</label>
-<label><input type="checkbox" data-s="long" checked> Chạy dài trên bảng lớn</label>
+<div style="margin-top:14px"><label data-i18n>What to measure</label><div class="checks">
+<label><input type="checkbox" data-s="single" checked> <span data-i18n>A row by row</span></label>
+<label><input type="checkbox" data-s="batch" checked> <span data-i18n>A batched</span></label>
+<label><input type="checkbox" data-s="pipeline" checked> <span data-i18n>B pipeline</span></label>
+<label><input type="checkbox" data-s="query_pg" checked> <span data-i18n>PostgreSQL queries</span></label>
+<label><input type="checkbox" data-s="query_es" checked> <span data-i18n>Elasticsearch queries</span></label>
+<label><input type="checkbox" data-s="long" checked> <span data-i18n>Long run on a large table</span></label>
 </div></div>
-<div id="longbox" style="margin-top:14px"><label>Chạy dài: A ghi từng dòng bắn đều 1 mức tải trong nhiều phút, 1 lần trên bảng trống và 1 lần trên bảng đã nạp sẵn nhiều dòng, để xem bảng to dần và chạy lâu có làm chậm đi không.</label>
+<div id="longbox" style="margin-top:14px"><label data-i18n>Long run: A row by row sends a constant load for several minutes, once on an empty table and once on a table preloaded with many rows, to see whether a growing table and a long run slow things down.</label>
 <div class="grid">
-<div><label>Tải (log/s, nên dưới điểm gãy)</label><input type="number" id="long_rate" min="100" step="100"></div>
-<div><label>Số phút mỗi lần</label><input type="number" id="long_minutes" min="5" max="240"></div>
-<div><label>Nạp sẵn (triệu dòng, 0 = chỉ chạy bảng trống)</label><input type="number" id="long_preload" min="0" max="100" step="0.5"></div>
+<div><label data-i18n>Load (logs/s, keep it below the breaking point)</label><input type="number" id="long_rate" min="100" step="100"></div>
+<div><label data-i18n>Minutes per run</label><input type="number" id="long_minutes" min="5" max="240"></div>
+<div><label data-i18n>Preload (million rows, 0 = empty table only)</label><input type="number" id="long_preload" min="0" max="100" step="0.5"></div>
 </div></div></div>
 
-<div class="card"><h2>2. CPU và RAM cho từng thành phần</h2>
+<div class="card"><h2 data-i18n>2. CPU and RAM per component</h2>
 <p class="note" id="host"></p>
-<table><thead><tr><th>Thành phần</th><th>CPU (1 = 1 nhân)</th><th>RAM (MB)</th><th>Ghi chú</th></tr></thead><tbody id="res"></tbody></table>
-<p class="note">Đổi CPU, RAM khác bài báo thì kết quả không so trực tiếp với số trong bài được, nhưng vẫn so A với B được. Bộ bắn tải chạy trong container la-bench (giới hạn đặt trong docker-compose.yml, mặc định 3 CPU).</p>
+<table><thead><tr><th data-i18n>Component</th><th data-i18n>CPU (1 = 1 core)</th><th data-i18n>RAM (MB)</th><th data-i18n>Notes</th></tr></thead><tbody id="res"></tbody></table>
+<p class="note" data-i18n>Using CPU and RAM different from the paper means the results cannot be compared directly with the numbers in the paper, but A and B can still be compared with each other. The load generator runs in the container la-bench (limit set in docker-compose.yml, default 3 CPUs).</p>
 </div>
 
-<div class="card"><h2>3. Chạy</h2>
-<p class="note">Trước khi chạy: cắm sạc, chế độ nguồn hiệu năng cao, tắt ứng dụng nặng và các container không liên quan. Không cần mở trang này suốt lúc chạy.</p>
-<div class="btns"><button id="bcheck">Kiểm tra cấu hình</button><button id="bstart" class="pri">Bắt đầu đo</button><button id="bstop">Dừng sau lần hiện tại</button></div>
+<div class="card"><h2 data-i18n>3. Run</h2>
+<p class="note" data-i18n>Before running: plug in the charger, set the power mode to high performance, close heavy applications and unrelated containers. You do not need to keep this page open while it runs.</p>
+<div class="btns"><button id="bcheck" data-i18n>Check configuration</button><button id="bstart" class="pri" data-i18n>Start measuring</button><button id="bstop" data-i18n>Stop after the current run</button></div>
 <div class="msg" id="msg"></div>
 <div id="prog" style="display:none"><div class="bar"><div id="barin"></div></div><div id="ptxt" class="note"></div><pre id="log"></pre></div>
 </div>
 
-<div class="card runs"><h2>Các lần đo</h2><div id="runs" class="note">Chưa có.</div></div>
+<div class="card runs"><h2 data-i18n>Measurements</h2><div id="runs" class="note"></div></div>
 </main>
 <script>
-const NOTE={postgres:'Hệ thống A',app:'Nhận log HTTP, dùng cho cả A và B',kafka:'B (heap 512 MB)',elasticsearch:'B và truy vấn',spark_master:'B, chạy cả driver',spark_worker_1:'B',spark_worker_2:'B'};
-let D;
+const NOTE={postgres:'System A',app:'Receives HTTP logs, used by both A and B',kafka:'B (heap 512 MB)',elasticsearch:'B and queries',spark_master:'B, also runs the driver',spark_worker_1:'B',spark_worker_2:'B'};
 const $=id=>document.getElementById(id);
-const fmt=n=>n.toLocaleString('vi-VN');
+let D, LANG='en', STR={}, LANGS={}, lastStatus=null;
+// t(): look the English text up in the language file; {name} placeholders are filled from vars.
+const t=(s,v)=>{let r=(STR[s]!==undefined?STR[s]:s);if(v)for(const k in v)r=r.split('{'+k+'}').join(v[k]);return r};
+const fmt=n=>Number(n).toLocaleString(LANG);
+async function setLang(code){
+  const r=await (await fetch('/api/i18n/'+encodeURIComponent(code))).json();
+  LANG=r.lang;STR=r.strings;try{localStorage.setItem('lang',LANG)}catch(e){}
+  $('lang').value=LANG;applyLang();
+}
+function applyLang(){
+  document.documentElement.lang=LANG;document.title=t('Log Analytics benchmark tool');
+  document.querySelectorAll('[data-i18n]').forEach(e=>{if(e.dataset.en===undefined)e.dataset.en=e.textContent;e.textContent=t(e.dataset.en)});
+  $('lang').setAttribute('aria-label',t('Language'));
+  if(D){renderHost();document.querySelectorAll('[data-note]').forEach(e=>e.textContent=noteText(e.dataset.note))}
+  if(lastStatus)renderStatus(lastStatus);
+}
+function noteText(k){return t(NOTE[k])+', '+t('minimum {mb} MB',{mb:fmt(D.min_mem[k])})}
+function renderHost(){
+  const h=D.host;$('host').textContent=h.error?t('Cannot read Docker information: {error}',{error:h.error}):t('Docker on this machine sees {cpus} CPUs, {mem} GB RAM ({os}, Docker {docker}).',{cpus:h.cpus,mem:h.mem_gb,os:h.os,docker:h.docker});
+}
 async function init(){
+  LANGS=(await (await fetch('/api/langs')).json());
+  $('lang').innerHTML=Object.entries(LANGS.languages).map(([c,n])=>`<option value="${c}">${n}</option>`).join('');
+  let want=null;try{want=localStorage.getItem('lang')}catch(e){}
+  want=want||(navigator.language||'en').slice(0,2).toLowerCase();
+  if(!(want in LANGS.languages))want=LANGS.default;
   D=await (await fetch('/api/defaults')).json();
-  const h=D.host; $('host').textContent=h.error?('Không đọc được thông tin Docker: '+h.error):`Docker trên máy này thấy ${h.cpus} CPU, RAM ${h.mem_gb} GB (${h.os}, Docker ${h.docker}).`;
-  $('res').innerHTML=Object.entries(D.default.resources).map(([k,[c,m]])=>`<tr><td>${k}</td><td><input type="number" step="0.25" min="0.25" data-k="${k}" data-i="0" value="${c}"></td><td><input type="number" step="64" min="${D.min_mem[k]}" data-k="${k}" data-i="1" value="${m}"></td><td class="note">${NOTE[k]}, tối thiểu ${D.min_mem[k]} MB</td></tr>`).join('');
+  $('res').innerHTML=Object.entries(D.default.resources).map(([k,[c,m]])=>`<tr><td>${k}</td><td><input type="number" step="0.25" min="0.25" data-k="${k}" data-i="0" value="${c}"></td><td><input type="number" step="64" min="${D.min_mem[k]}" data-k="${k}" data-i="1" value="${m}"></td><td class="note" data-note="${k}"></td></tr>`).join('');
+  $('lang').onchange=e=>setLang(e.target.value);
+  await setLang(want);
   setMode(); poll(); setInterval(poll,4000);
 }
 function setMode(){
@@ -90,27 +119,37 @@ document.querySelector('[data-s=long]').onchange=e=>$('longbox').style.display=e
 function body(){
   const res={};document.querySelectorAll('#res input').forEach(i=>{res[i.dataset.k]=res[i.dataset.k]||[0,0];res[i.dataset.k][+i.dataset.i]=+i.value});
   const sys={};document.querySelectorAll('[data-s]').forEach(i=>sys[i.dataset.s]=i.checked);
-  return {mode:document.querySelector('input[name=mode]:checked').value,label:$('label').value,rates:$('rates').value,repeats:$('repeats').value,query_copies:$('query_copies').value,systems:sys,resources:res,
+  return {lang:LANG,mode:document.querySelector('input[name=mode]:checked').value,label:$('label').value,rates:$('rates').value,repeats:$('repeats').value,query_copies:$('query_copies').value,systems:sys,resources:res,
     long:{rate:$('long_rate').value,minutes:$('long_minutes').value,preload:Math.round(+$('long_preload').value*1e6)}};
 }
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 function show(r){
-  let h='';(r.errors||[]).forEach(e=>h+=`<div class="e">Lỗi: ${e}</div>`);(r.warnings||[]).forEach(w=>h+=`<div class="w">Cảnh báo: ${w}</div>`);
-  if(r.runs!==undefined&&!(r.errors||[]).length)h+=`<div class="o">Hợp lệ: ${r.runs} lần chạy ghi log, ước tính khoảng ${r.minutes} phút.</div>`;
+  let h='';(r.errors||[]).forEach(e=>h+=`<div class="e">${esc(t('Error: {e}',{e}))}</div>`);(r.warnings||[]).forEach(w=>h+=`<div class="w">${esc(t('Warning: {w}',{w}))}</div>`);
+  if(r.runs!==undefined&&!(r.errors||[]).length)h+=`<div class="o">${esc(t('Valid: {runs} runs that write logs, estimated about {minutes} minutes.',{runs:r.runs,minutes:r.minutes}))}</div>`;
   $('msg').innerHTML=h;
 }
 $('bcheck').onclick=async()=>show(await (await fetch('/api/check',{method:'POST',body:JSON.stringify(body())})).json());
 $('bstart').onclick=async()=>{const c=await (await fetch('/api/check',{method:'POST',body:JSON.stringify(body())})).json();show(c);if(c.errors.length)return;
-  if(c.warnings.length&&!confirm('Có cảnh báo. Vẫn chạy?'))return;
+  if(c.warnings.length&&!confirm(t('There are warnings. Run anyway?')))return;
   const r=await (await fetch('/api/start',{method:'POST',body:JSON.stringify(body())})).json();if(!r.ok)show(r);poll();};
 $('bstop').onclick=()=>fetch('/api/stop',{method:'POST'});
-async function resume(n){const r=await (await fetch('/api/start',{method:'POST',body:JSON.stringify({resume:n})})).json();if(!r.ok)show(r);poll();}
-async function poll(){
-  const s=await (await fetch('/api/status')).json();
+async function resume(n){const r=await (await fetch('/api/start',{method:'POST',body:JSON.stringify({resume:n,lang:LANG})})).json();if(!r.ok)show(r);poll();}
+async function openReport(name,code){
+  const w=window.open('','_blank');
+  await fetch('/api/rebuild/'+encodeURIComponent(name)+'?lang='+encodeURIComponent(code),{method:'POST'});
+  w.location='/ket-qua/'+encodeURIComponent(name)+'/bao-cao.html';
+}
+function statusText(s){return {running:t('running'),done:t('done'),stopped:t('stopped'),error:t('error')}[s]||s}
+function renderStatus(s){
   const running=s.status==='running';$('bstart').disabled=running;$('bstop').disabled=!running;
   if(s.total){$('prog').style.display='block';$('barin').style.width=(100*s.done/s.total)+'%';
-    $('ptxt').textContent=`${s.dir}: ${s.done}/${s.total} bước`+(s.eta_min!=null&&running?`, còn khoảng ${s.eta_min} phút`:'')+` (${({running:'đang chạy',done:'xong',stopped:'đã dừng',error:'lỗi'})[s.status]||s.status})`;
+    $('ptxt').textContent=t('{dir}: {done}/{total} steps',{dir:s.dir,done:s.done,total:s.total})+(s.eta_min!=null&&running?', '+t('about {eta} minutes left',{eta:s.eta_min}):'')+' ('+statusText(s.status)+')';
     const L=$('log');const atEnd=L.scrollTop+L.clientHeight>=L.scrollHeight-20;L.textContent=(s.log||[]).join('\n');if(atEnd)L.scrollTop=L.scrollHeight;}
-  $('runs').innerHTML=(s.runs||[]).length?'<table>'+s.runs.map(r=>`<tr><td>${r.name}</td><td><span class="pill">${r.status}</span></td><td>${r.report?`<a href="/ket-qua/${r.name}/bao-cao.html" target="_blank">Xem báo cáo</a>`:''}</td><td>${(r.status==='stopped'||r.status==='error'||r.status==='running')&&!running?`<button onclick="resume('${r.name}')">Tiếp tục</button>`:''}</td></tr>`).join('')+'</table>':'Chưa có.';
+  const others=Object.keys(LANGS.languages||{});
+  $('runs').innerHTML=(s.runs||[]).length?'<table>'+s.runs.map(r=>{
+    const alt=r.report?`<span class="alt">${esc(t('Report language:'))}`+others.map(c=>`<a href="#" onclick="openReport('${r.name}','${c}');return false">${c.toUpperCase()}</a>`).join('')+'</span>':'';
+    return `<tr><td>${esc(r.name)}</td><td><span class="pill">${esc(statusText(r.status))}</span></td><td>${r.report?`<a href="/ket-qua/${encodeURIComponent(r.name)}/bao-cao.html" target="_blank">${esc(t('View report'))}</a> ${alt}`:''}</td><td>${(r.status==='stopped'||r.status==='error'||r.status==='running')&&!running?`<button onclick="resume('${r.name}')">${esc(t('Resume'))}</button>`:''}</td></tr>`}).join('')+'</table>':t('None yet.');
 }
+async function poll(){lastStatus=await (await fetch('/api/status')).json();renderStatus(lastStatus)}
 init();
 </script></body></html>

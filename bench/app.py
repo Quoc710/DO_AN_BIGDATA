@@ -1,10 +1,11 @@
-"""Giao dien web cua cong cu do: http://localhost:8090"""
+"""Web interface of the benchmark tool: http://localhost:8090"""
 import copy, json
 from pathlib import Path
 
 from flask import Flask, jsonify, request, send_file, abort
 
 import runner as R
+import i18n
 
 app = Flask(__name__)
 run = R.Runner()
@@ -25,6 +26,17 @@ def index():
     return (Path(__file__).parent / 'index.html').read_text(encoding='utf-8')
 
 
+@app.get('/api/langs')
+def langs():
+    return jsonify({'languages': i18n.available(), 'default': i18n.DEFAULT})
+
+
+@app.get('/api/i18n/<code>')
+def strings(code):
+    code = i18n.normalize(code)
+    return jsonify({'lang': code, 'strings': i18n.load(code), 'name': i18n.available()[code]})
+
+
 @app.get('/api/defaults')
 def defaults():
     return jsonify({'default': R.DEFAULT, 'quick': R.QUICK, 'min_mem': R.MIN_MEM, 'host': safe_host()})
@@ -39,6 +51,7 @@ def safe_host():
 
 def parse_cfg(body):
     cfg = copy.deepcopy(R.DEFAULT)
+    cfg['lang'] = i18n.normalize(body.get('lang'))
     if body.get('mode') == 'quick':
         cfg.update(copy.deepcopy(R.QUICK))
     for k in ('label', 'repeats', 'workers', 'rest', 'query_copies', 'query_reps'):
@@ -62,7 +75,8 @@ def parse_cfg(body):
 @app.post('/api/check')
 def check():
     cfg = parse_cfg(request.get_json(force=True))
-    errors, warns = run.preflight(cfg)
+    lang = cfg['lang']
+    errors, warns = run.preflight(cfg, lang)
     A, B = run.plan(cfg)
     s = cfg['systems']
     minutes = len(A) * (2.2 + cfg['rest'] / 60) + len(B) * (3.2 + cfg['rest'] / 60)
@@ -74,7 +88,7 @@ def check():
         nl = 2 if L['preload'] > 0 else 1
         minutes += nl * (L['minutes'] + 1.5 + cfg['rest'] / 60) + L['preload'] / 10_000_000 * 6 + 2 + (1 if L['preload'] else 0)
         if L['rate'] > 4000:
-            warns.append('Chay dai nen dat duoi diem gay cua A ghi tung dong (khoang 4.000 log/s); bai bao dung 2.500.')
+            warns.append(i18n.tr(lang, 'The long run should use a rate below the breaking point of A row by row (about 4,000 logs/s); the paper uses 2,500.'))
     nruns = len(A) + len(B) + (len(run.long_runs_for(cfg)) if s.get('long') else 0)
     return jsonify({'errors': errors, 'warnings': warns, 'runs': nruns, 'minutes': round(minutes), 'config': cfg})
 
@@ -84,10 +98,10 @@ def start():
     body = request.get_json(force=True)
     try:
         if body.get('resume'):
-            run.start_run(None, resume_dir=R.DATA / Path(body['resume']).name)
+            run.start_run(None, resume_dir=R.DATA / Path(body['resume']).name, lang=i18n.normalize(body.get('lang')))
         else:
             cfg = parse_cfg(body)
-            errors, _ = run.preflight(cfg)
+            errors, _ = run.preflight(cfg, cfg['lang'])
             if errors:
                 return jsonify({'ok': False, 'errors': errors}), 400
             run.start_run(cfg)
@@ -121,8 +135,9 @@ def files(name, f):
 @app.post('/api/rebuild/<name>')
 def rebuild(name):
     from report import build_report
-    build_report(R.DATA / Path(name).name)
-    return jsonify({'ok': True})
+    lang = i18n.normalize(request.args.get('lang') or (request.get_json(silent=True) or {}).get('lang'))
+    build_report(R.DATA / Path(name).name, lang)
+    return jsonify({'ok': True, 'lang': lang})
 
 
 if __name__ == '__main__':

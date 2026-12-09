@@ -19,3 +19,6 @@ bao-cao/Bao-cao-baseline-de-hieu-v5.docx
 /dot-do-dau/CHAN-DOAN.bat
 /_cap-nhat/
 ket-qua-cong-cu/*/runs/
+
+__pycache__/
+*.pyc
