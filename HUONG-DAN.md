@@ -1,7 +1,8 @@
 # Cách nhanh nhất: công cụ đo một click
 
 Chỉ cần Docker Desktop. Bấm đúp `CHAY-CONG-CU.bat` (Mac, Linux: `./chay-cong-cu.sh`), trình duyệt tự mở http://localhost:8090.
-Chọn Nhanh hoặc Đầy đủ, nhập CPU và RAM cho từng thành phần (mặc định đúng cấu hình trong báo cáo), bấm Bắt đầu.
+Trang web, thông báo, nhật ký và báo cáo có tiếng Anh và tiếng Việt (ô Language / Ngôn ngữ ở góc trên bên phải). Bản tiếng Anh của hướng dẫn này là [GUIDE.md](GUIDE.md); tổng quan, cách tái lập 135 lần chạy và từ điển cột CSV nằm trong [README.md](README.md).
+Chọn Nhanh hoặc Đầy đủ (135 lần chạy chính của bài: chế độ Đầy đủ, bỏ chọn "Chạy dài trên bảng lớn"), nhập CPU và RAM cho từng thành phần (mặc định đúng cấu hình trong báo cáo), bấm Bắt đầu.
 Công cụ tự đo A ghi từng dòng, A ghi theo lô, B (Kafka, Spark, Elasticsearch), truy vấn trên 5 triệu dòng và chạy dài trên bảng lớn,
 rồi xuất báo cáo có biểu đồ vào `ket-qua-cong-cu/<thời-gian>-<tên>/bao-cao.html`. Chi tiết: mục 21 của `bao-cao/bao-cao-final.docx`.
 
@@ -129,7 +130,9 @@ curl.exe http://localhost:8085/clock
 Nếu app không phản hồi, kiểm tra container `la-app`. Nếu Spark chưa `RUNNING` hoặc thiếu worker `ALIVE`, chưa bắn tải. Không dùng `local[*]`, vì chế độ đó không gửi tác vụ tới hai worker.
 
 
-### 5. Đo tự động đủ 6 mức tải x 5 lần (dùng cho báo cáo)
+### 5. Đo tự động 6 mức tải x 5 lần của đợt đo đầu (tới 5.000 log/s)
+
+Đây là script của đợt đo đầu. Số chính của bài (9 mức tới 8.000 log/s, 135 lần chạy) đo bằng công cụ một click ở đầu file này.
 
 Sau khi làm xong bước 1 tới 3 (dịch vụ healthy, topic, template, job Spark `RUNNING`, 2 worker `ALIVE`), ở thư mục gốc repo:
 
@@ -142,7 +145,7 @@ powershell -ExecutionPolicy Bypass -File .\dot-do-dau\chay-pipeline.ps1
 
 Mỗi lần: bắn 90 giây vào `/logs-kafka`, ghi CPU/RAM từng container mỗi 5 giây, chờ 60 giây cho pipeline xả hết rồi chạy `metrics_pipeline.py`, xóa index của lần đó, nghỉ 30 giây. Kết quả: `ket-qua/tong-hop-pipeline.csv` (số đo) và `ket-qua/pipeline/docker-stats-tong-hop.csv` (CPU trung bình từng container trong 60 giây đo, để tìm chỗ nghẽn).
 
-Đo trên máy có đủ tài nguyên: hệ thống B xin tổng cộng 6 CPU và khoảng 5,7 GB RAM. Redis không dùng khi đo (đã tách sang profile `redis`).
+Đo trên máy có đủ tài nguyên: hệ thống B (không tính PostgreSQL) xin tổng cộng 6,5 CPU và khoảng 6,4 GB RAM theo `docker-compose.yml` hiện tại, chưa kể 3 CPU cho bộ bắn tải. Redis không dùng khi đo (đã tách sang profile `redis`).
 
 ### 6. Đo 5 câu truy vấn trên Elasticsearch
 

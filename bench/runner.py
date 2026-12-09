@@ -11,6 +11,8 @@ from pathlib import Path
 import docker
 import psycopg2
 
+from i18n import tr, num
+
 OPT = Path('/opt/bench')
 LOADGEN = OPT / 'loadgen' / 'LoadGen.java'
 DATASET = OPT / 'loadgen' / 'apache_500k.jsonl.gz'
@@ -29,7 +31,7 @@ MIN_MEM = {'postgres': 256, 'app': 512, 'kafka': 768, 'elasticsearch': 1024, 'sp
            'spark_worker_1': 900, 'spark_worker_2': 900}
 
 DEFAULT = {
-    'label': 'mac-dinh',
+    'label': 'default',
     'rates': [1000, 2000, 3000, 3500, 4000, 5000, 6000, 7000, 8000],
     'repeats': 5,
     'systems': {'single': True, 'batch': True, 'pipeline': True, 'query_pg': True, 'query_es': True, 'long': True},
@@ -44,8 +46,8 @@ QUICK = {'rates': [1000, 4000], 'repeats': 2, 'query_copies': 2, 'query_reps': 5
          'long': {'rate': 2500, 'minutes': 5, 'preload': 1_000_000}}
 
 
-def vn(v):
-    return f'{v:,}'.replace(',', '.')
+def vn(v, lang='en'):
+    return num(lang, v)
 
 
 class Stop(Exception):
@@ -59,6 +61,13 @@ class Runner:
         self.stop_flag = False
         self.state = {'status': 'idle'}
         self.lock = threading.Lock()
+        self.lang = 'en'  # language of log lines and messages of the current run (set from the config)
+
+    def t(self, text, **kw):
+        return tr(self.lang, text, **kw)
+
+    def n(self, v):
+        return num(self.lang, v)
 
     # ------------------------------------------------------------------ utils
     def log(self, msg):
@@ -103,40 +112,41 @@ class Runner:
         return {'cpus': i.get('NCPU'), 'mem_gb': round(i.get('MemTotal', 0) / 2**30, 1),
                 'os': i.get('OperatingSystem'), 'docker': i.get('ServerVersion'), 'kernel': i.get('KernelVersion')}
 
-    def preflight(self, cfg):
-        """Tra ve (loi, canh_bao) truoc khi chay."""
+    def preflight(self, cfg, lang='en'):
+        """Return (errors, warnings) before a run, in the requested language."""
+        t = lambda text, **kw: tr(lang, text, **kw)
         errors, warns = [], []
         try:
             names = {c.name: c for c in self.dc.containers.list(all=True)}
         except Exception as e:
-            return [f'Khong noi chuyen duoc voi Docker: {e}'], []
+            return [t('Cannot talk to Docker: {e}', e=e)], []
         need = A_CONT + (B_CONT if cfg['systems'].get('pipeline') or cfg['systems'].get('query_es') else [])
         for n in need:
             if n not in names:
-                errors.append(f'Thieu container {n}. Chay CHAY-CONG-CU.bat (hoac chay-cong-cu.sh) de bat du cac container.')
+                errors.append(t('Container {n} is missing. Run CHAY-CONG-CU.bat (or chay-cong-cu.sh) to start all containers.', n=n))
         if cfg['systems'].get('long'):
             L = cfg.get('long') or DEFAULT['long']
             if int(L['minutes']) < 5:
-                errors.append('Chay dai can it nhat 5 phut (3 phut dau la khoi dong, khong tinh).')
+                errors.append(t('The long run needs at least 5 minutes (the first 3 minutes are warm-up and are not counted).'))
             if int(L['rate']) <= 0 or int(L['preload']) < 0:
-                errors.append('Tai va so dong nap san cua chay dai phai la so duong.')
+                errors.append(t('The long-run rate must be positive and the preload cannot be negative.'))
         info = self.host_info()
         res = cfg['resources']
         for k, (c, m) in res.items():
             if c <= 0 or c > info['cpus']:
-                errors.append(f'CPU cua {k} phai trong khoang (0, {info["cpus"]}].')
+                errors.append(t('CPU of {k} must be in the range (0, {cpus}].', k=k, cpus=info['cpus']))
             if m < MIN_MEM[k]:
-                errors.append(f'RAM cua {k} toi thieu {MIN_MEM[k]} MB.')
+                errors.append(t('RAM of {k} must be at least {mb} MB.', k=k, mb=MIN_MEM[k]))
         bench_cpu = (self.dc.containers.get('la-bench').attrs['HostConfig'].get('NanoCpus') or 0) / 1e9 if 'la-bench' in names else 0
         b_cpu = sum(res[k][0] for k in res if k != 'postgres') + res['postgres'][0]
         b_mem = sum(res[k][1] for k in res) / 1024
         if b_cpu + bench_cpu > info['cpus']:
-            warns.append(f'Tong CPU cap ({b_cpu:.2f} + {bench_cpu:.1f} cho bo ban tai) vuot so CPU Docker thay ({info["cpus"]}): cac container se tranh nhau, so do kem tin cay.')
+            warns.append(t('Total CPU allocated ({b_cpu} + {bench_cpu} for the load generator) exceeds the CPUs Docker sees ({cpus}): containers will compete and the results are less reliable.', b_cpu=f'{b_cpu:.2f}', bench_cpu=f'{bench_cpu:.1f}', cpus=info['cpus']))
         if b_mem > info['mem_gb'] * 0.9:
-            warns.append(f'Tong RAM cap ({b_mem:.1f} GB) gan hoac vuot RAM Docker ({info["mem_gb"]} GB).')
+            warns.append(t('Total RAM allocated ({b_mem} GB) is close to or above the RAM Docker sees ({mem_gb} GB).', b_mem=f'{b_mem:.1f}', mem_gb=info['mem_gb']))
         others = [c.name for c in self.dc.containers.list() if not c.name.startswith('la-')]
         if others:
-            warns.append('Co container khac dang chay (' + ', '.join(others) + '): se tranh CPU voi phep do, nen tat truoc.')
+            warns.append(t('Other containers are running ({names}): they will compete for CPU with the measurement; stop them first.', names=', '.join(others)))
         return errors, warns
 
     # ------------------------------------------------------------- docker ops
@@ -150,7 +160,7 @@ class Runner:
             if c.status == 'running':
                 c.stop(timeout=30)
             self.dc.api._raise_for_status(self.dc.api._post_json(self.dc.api._url('/containers/{0}/update', c.id), data=body))
-            self.log(f'  {SVC[k]}: {cpus} CPU, {mem} MB')
+            self.log(self.t('  {name}: {cpus} CPU, {mem} MB', name=SVC[k], cpus=cpus, mem=mem))
 
     def start(self, names):
         for n in names:
@@ -178,7 +188,7 @@ class Runner:
             if h == 'healthy' or (h is None and c.status == 'running'):
                 return
             time.sleep(5)
-        raise RuntimeError(f'{name} khong san sang sau {timeout} giay')
+        raise RuntimeError(self.t('{name} is not ready after {timeout} seconds', name=name, timeout=timeout))
 
     def wait_app(self, timeout=300):
         t0 = time.time()
@@ -189,7 +199,7 @@ class Runner:
                 return
             except Exception:
                 time.sleep(3)
-        raise RuntimeError('App khong tra loi /clock')
+        raise RuntimeError(self.t('The app does not answer /clock'))
 
     def exec(self, name, cmd, detach=False, check=True):
         r = self.cont(name).exec_run(cmd, detach=detach)
@@ -197,7 +207,7 @@ class Runner:
             return ''
         out = r.output.decode('utf-8', 'replace') if r.output else ''
         if check and r.exit_code != 0:
-            raise RuntimeError(f'Lenh trong {name} loi ({r.exit_code}): {out[-800:]}')
+            raise RuntimeError(self.t('Command inside {name} failed ({code}): {out}', name=name, code=r.exit_code, out=out[-800:]))
         return out
 
     def put_file(self, name, src, dest_name):
@@ -319,7 +329,7 @@ class Runner:
         return row
 
     def phase_a(self, plan):
-        self.log('== Giai doan A: PostgreSQL (tat cac container cua B de khong tranh CPU)')
+        self.log(self.t('== Phase A: PostgreSQL (the containers of B are stopped so they do not compete for CPU)'))
         self.stop_cont(B_CONT + ['la-redis'])
         self.apply_limits(['postgres', 'app'])
         self.start(['la-postgres'])
@@ -328,7 +338,7 @@ class Runner:
         self.wait_app()
         with self.pg() as c, c.cursor() as cur:
             cur.execute('TRUNCATE app_log')
-        self.log('Lam nong 1 lan o 1.000 log/s (khong tinh vao ket qua)')
+        self.log(self.t('One warm-up run at {rate} logs/s (not counted in the results)', rate=self.n(1000)))
         self.one_run('wa-1000', 1000, '/logs', A_CONT + ['la-bench'])
         self.sleep(self.cfg['rest'])
         done = self.done_runs()
@@ -339,11 +349,11 @@ class Runner:
             path = '/logs' if mode == 'A1' else '/logs-batch'
             with self.pg() as c, c.cursor() as cur:
                 cur.execute('TRUNCATE app_log')
-            self.log(f'{run_id}: {rate} log/s vao {path}')
+            self.log(self.t('{run_id}: {rate} logs/s to {path}', run_id=run_id, rate=rate, path=path))
             props = self.one_run(run_id, rate, path, A_CONT + ['la-bench'])
             row = self.metrics_a(run_id, rate, mode, props)
             self.append_csv('ket-qua-A.csv', [row])
-            self.log(f'  mat {row["ti_le_mat_pct"]}%  throughput {row["throughput_log_per_s"]}  p50 {row["p50_ms"]} ms  p99 {row["p99_ms"]} ms')
+            self.log(self.t('  loss {loss}%  throughput {thr}  p50 {p50} ms  p99 {p99} ms', loss=row['ti_le_mat_pct'], thr=row['throughput_log_per_s'], p50=row['p50_ms'], p99=row['p99_ms']))
             self.progress()
             self.sleep(self.cfg['rest'])
         with self.pg() as c, c.cursor() as cur:
@@ -383,7 +393,7 @@ class Runner:
         todo = [x for x in self.long_runs() if x[0] not in self.done_runs()]
         if not todo:
             return
-        self.log(f'== Chay dai: A ghi tung dong, {rate} log/s lien tuc {minutes} phut (bang trong, roi bang nap san)')
+        self.log(self.t('== Long run: A row by row, {rate} logs/s for {minutes} minutes (empty table, then preloaded table)', rate=rate, minutes=minutes))
         self.stop_cont(B_CONT + ['la-redis'])
         self.apply_limits(['postgres', 'app'])
         self.start(['la-postgres'])
@@ -395,7 +405,7 @@ class Runner:
         # app vua khoi dong lai: lam nong de lan dau (bang trong) khong bi thiet hon lan sau
         with self.pg() as c, c.cursor() as cur:
             cur.execute('TRUNCATE app_log')
-        self.log(f'Lam nong 1 lan o {vn(rate)} log/s, 90 giay (khong tinh vao ket qua)')
+        self.log(self.t('One warm-up run at {rate} logs/s, 90 seconds (not counted in the results)', rate=self.n(rate)))
         self.one_run(f'wl-{rate}', rate, '/logs', A_CONT + ['la-bench'])
         self.sleep(self.cfg['rest'])
         msql = '\n'.join(l for l in (SQL / 'metrics-theo-phut.sql').read_text().split('\n') if not l.startswith('--'))
@@ -405,15 +415,15 @@ class Runner:
             with self.pg() as c, c.cursor() as cur:
                 cur.execute('TRUNCATE app_log')
             if pre:
-                self.log(f'{run_id}: nap san {vn(pre)} dong vao app_log (vai phut)')
+                self.log(self.t('{run_id}: preloading {rows} rows into app_log (a few minutes)', run_id=run_id, rows=self.n(pre)))
                 self.exec('la-postgres', psql + ['-v', f'n={pre}', '-f', '/nap-bang-lon.sql'])
                 with self.pg() as c, c.cursor() as cur:
                     cur.execute('CHECKPOINT')
-                self.log('  cho 60 giay cho PostgreSQL ghi xong xuong dia')
+                self.log(self.t('  waiting 60 seconds for PostgreSQL to flush to disk'))
                 self.sleep(60)
             else:
-                self.log(f'{run_id}: bang trong (lan doi chung)')
-            self.log(f'  ban {rate} log/s trong {minutes} phut vao /logs')
+                self.log(self.t('{run_id}: empty table (control run)', run_id=run_id))
+            self.log(self.t('  sending {rate} logs/s for {minutes} minutes to /logs', rate=rate, minutes=minutes))
             stop_evt, samples, mon = threading.Event(), [], []
             self.sample_stats(A_CONT + ['la-bench'], stop_evt, samples)
             t0 = time.time()
@@ -459,8 +469,9 @@ class Runner:
                     'autovacuum_lan_thay': sum(1 for x in mon if x[1] > 0), 'checkpoint_tang': (max(ck) - min(ck)) if ck else '',
                     'http_2xx': props.get('http_2xx'), 'sender_skipped': props.get('skipped'), 'visible_errors': props.get('http_failed')}
             self.append_csv('chay-dai.csv', [summ])
-            self.log(f"  tu phut 4: mat {summ['ti_le_mat_pct']}%  throughput {summ['throughput_log_per_s']}  p50 {summ['p50_ms']} ms  "
-                     f"p99 {summ['p99_ms']} ms  CPU pg {summ['pg_cpu_tb_pct']}%  bang cuoi {vn(n_rows)} dong ({summ['dung_luong_mb']} MB)")
+            self.log(self.t('  from minute 4: loss {loss}%  throughput {thr}  p50 {p50} ms  p99 {p99} ms  PG CPU {cpu}%  final table {rows} rows ({mb} MB)',
+                            loss=summ['ti_le_mat_pct'], thr=summ['throughput_log_per_s'], p50=summ['p50_ms'], p99=summ['p99_ms'],
+                            cpu=summ['pg_cpu_tb_pct'], rows=self.n(n_rows), mb=summ['dung_luong_mb']))
             with self.pg() as c, c.cursor() as cur:
                 cur.execute('TRUNCATE app_log')
             self.progress()
@@ -470,7 +481,7 @@ class Runner:
     def phase_query_pg(self):
         if (self.dir / 'truy-van-pg.csv').exists():
             return
-        self.log('== Do 5 cau truy van tren PostgreSQL')
+        self.log(self.t('== Measuring the 5 queries on PostgreSQL'))
         self.start(['la-postgres'])
         self.wait_healthy('la-postgres')
         self.put_file('la-postgres', DATASET, 'apache_500k.jsonl.gz')
@@ -478,14 +489,14 @@ class Runner:
             self.put_file('la-postgres', SQL / f, f)
         psql = ['psql', '-U', 'loguser', '-d', 'logdb', '-q', '-v', 'ON_ERROR_STOP=1']
         cp, reps = self.cfg['query_copies'], self.cfg['query_reps']
-        self.log(f'  nap {cp} x 500.000 dong')
+        self.log(self.t('  loading {copies} x 500,000 rows', copies=cp))
         self.exec('la-postgres', psql + ['-v', f'copies={cp}', '-f', '/q-nap.sql'])
         self.exec('la-postgres', psql + ['-c', 'DROP TABLE IF EXISTS q_ketqua'])
-        self.log('  chay 5 cau khi CHUA co chi muc')
+        self.log(self.t('  running the 5 queries WITHOUT indexes'))
         self.exec('la-postgres', psql + ['-v', 'nhan=khong-index', '-v', f'reps={reps}', '-f', '/q-do.sql'])
-        self.log('  tao chi muc')
+        self.log(self.t('  creating indexes'))
         self.exec('la-postgres', psql + ['-f', '/q-index.sql'])
-        self.log('  chay 5 cau khi CO chi muc')
+        self.log(self.t('  running the 5 queries WITH indexes'))
         self.exec('la-postgres', psql + ['-v', 'nhan=co-index', '-v', f'reps={reps}', '-f', '/q-do.sql'])
         q = ("SELECT nhan, cau, count(*) AS so_lan, round(percentile_cont(0.5) WITHIN GROUP (ORDER BY ms)::numeric, 2) AS trung_vi_ms, "
              "round(min(ms), 2) AS min_ms, round(max(ms), 2) AS max_ms, max(ket_qua) AS ket_qua FROM q_ketqua GROUP BY nhan, cau ORDER BY nhan DESC, cau")
@@ -521,7 +532,7 @@ class Runner:
                                                      'sent_ts': {'type': 'date', 'format': 'epoch_millis'}, 'stored_ts': {'type': 'date'}}}}})
 
     def phase_b(self, plan):
-        self.log('== Giai doan B: Kafka, Spark, Elasticsearch')
+        self.log(self.t('== Phase B: Kafka, Spark, Elasticsearch'))
         self.apply_limits(['kafka', 'elasticsearch', 'spark_master', 'spark_worker_1', 'spark_worker_2', 'app'])
         self.start(['la-postgres', 'la-kafka', 'la-elasticsearch'])
         self.wait_healthy('la-kafka')
@@ -535,17 +546,17 @@ class Runner:
                                '--partitions', '2', '--replication-factor', '1'])
         d = self.exec('la-kafka', [kt, '--bootstrap-server', 'localhost:9092', '--describe', '--topic', 'logs'])
         if 'PartitionCount: 2' not in d and 'PartitionCount:2' not in d.replace(' ', ''):
-            raise RuntimeError('Topic logs khong co 2 partition: ' + d[:300])
+            raise RuntimeError(self.t('Topic logs does not have 2 partitions: {detail}', detail=d[:300]))
         self.setup_es()
-        self.log('  topic logs 2 partition, ingest pipeline va index template da san sang')
+        self.log(self.t('  topic logs with 2 partitions, ingest pipeline and index template are ready'))
         t0 = time.time()
         while not self.spark_ready()[0]:
             self.check()
             if time.time() - t0 > 300:
-                raise RuntimeError('Spark chua co 2 worker ALIVE')
+                raise RuntimeError(self.t('Spark does not have 2 ALIVE workers'))
             time.sleep(5)
         self.exec('la-spark-master', ['rm', '-rf', '/tmp/spark-checkpoints'], check=False)
-        self.log('  bat job Spark (lan dau tai thu vien, co the mat vai phut)')
+        self.log(self.t('  starting the Spark job (the first time it downloads libraries, which can take a few minutes)'))
         self.exec('la-spark-master', ['/opt/spark/bin/spark-submit', '--master', 'spark://spark-master:7077', '--deploy-mode', 'client',
                                       '--conf', 'spark.driver.host=spark-master', '--conf', 'spark.driver.bindAddress=0.0.0.0',
                                       '--conf', 'spark.jars.ivy=/tmp/spark-ivy', '--conf', 'spark.executor.memoryOverhead=128m',
@@ -556,11 +567,11 @@ class Runner:
         while not self.spark_ready()[1]:
             self.check()
             if time.time() - t0 > 600:
-                raise RuntimeError('Job Spark khong RUNNING sau 10 phut')
+                raise RuntimeError(self.t('The Spark job is not RUNNING after 10 minutes'))
             time.sleep(5)
         self.sleep(30)
         conts = ['la-postgres', 'la-app', 'la-bench'] + B_CONT
-        self.log('Lam nong 1 lan o 1.000 log/s (khong tinh vao ket qua)')
+        self.log(self.t('One warm-up run at {rate} logs/s (not counted in the results)', rate=self.n(1000)))
         self.one_run('wb-1000', 1000, '/logs-kafka', conts)
         self.sleep(65)
         self.http(ES + '/app-logs-wb-1000', 'DELETE', ok404=True)
@@ -570,16 +581,16 @@ class Runner:
                 continue
             self.check()
             if not self.spark_ready()[1]:
-                raise RuntimeError('Job Spark da dung giua chung')
-            self.log(f'{run_id}: {rate} log/s vao /logs-kafka')
+                raise RuntimeError(self.t('The Spark job stopped midway'))
+            self.log(self.t('{run_id}: {rate} logs/s to {path}', run_id=run_id, rate=rate, path='/logs-kafka'))
             self.one_run(run_id, rate, '/logs-kafka', conts)
-            self.log('  cho pipeline xa het 60 giay roi tinh so do')
+            self.log(self.t('  waiting 60 seconds for the pipeline to drain, then computing the metrics'))
             out = subprocess.run(['python', str(OPT / 'loadgen' / 'metrics_pipeline.py'), '--run-id', run_id, '--rate', str(rate),
                                   '--es', ES, '--wait-drain', '--out', str(self.dir / 'ket-qua-B.csv')],
                                  cwd=self.dir / 'runs', capture_output=True, text=True)
             (self.dir / 'runs' / f'{run_id}-metrics.txt').write_text(out.stdout + out.stderr, encoding='utf-8')
             if out.returncode != 0:
-                raise RuntimeError(f'Tinh so do {run_id} loi: {out.stderr[-500:]}')
+                raise RuntimeError(self.t('Computing the metrics of {run_id} failed: {err}', run_id=run_id, err=out.stderr[-500:]))
             for l in out.stdout.splitlines():
                 if l.startswith(('expected=', 'E2E', 'saved from')):
                     self.log('  ' + l)
@@ -591,7 +602,7 @@ class Runner:
     def phase_query_es(self):
         if (self.dir / 'truy-van-es.csv').exists():
             return
-        self.log('== Do 5 cau truy van tren Elasticsearch (tat Spark, Kafka, app de khong tranh CPU)')
+        self.log(self.t('== Measuring the 5 queries on Elasticsearch (Spark, Kafka and the app are stopped so they do not compete for CPU)'))
         self.stop_cont(['la-spark-worker-1', 'la-spark-worker-2', 'la-spark-master', 'la-kafka', 'la-app'])
         self.apply_limits(['elasticsearch'])
         self.start(['la-elasticsearch'])
@@ -605,7 +616,7 @@ class Runner:
                 p.kill()
                 raise Stop()
         if p.wait() != 0:
-            raise RuntimeError('Do truy van Elasticsearch loi')
+            raise RuntimeError(self.t('The Elasticsearch query measurement failed'))
         self.http(ES + '/log_q', 'DELETE', ok404=True)
         self.progress()
 
@@ -622,9 +633,9 @@ class Runner:
                     B.append((f'kf-{r}-r{k}', r, 'B'))
         return A, B
 
-    def start_run(self, cfg, resume_dir=None):
+    def start_run(self, cfg, resume_dir=None, lang=None):
         if self.thread and self.thread.is_alive():
-            raise RuntimeError('Dang co mot lan do chay')
+            raise RuntimeError(self.t('A measurement is already running'))
         if resume_dir:
             self.dir = Path(resume_dir)
             cfg = json.loads((self.dir / 'cau-hinh.json').read_text())
@@ -636,6 +647,7 @@ class Runner:
             cfg['bat_dau'] = datetime.now().isoformat(timespec='seconds')
             (self.dir / 'cau-hinh.json').write_text(json.dumps(cfg, indent=2, ensure_ascii=False))
         self.cfg = cfg
+        self.lang = lang or cfg.get('lang', 'en')
         A, B = self.plan(cfg)
         nl = len(self.long_runs()) if cfg['systems'].get('long') else 0
         total = len(A) + len(B) + nl + int(bool(cfg['systems'].get('query_pg'))) + int(bool(cfg['systems'].get('query_es')))
@@ -660,16 +672,16 @@ class Runner:
                 self.phase_b(B)
             if s.get('query_es'):
                 self.phase_query_es()
-            self.log('== Ve bieu do va tao bao cao')
+            self.log(self.t('== Drawing charts and building the report'))
             from report import build_report
-            build_report(self.dir)
-            self.log('XONG. Mo trang ket qua.')
+            build_report(self.dir, self.lang)
+            self.log(self.t('DONE. Open the results page.'))
         except Stop:
             status = 'stopped'
-            self.log('Da dung theo yeu cau. Bam "Tiep tuc" de chay tiep tu cho dang do.')
+            self.log(self.t('Stopped on request. Press "Resume" to continue from where it stopped.'))
         except Exception as e:
             status = 'error'
-            self.log('LOI: ' + str(e))
+            self.log(self.t('ERROR: {e}', e=e))
             self.log(traceback.format_exc()[-1500:])
         finally:
             with self.lock:

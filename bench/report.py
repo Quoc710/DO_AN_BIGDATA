@@ -1,5 +1,5 @@
-"""Tinh thong ke va tao trang bao cao HTML (tu chua anh) cho mot lan do."""
-import base64, io, json, sys
+"""Compute statistics and build the self-contained HTML report (charts embedded) for one measurement."""
+import base64, io, json, sys, textwrap
 from pathlib import Path
 
 import matplotlib
@@ -10,10 +10,19 @@ import numpy as np
 import pandas as pd
 from scipy import stats as st
 
+from i18n import tr, num, normalize
+
+LANG = 'en'  # language of the report being built (set by build_report)
+
+
+def _(text, **kw):
+    return tr(LANG, text, **kw)
+
 REF = Path(__file__).parent / 'reference'
 INK, MUTED, GRID = '#1f1f1d', '#6b6a63', '#e6e5e0'
 COL = {'A1': '#2a78d6', 'A2': '#7a5bd6', 'B': '#eb6834'}
-LAB = {'A1': 'A: ghi từng dòng', 'A2': 'A: ghi theo lô', 'B': 'B: Kafka, Spark, Elasticsearch'}
+def LAB():
+    return {'A1': _('A: row by row'), 'A2': _('A: batched'), 'B': _('B: Kafka, Spark, Elasticsearch')}
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'axes.edgecolor': GRID, 'axes.labelcolor': MUTED,
                      'xtick.color': MUTED, 'ytick.color': MUTED, 'axes.titlecolor': INK})
 DEFAULT_RES = {'postgres': [1.0, 512], 'app': [1.5, 768], 'kafka': [1.0, 1024], 'elasticsearch': [1.5, 1200],
@@ -21,7 +30,7 @@ DEFAULT_RES = {'postgres': [1.0, 512], 'app': [1.5, 768], 'kafka': [1.0, 1024], 
 
 
 def vn(v, d=0):
-    return f'{v:,.{d}f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+    return num(LANG, v, d)
 
 
 def ci(x):
@@ -91,26 +100,28 @@ def base_ax(ax, rates, title, ylab):
     ax.set_title(title, loc='left', fontsize=11)
     ax.set_ylabel(ylab)
     ax.set_xticks(rates)
-    ax.set_xticklabels([vn(r) for r in rates], fontsize=8.5)
-    ax.set_xlabel('Tải đặt (log/s)')
+    gaps = np.diff(rates) if len(rates) > 1 else [1]
+    tight = min(gaps) / max(rates[-1] - rates[0], 1) < 0.09  # neighbouring labels would overlap
+    ax.set_xticklabels([vn(r) for r in rates], fontsize=8.5, rotation=35 if tight else 0, ha='right' if tight else 'center')
+    ax.set_xlabel(_('Offered load (logs/s)'))
 
 
 def chart_line(S, R, key, title, ylab, logy=False, ideal=False):
     rates = sorted(S.rate.unique())
     fig, ax = plt.subplots(figsize=(6.8, 3.9))
     if ideal:
-        ax.plot(rates, rates, ls='--', color=MUTED, lw=1, label='Lý tưởng (lưu bằng tải đặt)')
+        ax.plot(rates, rates, ls='--', color=MUTED, lw=1, label=_('Ideal (stored = offered)'))
     for s in ['A1', 'A2', 'B']:
         g = S[S.sys == s].sort_values('rate')
         if g.empty:
             continue
-        ax.errorbar(g.rate, g[key], yerr=g.get(key + '_ci'), color=COL[s], marker='o', ms=4, lw=1.8, capsize=3, label=LAB[s])
+        ax.errorbar(g.rate, g[key], yerr=g.get(key + '_ci'), color=COL[s], marker='o', ms=4, lw=1.8, capsize=3, label=LAB()[s])
         if R is not None and not R.empty:
             r = R[(R.sys == s) & (R.rate.isin(rates))].sort_values('rate')
             if not r.empty:
                 ax.plot(r.rate, r[key], color=COL[s], lw=1, ls=':', alpha=0.6)
     if R is not None and not R.empty:
-        ax.plot([], [], color=MUTED, ls=':', lw=1, label='Số trong bài báo (máy tham chiếu)')
+        ax.plot([], [], color=MUTED, ls=':', lw=1, label=_('Numbers in the paper (reference machine)'))
     if logy:
         ax.set_yscale('log')
         ax.yaxis.set_minor_locator(NullLocator())
@@ -128,9 +139,9 @@ def chart_loss(S):
     w = gap * 0.8 / max(len(systems), 1)
     for i, s in enumerate(systems):
         g = S[S.sys == s].set_index('rate').reindex(rates)
-        ax.bar(np.array(rates) + (i - (len(systems) - 1) / 2) * w, g.loss, w, color=COL[s], label=LAB[s],
+        ax.bar(np.array(rates) + (i - (len(systems) - 1) / 2) * w, g.loss, w, color=COL[s], label=LAB()[s],
                yerr=g.loss_ci, error_kw=dict(ecolor=INK, lw=0.8, capsize=2))
-    base_ax(ax, rates, 'Tỉ lệ mất log (trung bình, ± KTC 95%)', '%')
+    base_ax(ax, rates, _('Loss rate (mean, ± 95% CI)'), '%')
     ax.legend(frameon=False, fontsize=8, loc='upper left')
     return png(fig)
 
@@ -159,21 +170,21 @@ def chart_query(d):
     pg, es = d / 'truy-van-pg.csv', d / 'truy-van-es.csv'
     if not pg.exists() and not es.exists():
         return None, None
-    labs = ['Q1 tìm chữ hiếm', 'Q2 tìm cụm phổ biến', 'Q3 đếm theo level', 'Q4 theo service 1 ngày', 'Q5 100 log mới nhất']
-    T = pd.DataFrame({'Câu': labs})
+    labs = [_('Q1 rare word'), _('Q2 common phrase'), _('Q3 count by level'), _('Q4 by service, 1 day'), _('Q5 latest 100 logs')]
+    T = pd.DataFrame({_('Query'): labs})
     series = []
     if pg.exists():
         q = pd.read_csv(pg).sort_values('cau')
         no = q[q.nhan == 'khong-index'].trung_vi_ms.astype(float).values
         co = q[q.nhan == 'co-index'].trung_vi_ms.astype(float).values
-        T['PostgreSQL không chỉ mục (ms)'] = no
-        T['PostgreSQL có chỉ mục (ms)'] = co
-        series += [(no, '#2a78d6', 'PostgreSQL không chỉ mục'), (co, '#7a5bd6', 'PostgreSQL có chỉ mục')]
+        T[_('PostgreSQL without index (ms)')] = no
+        T[_('PostgreSQL with index (ms)')] = co
+        series += [(no, '#2a78d6', _('PostgreSQL without index')), (co, '#7a5bd6', _('PostgreSQL with index'))]
     if es.exists():
         e = pd.read_csv(es).sort_values('cau')
         ev = e.trung_vi_ms.astype(float).values
         T['Elasticsearch (ms)'] = ev
-        T['Số kết quả'] = e.ket_qua.values
+        T[_('Result count')] = e.ket_qua.values
         series.append((ev, '#eb6834', 'Elasticsearch'))
     x = np.arange(5)
     w = 0.8 / len(series)
@@ -189,10 +200,11 @@ def chart_query(d):
         ax.spines[s].set_visible(False)
     ax.tick_params(length=0)
     ax.set_xticks(x)
-    ax.set_xticklabels([l.replace(' ', '\n', 1) for l in labs], fontsize=8)
-    ax.set_ylabel('ms (thang log)')
-    ax.set_title('Thời gian truy vấn (trung vị)', loc='left', fontsize=11)
-    ax.legend(frameon=False, fontsize=8)
+    ax.set_xticklabels([l.split(' ', 1)[0] + '\n' + textwrap.fill(l.split(' ', 1)[1], 13) for l in labs], fontsize=8)
+    ax.set_ylabel(_('ms (log scale)'))
+    ax.set_ylim(0.05, max(float(np.max(v)) for v, _c, _l in series) * 40)  # head-room so the legend does not cover bars
+    ax.set_title(_('Query time (median)'), loc='left', fontsize=11)
+    ax.legend(frameon=False, fontsize=8, loc='upper right')
     return png(fig), T
 
 
@@ -203,10 +215,14 @@ def tests(df):
             x, y = df[(df.he_thong == a) & (df.rate == r)], df[(df.he_thong == b) & (df.rate == r)]
             if len(x) < 3 or len(y) < 3:
                 continue
-            row = {'Tải': vn(r), 'So sánh': f'{a} với {b}'}
-            for c, lab in [('throughput_log_per_s', 'p throughput'), ('ti_le_mat_pct', 'p mất log'), ('p50_ms', 'p p50')]:
+            row = {_('Load'): vn(r), _('Comparison'): _('{a} vs {b}', a=a, b=b)}
+            for c, lab in [('throughput_log_per_s', _('p throughput')), ('ti_le_mat_pct', _('p loss')), ('p50_ms', _('p p50'))]:
                 try:
-                    row[lab] = f'{st.mannwhitneyu(x[c], y[c], alternative="two-sided").pvalue:.3f}'.replace('.', ',')
+                    # all values identical (e.g. 0% loss on both sides): the difference is exactly zero, p = 1
+                    # (newer SciPy versions return NaN here, older ones returned 1)
+                    same = np.ptp(np.concatenate([x[c].to_numpy(float), y[c].to_numpy(float)])) == 0
+                    p = 1.0 if same else st.mannwhitneyu(x[c], y[c], alternative='two-sided').pvalue
+                    row[lab] = num(LANG, p, 3)
                 except ValueError:
                     row[lab] = 'n/a'
             out.append(row)
@@ -220,7 +236,7 @@ def long_section(d):
     S = pd.read_csv(p)
     P = pd.read_csv(d / 'chay-dai-theo-phut.csv') if (d / 'chay-dai-theo-phut.csv').exists() else pd.DataFrame()
     M = pd.read_csv(d / 'chay-dai-theo-doi.csv') if (d / 'chay-dai-theo-doi.csv').exists() else pd.DataFrame()
-    name = lambda r: 'Bảng trống' if r.nap_san == 0 else f'Bảng nạp sẵn {vn(r.nap_san)} dòng'
+    name = lambda r: _('Empty table') if r.nap_san == 0 else _('Table preloaded with {rows} rows', rows=vn(r.nap_san))
     colr = lambda pre: '#2a78d6' if pre == 0 else '#eb6834'
     ref = None
     try:
@@ -231,61 +247,61 @@ def long_section(d):
         pass
     rows = []
     for _, r in S.iterrows():
-        rows.append({'Lần': name(r), 'Dòng cuối': vn(r.tong_dong_cuoi), 'Dung lượng': f'{vn(r.dung_luong_mb)} MB',
-                     'Mất log': f'{vn(r.ti_le_mat_pct, 2)}%', 'Throughput': vn(r.throughput_log_per_s),
-                     'p50 (ms)': vn(r.p50_ms, 1), 'p95 (ms)': vn(r.p95_ms, 1), 'p99 TB (ms)': vn(r.p99_ms, 1), 'p99 cao nhất (ms)': vn(r.p99_max_ms, 1),
-                     'CPU PostgreSQL': f'{vn(r.pg_cpu_tb_pct)}%', 'CPU app': f'{vn(r.app_cpu_tb_pct)}%',
-                     'Autovacuum (lần thấy)': str(int(r.autovacuum_lan_thay)), 'Checkpoint': '' if pd.isna(r.checkpoint_tang) else str(int(r.checkpoint_tang))})
+        rows.append({_('Run'): name(r), _('Final rows'): vn(r.tong_dong_cuoi), _('Size'): f'{vn(r.dung_luong_mb)} MB',
+                     _('Loss'): f'{vn(r.ti_le_mat_pct, 2)}%', 'Throughput': vn(r.throughput_log_per_s),
+                     'p50 (ms)': vn(r.p50_ms, 1), 'p95 (ms)': vn(r.p95_ms, 1), _('p99 mean (ms)'): vn(r.p99_ms, 1), _('p99 max (ms)'): vn(r.p99_max_ms, 1),
+                     _('PostgreSQL CPU'): f'{vn(r.pg_cpu_tb_pct)}%', _('App CPU'): f'{vn(r.app_cpu_tb_pct)}%',
+                     _('Autovacuum (times seen)'): str(int(r.autovacuum_lan_thay)), 'Checkpoint': '' if pd.isna(r.checkpoint_tang) else str(int(r.checkpoint_tang))})
     if ref is not None:
-        for tag, lab in [('trong', 'Đợt đầu: bảng trống'), ('lon', 'Đợt đầu: bảng 10 triệu dòng')]:
+        for tag, lab in [('trong', _('First round: empty table')), ('lon', _('First round: 10-million-row table'))]:
             g = ref[(ref.bang == tag) & (ref.phut >= 4)]
-            rows.append({'Lần': lab, 'Mất log': f'{vn(100 * (1 - g.da_luu.sum() / g.can_nhan.sum()), 2)}%', 'Throughput': vn(g.throughput_log_per_s.mean()),
-                         'p50 (ms)': vn(g.p50_ms.mean(), 1), 'p95 (ms)': vn(g.p95_ms.mean(), 1), 'p99 TB (ms)': vn(g.p99_ms.mean(), 1),
-                         'p99 cao nhất (ms)': vn(g.p99_ms.max(), 1)})
+            rows.append({_('Run'): lab, _('Loss'): f'{vn(100 * (1 - g.da_luu.sum() / g.can_nhan.sum()), 2)}%', 'Throughput': vn(g.throughput_log_per_s.mean()),
+                         'p50 (ms)': vn(g.p50_ms.mean(), 1), 'p95 (ms)': vn(g.p95_ms.mean(), 1), _('p99 mean (ms)'): vn(g.p99_ms.mean(), 1),
+                         _('p99 max (ms)'): vn(g.p99_ms.max(), 1)})
     T = pd.DataFrame(rows)
     L = S.iloc[0]
-    out = [f'<section><h2>Chạy dài trên bảng lớn</h2><p class="note">A ghi từng dòng, {vn(L.rate)} log/s liên tục {L.phut} phút mỗi lần. '
-           'Số trong bảng tính từ phút 4 (3 phút đầu là khởi động). Mất log, throughput, độ trễ tính theo từng phút rồi lấy trung bình.'
-           + (' Hai dòng "Đợt đầu" là số trong bài (bộ bắn tải chạy trên Windows; độ trễ lần bảng trống đã trừ 61 ms sai số đồng hồ).' if ref is not None else '')
+    out = [f'<section><h2>{_("Long run on a large table")}</h2><p class="note">' + _('A row by row, {rate} logs/s continuously for {minutes} minutes per run. ', rate=vn(L.rate), minutes=L.phut)
+           + _('Numbers in the table start from minute 4 (the first 3 minutes are warm-up). Loss, throughput and latency are computed per minute and then averaged.')
+           + (_(' The two "First round" rows are the numbers in the paper (load generator running on Windows; the latency of the empty-table run has 61 ms of clock error subtracted).') if ref is not None else '')
            + '</p>' + table_html(T)]
     if not P.empty:
         fig, axs = plt.subplots(1, 2, figsize=(9.6, 3.6))
-        for k, (ax, col, title) in enumerate([(axs[0], 'p50_ms', 'p50 theo phút'), (axs[1], 'p99_ms', 'p99 theo phút')]):
+        for k, (ax, col, title) in enumerate([(axs[0], 'p50_ms', _('p50 per minute')), (axs[1], 'p99_ms', _('p99 per minute'))]):
             for run, g in P.groupby('run_id', sort=False):
                 pre = g.nap_san.iloc[0]
-                ax.plot(g.phut, g[col], color=colr(pre), lw=1.8, marker='o', ms=2.5, label=('Bảng trống' if pre == 0 else f'Nạp sẵn {vn(pre / 1e6, 1)} triệu dòng'))
+                ax.plot(g.phut, g[col], color=colr(pre), lw=1.8, marker='o', ms=2.5, label=(_('Empty table') if pre == 0 else _('Preloaded {millions} million rows', millions=vn(pre / 1e6, 1))))
             if ref is not None:
                 for tag, pre in [('trong', 0), ('lon', 1)]:
                     g = ref[ref.bang == tag]
                     ax.plot(g.phut, g[col], color=colr(pre), lw=1, ls=':', alpha=0.7)
-                ax.plot([], [], color=MUTED, ls=':', lw=1, label='Đợt đầu (trong bài)')
+                ax.plot([], [], color=MUTED, ls=':', lw=1, label=_('First round (in the paper)'))
             ax.grid(axis='y', color=GRID, lw=0.8); ax.set_axisbelow(True)
             for sp in ('top', 'right', 'left'):
                 ax.spines[sp].set_visible(False)
-            ax.tick_params(length=0); ax.set_title(title, loc='left', fontsize=11); ax.set_xlabel('Phút'); ax.set_ylabel('ms')
+            ax.tick_params(length=0); ax.set_title(title, loc='left', fontsize=11); ax.set_xlabel(_('Minute')); ax.set_ylabel('ms')
             vals = pd.concat([P[col], ref[col]]) if ref is not None else P[col]
             top = vals.quantile(0.9) * 1.8 if len(vals) > 5 else None
             if top:
                 ax.set_ylim(0, max(top, 1))
             if k == 0:
                 ax.legend(frameon=False, fontsize=8)
-        out.append(f'<img src="data:image/png;base64,{png(fig)}"><p class="note">Trục dọc cắt ở mức gần cao nhất để thấy xu hướng; vài điểm khởi động có thể nằm ngoài khung.</p>')
+        out.append(f'<img src="data:image/png;base64,{png(fig)}"><p class="note">' + _('The vertical axis is cut near the top to show the trend; a few warm-up points may fall outside the frame.') + '</p>')
     if not M.empty:
         fig, axs = plt.subplots(1, 2, figsize=(9.6, 3.4))
         for run, g in M.groupby('run_id', sort=False):
             pre = S[S.run_id == run].nap_san.iloc[0] if run in set(S.run_id) else 0
-            lab = 'Bảng trống' if pre == 0 else f'Nạp sẵn {vn(pre / 1e6, 1)} triệu dòng'
+            lab = _('Empty table') if pre == 0 else _('Preloaded {millions} million rows', millions=vn(pre / 1e6, 1))
             axs[0].plot(g.giay / 60, pd.to_numeric(g.pg_cpu_pct, errors='coerce'), color=colr(pre), lw=1.2, label=lab)
         if not P.empty:
             for run, g in P.groupby('run_id', sort=False):
                 pre = g.nap_san.iloc[0]
                 axs[1].plot(g.phut, g.throughput_log_per_s, color=colr(pre), lw=1.8, marker='o', ms=2.5)
             axs[1].axhline(S.rate.iloc[0], color=MUTED, ls='--', lw=1)
-        for ax, title, yl in [(axs[0], 'CPU PostgreSQL (mỗi 5 giây)', '% (100% = 1 CPU)'), (axs[1], 'Throughput theo phút', 'log/s')]:
+        for ax, title, yl in [(axs[0], _('PostgreSQL CPU (every 5 seconds)'), _('% (100% = 1 CPU)')), (axs[1], _('Throughput per minute'), _('logs/s'))]:
             ax.grid(axis='y', color=GRID, lw=0.8); ax.set_axisbelow(True)
             for sp in ('top', 'right', 'left'):
                 ax.spines[sp].set_visible(False)
-            ax.tick_params(length=0); ax.set_title(title, loc='left', fontsize=11); ax.set_xlabel('Phút'); ax.set_ylabel(yl)
+            ax.tick_params(length=0); ax.set_title(title, loc='left', fontsize=11); ax.set_xlabel(_('Minute')); ax.set_ylabel(yl)
         axs[0].set_ylim(0, 110); axs[0].legend(frameon=False, fontsize=8)
         out.append(f'<img src="data:image/png;base64,{png(fig)}">')
     return ''.join(out) + '</section>'
@@ -295,56 +311,58 @@ def table_html(df):
     return df.to_html(index=False, border=0, classes='t', na_rep='')
 
 
-def build_report(d):
+def build_report(d, lang=None):
+    global LANG
     d = Path(d)
     cfg = json.loads((d / 'cau-hinh.json').read_text())
+    LANG = normalize(lang or cfg.get('lang'))
     df = load_runs(d)
     parts = []
     same = cfg.get('resources') == DEFAULT_RES
     R = reference() if same else None
     m = cfg.get('may', {})
     res_rows = ''.join(f'<tr><td>{k}</td><td>{v[0]}</td><td>{v[1]} MB</td></tr>' for k, v in cfg['resources'].items())
-    parts.append(f'''<section><h2>Cấu hình đã chạy</h2>
-<p>Máy: {m.get("cpus")} CPU cho Docker, RAM {m.get("mem_gb")} GB, {m.get("os")}, Docker {m.get("docker")}. Bắt đầu: {cfg.get("bat_dau")}.
-Mức tải: {", ".join(vn(r) for r in cfg["rates"])} log/s; {cfg["repeats"]} lần mỗi mức; mỗi lần 90 giây (30 khởi động + 60 đo).</p>
-<table class="t"><tr><th>Thành phần</th><th>CPU</th><th>RAM</th></tr>{res_rows}</table>
-<p class="note">{"Cấu hình trùng bài báo: các đường chấm mờ là số trong bài (máy tham chiếu Ryzen 5 7535HS) để so tỉ lệ." if same else "Cấu hình khác bài báo, nên không vẽ số tham chiếu."}</p></section>''')
+    parts.append(f'''<section><h2>{_("Configuration that was run")}</h2>
+<p>{_("Machine: {cpus} CPUs for Docker, {mem} GB RAM, {os}, Docker {docker}. Started: {started}.", cpus=m.get("cpus"), mem=m.get("mem_gb"), os=m.get("os"), docker=m.get("docker"), started=cfg.get("bat_dau"))}
+{_("Loads: {rates} logs/s; {repeats} runs per level; each run 90 seconds (30 warm-up + 60 measured).", rates=", ".join(vn(r) for r in cfg["rates"]), repeats=cfg["repeats"])}</p>
+<table class="t"><tr><th>{_("Component")}</th><th>CPU</th><th>RAM</th></tr>{res_rows}</table>
+<p class="note">{_("Same configuration as the paper: the faint dotted lines are the paper's numbers (reference machine Ryzen 5 7535HS) for comparison.") if same else _("The configuration differs from the paper, so the reference numbers are not drawn.")}</p></section>''')
     if not df.empty:
         S = summarize(df)
         show = S.copy()
-        show['Hệ thống'] = show.sys.map(LAB)
-        show['Tải'] = show.rate.map(vn)
-        show['Mất log'] = [f'{vn(a, 2)} ± {vn(b, 2)}%' if not np.isnan(b) else f'{vn(a, 2)}%' for a, b in zip(show.loss, show.loss_ci)]
+        show[_('System')] = show.sys.map(LAB())
+        show[_('Load')] = show.rate.map(vn)
+        show[_('Loss')] = [f'{vn(a, 2)} ± {vn(b, 2)}%' if not np.isnan(b) else f'{vn(a, 2)}%' for a, b in zip(show.loss, show.loss_ci)]
         show['Throughput'] = [f'{vn(a)} ± {vn(b)}' if not np.isnan(b) else vn(a) for a, b in zip(show.thr, show.thr_ci)]
         show['p50 (ms)'] = [f'{vn(a, 1)} ± {vn(b, 1)}' if not np.isnan(b) else vn(a, 1) for a, b in zip(show.p50, show.p50_ci)]
         show['p95 (ms)'] = show.p95.map(lambda v: vn(v, 1))
-        show['p99 trung vị (ms)'] = show.p99_med.map(lambda v: vn(v, 1))
-        show['Số lần'] = show.n
-        parts.append('<section><h2>Ghi log</h2>' + table_html(show[['Hệ thống', 'Tải', 'Số lần', 'Mất log', 'Throughput', 'p50 (ms)', 'p95 (ms)', 'p99 trung vị (ms)']]))
-        parts.append(f'<img src="data:image/png;base64,{chart_line(S, R, "thr", "Throughput (trung bình, ± KTC 95%)", "log/s", ideal=True)}">')
-        parts.append(f'<img src="data:image/png;base64,{chart_line(S, R, "p50", "Độ trễ p50 (thang log)", "ms", logy=True)}">')
+        show[_('p99 median (ms)')] = show.p99_med.map(lambda v: vn(v, 1))
+        show[_('Runs')] = show.n
+        parts.append(f'<section><h2>{_("Log ingestion")}</h2>' + table_html(show[[_('System'), _('Load'), _('Runs'), _('Loss'), 'Throughput', 'p50 (ms)', 'p95 (ms)', _('p99 median (ms)')]]))
+        parts.append(f'<img src="data:image/png;base64,{chart_line(S, R, "thr", _("Throughput (mean, ± 95% CI)"), _("logs/s"), ideal=True)}">')
+        parts.append(f'<img src="data:image/png;base64,{chart_line(S, R, "p50", _("Latency p50 (log scale)"), "ms", logy=True)}">')
         parts.append(f'<img src="data:image/png;base64,{chart_loss(S)}">')
         T = tests(df)
         if not T.empty:
-            parts.append('<h3>Kiểm định Mann-Whitney (2 phía)</h3><p class="note">p nhỏ hơn 0,05 nghĩa là khác biệt khó do may rủi. Với 5 lần mỗi bên, p nhỏ nhất có thể là 0,008.</p>' + table_html(T))
+            parts.append(f'<h3>{_("Mann-Whitney test (two-sided)")}</h3><p class="note">' + _('A p below 0.05 means the difference is unlikely to be due to chance. With 5 runs per side, the smallest possible p is 0.008. No correction for multiple comparisons; a non-significant result does not prove equivalence.') + '</p>' + table_html(T))
         else:
-            parts.append('<p class="note">Cần ít nhất 3 lần mỗi mức để làm kiểm định thống kê.</p>')
+            parts.append('<p class="note">' + _('At least 3 runs per level are needed for a statistical test.') + '</p>')
         parts.append('</section>')
-        for prefix, title in [('pg', 'CPU từng container khi A ghi từng dòng'), ('pgb', 'CPU từng container khi A ghi theo lô'),
-                              ('kf', 'CPU từng container khi chạy B')]:
+        for prefix, title in [('pg', _('CPU per container, A row by row')), ('pgb', _('CPU per container, A batched')),
+                              ('kf', _('CPU per container, B'))]:
             r = chart_cpu(d, prefix, title)
             if r:
                 img, P = r
                 P.index = [vn(i) for i in P.index]
                 parts.append(f'<section><h2>{title}</h2><img src="data:image/png;base64,{img}">'
-                             + P.reset_index().rename(columns={'index': 'Tải (log/s)'}).to_html(index=False, border=0, classes='t') + '</section>')
+                             + P.reset_index().rename(columns={'index': _('Load (logs/s)')}).to_html(index=False, border=0, classes='t') + '</section>')
     parts.append(long_section(d))
     img, T = chart_query(d)
     if img:
-        parts.append(f'<section><h2>Truy vấn ({cfg.get("query_copies", 10) * 500_000:,} dòng)</h2><img src="data:image/png;base64,{img}">'.replace(',', '.')
+        parts.append(f'<section><h2>{_("Queries ({rows} rows)", rows=vn(cfg.get("query_copies", 10) * 500_000))}</h2><img src="data:image/png;base64,{img}">'
                      + table_html(T) + '</section>')
-    html = f'''<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kết quả đo {d.name}</title><style>
+    html = f'''<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{_('Results')} {d.name}</title><style>
 :root{{--bg:#fafaf8;--fg:#1f1f1d;--mut:#6b6a63;--line:#e6e5e0;--card:#fff}}
 @media (prefers-color-scheme: dark){{:root{{--bg:#1b1b19;--fg:#ecebe6;--mut:#a3a29b;--line:#34332f;--card:#232320}} img{{background:#fff;border-radius:6px}}}}
 body{{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}}
@@ -353,12 +371,13 @@ section{{background:var(--card);border:1px solid var(--line);border-radius:10px;
 img{{max-width:100%;display:block;margin:12px 0}} .note{{color:var(--mut);font-size:13.5px}}
 table.t{{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}} table.t th,table.t td{{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}}
 table.t th:first-child,table.t td:first-child{{text-align:left}} a{{color:#2a78d6}}
-</style></head><body><main><h1>Kết quả đo: {d.name}</h1>
-<p class="note">Tạo tự động bởi công cụ đo Log Analytics. Dữ liệu thô: ket-qua-A.csv, ket-qua-B.csv, docker-stats.csv, chay-dai*.csv, truy-van-*.csv trong cùng thư mục.</p>
+</style></head><body><main><h1>{_('Results')}: {d.name}</h1>
+<p class="note">{_('Generated automatically by the Log Analytics benchmark tool. Raw data: ket-qua-A.csv, ket-qua-B.csv, docker-stats.csv, chay-dai*.csv, truy-van-*.csv in the same folder.')}</p>
 {"".join(parts)}</main></body></html>'''
     (d / 'bao-cao.html').write_text(html, encoding='utf-8')
     return d / 'bao-cao.html'
 
 
 if __name__ == '__main__':
-    print(build_report(sys.argv[1]))
+    # usage: python report.py <results-folder> [lang]
+    print(build_report(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None))
