@@ -22,3 +22,4 @@ ket-qua-cong-cu/*/runs/
 
 __pycache__/
 *.pyc
+/results.csv

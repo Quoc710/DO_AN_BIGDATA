@@ -130,8 +130,6 @@ The interface, messages, run log and report text live in `bench/lang/<code>.json
 
 One machine and one session; the load generator and all systems share the same laptop. Kafka has a single broker and Elasticsearch has no replica, so durability is not equal across A and B (A answers after the PostgreSQL commit, B after Kafka acknowledges). Resources of PostgreSQL and Elasticsearch are not equal in the query test. Query times are reported by the databases, not measured at the client for both. Only CPU is analysed in depth. See the paper for the full list.
 
-`results.csv` at the top level is the run log that `LoadGen.java` appends to in its working directory during early test runs (each row has one more field than the header, which is why GitHub flags it); it is not used for any result in the paper. Use the CSV files listed above.
-
 ## License
 
 No license file has been added yet, so by default the authors keep all rights. Add a `LICENSE` file before others reuse the code.
