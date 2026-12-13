@@ -1,0 +1,6 @@
+nhan,cau,so_lan,trung_vi_ms,min_ms,max_ms,ket_qua,trung_vi_client_ms
+elasticsearch,Q1 tim chu forbidden,30,1.00,1.00,3.00,80000,45.77
+elasticsearch,Q2 tim cum error state,30,1.00,1.00,46.00,1347500,44.31
+elasticsearch,Q3 dem theo level,30,2.00,1.00,2.00,2,47.61
+elasticsearch,Q4 dem theo service 1 ngay,30,3.00,3.00,16.00,6,48.28
+elasticsearch,Q5 100 log error moi nhat,30,9.00,7.00,15.00,100,55.74

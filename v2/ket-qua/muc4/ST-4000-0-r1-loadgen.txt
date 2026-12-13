@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-4000-0-r1: 4,000 log/s trong 90 giay = 360,000 log
+    5s  da gui 18,624  ok 18,264  loi 0  bo qua 1,423  worker dang ban 360/400
+   10s  da gui 38,577  ok 38,562  loi 0  bo qua 1,423  worker dang ban 15/400
+   15s  da gui 58,577  ok 58,505  loi 0  bo qua 1,423  worker dang ban 73/400
+   20s  da gui 78,577  ok 78,517  loi 0  bo qua 1,423  worker dang ban 60/400
+   25s  da gui 98,578  ok 98,410  loi 0  bo qua 1,423  worker dang ban 168/400
+   30s  da gui 118,577  ok 118,495  loi 0  bo qua 1,423  worker dang ban 82/400
+   35s  da gui 138,577  ok 138,519  loi 0  bo qua 1,423  worker dang ban 58/400
+   40s  da gui 158,577  ok 158,485  loi 0  bo qua 1,423  worker dang ban 92/400
+   45s  da gui 178,577  ok 178,416  loi 0  bo qua 1,423  worker dang ban 161/400
+   50s  da gui 198,576  ok 198,482  loi 0  bo qua 1,423  worker dang ban 94/400
+   55s  da gui 218,576  ok 218,507  loi 0  bo qua 1,423  worker dang ban 69/400
+   60s  da gui 238,577  ok 238,480  loi 0  bo qua 1,423  worker dang ban 97/400
+   65s  da gui 258,576  ok 258,353  loi 0  bo qua 1,423  worker dang ban 223/400
+   70s  da gui 278,576  ok 278,515  loi 0  bo qua 1,423  worker dang ban 61/400
+   75s  da gui 298,577  ok 298,477  loi 0  bo qua 1,423  worker dang ban 100/400
+   80s  da gui 318,577  ok 318,496  loi 0  bo qua 1,423  worker dang ban 81/400
+   85s  da gui 338,577  ok 338,513  loi 0  bo qua 1,423  worker dang ban 64/400
+   90s  da gui 358,576  ok 358,470  loi 0  bo qua 1,423  worker dang ban 107/400
+
+===== TONG KET ST-4000-0-r1 =====
+Tai dat (offered load) : 4,000 log/s, thuc te ban 4,000 log/s
+Tong so log can gui    : 360,000
+Gui di / OK / loi      : 358,577 / 358,577 / 0
+Bo qua (qua tai phia gui): 1,423   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-4000-0-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-4000-0-r1.properties

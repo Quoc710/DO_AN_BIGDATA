@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-5000-500-r3: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,672  ok 21,498  loi 0  bo qua 3,232  worker dang ban 174/400
+   10s  da gui 46,552  ok 46,152  loi 0  bo qua 3,232  worker dang ban 400/400
+   15s  da gui 71,408  ok 71,200  loi 0  bo qua 3,592  worker dang ban 208/400
+   20s  da gui 96,408  ok 96,219  loi 0  bo qua 3,592  worker dang ban 189/400
+   25s  da gui 121,408  ok 121,213  loi 0  bo qua 3,592  worker dang ban 195/400
+   30s  da gui 146,355  ok 145,955  loi 0  bo qua 3,592  worker dang ban 400/400
+   35s  da gui 171,382  ok 171,139  loi 0  bo qua 3,618  worker dang ban 243/400
+   40s  da gui 196,382  ok 196,171  loi 0  bo qua 3,618  worker dang ban 211/400
+   45s  da gui 221,382  ok 221,188  loi 0  bo qua 3,618  worker dang ban 194/400
+   50s  da gui 246,348  ok 246,238  loi 0  bo qua 3,652  worker dang ban 110/400
+   55s  da gui 271,348  ok 271,134  loi 0  bo qua 3,652  worker dang ban 214/400
+   60s  da gui 296,348  ok 296,102  loi 0  bo qua 3,652  worker dang ban 246/400
+   65s  da gui 321,348  ok 321,135  loi 0  bo qua 3,652  worker dang ban 213/400
+   70s  da gui 346,336  ok 346,138  loi 0  bo qua 3,664  worker dang ban 198/400
+   75s  da gui 371,336  ok 371,136  loi 0  bo qua 3,664  worker dang ban 200/400
+   80s  da gui 396,336  ok 396,120  loi 0  bo qua 3,664  worker dang ban 216/400
+   85s  da gui 421,336  ok 421,111  loi 0  bo qua 3,664  worker dang ban 225/400
+   90s  da gui 446,335  ok 446,138  loi 0  bo qua 3,664  worker dang ban 197/400
+
+===== TONG KET ST-5000-500-r3 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,336 / 446,336 / 0
+Bo qua (qua tai phia gui): 3,664   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-5000-500-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-5000-500-r3.properties

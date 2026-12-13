@@ -1,0 +1,15 @@
+COPY 5M dong: 30.6 s
+GIN trigram message: 81.2 s
+btree (level, ts): 6.3 s
+btree (ts, service_id): 4.1 s
+cot msg_tsv (generated): 136.1 s
+GIN tsvector: 23.0 s
+VACUUM ANALYZE: 5.3 s
+rows=5000000
+table_bytes=1713881088
+indexes_bytes=879935488
+index log_h_level_ts bytes=38887424
+index log_h_msg_trgm bytes=529178624
+index log_h_msg_tsv bytes=154664960
+index log_h_pkey bytes=112336896
+index log_h_ts_svc bytes=44867584

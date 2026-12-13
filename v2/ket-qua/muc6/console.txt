@@ -1,0 +1,38 @@
+13/12 00:00:47 BAT DAU muc 6: 5 vong x 3 he thong x 3 muc x 2 lan = 90 lan chay
+13/12 00:00:47 Vong 1 a2: chay (lan thu 1)
+13/12 00:14:37 Vong 1 a2: xong
+13/12 00:14:37 Vong 1 b1: chay (lan thu 1)
+13/12 00:37:34 Vong 1 b1: xong
+13/12 00:37:34 Vong 1 b2: chay (lan thu 1)
+13/12 01:00:03 Vong 1 b2: xong
+13/12 01:00:03 Vong 2 b1: chay (lan thu 1)
+13/12 01:12:25 BAT DAU muc 6: 5 vong x 3 he thong x 3 muc x 2 lan = 90 lan chay
+13/12 01:12:25 Vong 1 a2: da xong, bo qua
+13/12 01:12:25 Vong 1 b1: da xong, bo qua
+13/12 01:12:25 Vong 1 b2: chay (lan thu 1)
+13/12 01:46:36 Vong 1 b2: xong
+13/12 01:46:36 Vong 2 b1: chay (lan thu 1)
+13/12 02:09:25 Vong 2 b1: xong
+13/12 02:09:25 Vong 2 b2: chay (lan thu 1)
+13/12 02:44:06 Vong 2 b2: xong
+13/12 02:44:06 Vong 2 a2: chay (lan thu 1)
+13/12 02:57:57 Vong 2 a2: xong
+13/12 02:57:57 Vong 3 b2: chay (lan thu 1)
+13/12 03:31:44 Vong 3 b2: xong
+13/12 03:31:44 Vong 3 a2: chay (lan thu 1)
+13/12 03:45:35 Vong 3 a2: xong
+13/12 03:45:35 Vong 3 b1: chay (lan thu 1)
+13/12 04:08:34 Vong 3 b1: xong
+13/12 04:08:34 Vong 4 a2: chay (lan thu 1)
+13/12 04:22:23 Vong 4 a2: xong
+13/12 04:22:23 Vong 4 b2: chay (lan thu 1)
+13/12 04:57:16 Vong 4 b2: xong
+13/12 04:57:16 Vong 4 b1: chay (lan thu 1)
+13/12 05:20:07 Vong 4 b1: xong
+13/12 05:20:07 Vong 5 b1: chay (lan thu 1)
+13/12 05:42:58 Vong 5 b1: xong
+13/12 05:42:58 Vong 5 a2: chay (lan thu 1)
+13/12 05:56:47 Vong 5 a2: xong
+13/12 05:56:47 Vong 5 b2: chay (lan thu 1)
+13/12 06:31:19 Vong 5 b2: xong
+13/12 06:31:19 XONG

@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7B2-12000-1000-r3: 12,000 log/s trong 90 giay = 1,080,000 log
+    5s  da gui 23,942  ok 23,543  loi 0  bo qua 36,031  worker dang ban 400/400
+   10s  da gui 56,504  ok 56,105  loi 0  bo qua 63,479  worker dang ban 400/400
+   15s  da gui 88,617  ok 88,218  loi 0  bo qua 91,063  worker dang ban 400/400
+   20s  da gui 134,696  ok 134,296  loi 0  bo qua 105,081  worker dang ban 400/400
+   25s  da gui 185,267  ok 184,867  loi 0  bo qua 114,505  worker dang ban 400/400
+   30s  da gui 236,066  ok 235,666  loi 0  bo qua 123,639  worker dang ban 400/400
+   35s  da gui 275,153  ok 274,753  loi 0  bo qua 144,449  worker dang ban 400/400
+   40s  da gui 326,221  ok 325,821  loi 0  bo qua 153,442  worker dang ban 400/400
+   45s  da gui 375,803  ok 375,403  loi 0  bo qua 163,899  worker dang ban 400/400
+   50s  da gui 427,254  ok 426,854  loi 0  bo qua 172,474  worker dang ban 400/400
+   55s  da gui 467,900  ok 467,500  loi 0  bo qua 191,815  worker dang ban 400/400
+   60s  da gui 519,694  ok 519,294  loi 0  bo qua 199,910  worker dang ban 400/400
+   65s  da gui 569,137  ok 568,738  loi 0  bo qua 210,466  worker dang ban 400/400
+   70s  da gui 621,594  ok 621,194  loi 0  bo qua 218,150  worker dang ban 400/400
+   75s  da gui 660,699  ok 660,299  loi 0  bo qua 239,079  worker dang ban 400/400
+   80s  da gui 711,228  ok 710,828  loi 0  bo qua 248,493  worker dang ban 400/400
+   85s  da gui 758,992  ok 758,592  loi 0  bo qua 260,690  worker dang ban 400/400
+   90s  da gui 811,542  ok 811,142  loi 0  bo qua 268,232  worker dang ban 400/400
+
+===== TONG KET M7B2-12000-1000-r3 =====
+Tai dat (offered load) : 12,000 log/s, thuc te ban 11,996 log/s
+Tong so log can gui    : 1,080,000
+Gui di / OK / loi      : 811,768 / 811,768 / 0
+Bo qua (qua tai phia gui): 268,232   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7B2-12000-1000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7B2-12000-1000-r3.properties

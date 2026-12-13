@@ -1,0 +1,4 @@
+nodelay=False: GET / p50=1.06 ms; POST match_none p50=3.21 ms
+nodelay=True: GET / p50=0.76 ms; POST match_none p50=2.75 ms
+segments=1; indices=[{'health': 'green', 'status': 'open', 'index': 'log_q', 'uuid': 'YqCLcnE8SaiLWDtO6K7C3A', 'pri': '1', 'rep': '0', 'docs.count': '5000000', 'docs.deleted': '0', 'store.size': '259418585', 'pri.store.size': '259418585', 'dataset.size': '259418585'}]
+docs=5000000 store_mb=247.4

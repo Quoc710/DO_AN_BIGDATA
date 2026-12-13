@@ -1,0 +1,501 @@
+nhan,ma,cau,lan,client_ms,took_ms,ket_qua
+elasticsearch,Q1,Q1 tu succeeded,1,2.744,1,101607
+elasticsearch,Q1,Q1 tu succeeded,2,1.741,0,101607
+elasticsearch,Q1,Q1 tu succeeded,3,1.844,0,101607
+elasticsearch,Q1,Q1 tu succeeded,4,1.580,0,101607
+elasticsearch,Q1,Q1 tu succeeded,5,1.536,0,101607
+elasticsearch,Q1,Q1 tu succeeded,6,1.497,0,101607
+elasticsearch,Q1,Q1 tu succeeded,7,1.636,0,101607
+elasticsearch,Q1,Q1 tu succeeded,8,1.968,1,101607
+elasticsearch,Q1,Q1 tu succeeded,9,2.260,1,101607
+elasticsearch,Q1,Q1 tu succeeded,10,1.905,1,101607
+elasticsearch,Q1,Q1 tu succeeded,11,1.598,0,101607
+elasticsearch,Q1,Q1 tu succeeded,12,1.769,0,101607
+elasticsearch,Q1,Q1 tu succeeded,13,1.575,0,101607
+elasticsearch,Q1,Q1 tu succeeded,14,1.600,0,101607
+elasticsearch,Q1,Q1 tu succeeded,15,1.739,0,101607
+elasticsearch,Q1,Q1 tu succeeded,16,2.115,1,101607
+elasticsearch,Q1,Q1 tu succeeded,17,1.824,1,101607
+elasticsearch,Q1,Q1 tu succeeded,18,1.591,0,101607
+elasticsearch,Q1,Q1 tu succeeded,19,1.760,0,101607
+elasticsearch,Q1,Q1 tu succeeded,20,1.388,0,101607
+elasticsearch,Q1,Q1 tu succeeded,21,1.612,0,101607
+elasticsearch,Q1,Q1 tu succeeded,22,1.581,0,101607
+elasticsearch,Q1,Q1 tu succeeded,23,1.712,1,101607
+elasticsearch,Q1,Q1 tu succeeded,24,1.755,0,101607
+elasticsearch,Q1,Q1 tu succeeded,25,1.477,0,101607
+elasticsearch,Q1,Q1 tu succeeded,26,1.283,0,101607
+elasticsearch,Q1,Q1 tu succeeded,27,1.431,0,101607
+elasticsearch,Q1,Q1 tu succeeded,28,1.431,0,101607
+elasticsearch,Q1,Q1 tu succeeded,29,2.523,1,101607
+elasticsearch,Q1,Q1 tu succeeded,30,1.759,0,101607
+elasticsearch,Q1,Q1 tu succeeded,31,15.922,1,101607
+elasticsearch,Q1,Q1 tu succeeded,32,2.076,1,101607
+elasticsearch,Q1,Q1 tu succeeded,33,1.854,0,101607
+elasticsearch,Q1,Q1 tu succeeded,34,1.836,1,101607
+elasticsearch,Q1,Q1 tu succeeded,35,1.642,0,101607
+elasticsearch,Q1,Q1 tu succeeded,36,1.491,0,101607
+elasticsearch,Q1,Q1 tu succeeded,37,1.435,0,101607
+elasticsearch,Q1,Q1 tu succeeded,38,1.608,0,101607
+elasticsearch,Q1,Q1 tu succeeded,39,1.710,0,101607
+elasticsearch,Q1,Q1 tu succeeded,40,1.976,1,101607
+elasticsearch,Q1,Q1 tu succeeded,41,2.243,1,101607
+elasticsearch,Q1,Q1 tu succeeded,42,1.758,0,101607
+elasticsearch,Q1,Q1 tu succeeded,43,1.366,0,101607
+elasticsearch,Q1,Q1 tu succeeded,44,1.782,1,101607
+elasticsearch,Q1,Q1 tu succeeded,45,1.595,0,101607
+elasticsearch,Q1,Q1 tu succeeded,46,1.291,0,101607
+elasticsearch,Q1,Q1 tu succeeded,47,1.292,0,101607
+elasticsearch,Q1,Q1 tu succeeded,48,1.848,0,101607
+elasticsearch,Q1,Q1 tu succeeded,49,1.927,0,101607
+elasticsearch,Q1,Q1 tu succeeded,50,1.516,0,101607
+elasticsearch,Q1,Q1 tu succeeded,51,1.503,0,101607
+elasticsearch,Q1,Q1 tu succeeded,52,1.286,0,101607
+elasticsearch,Q1,Q1 tu succeeded,53,1.333,0,101607
+elasticsearch,Q1,Q1 tu succeeded,54,1.690,1,101607
+elasticsearch,Q1,Q1 tu succeeded,55,1.460,0,101607
+elasticsearch,Q1,Q1 tu succeeded,56,1.531,0,101607
+elasticsearch,Q1,Q1 tu succeeded,57,1.396,0,101607
+elasticsearch,Q1,Q1 tu succeeded,58,1.354,0,101607
+elasticsearch,Q1,Q1 tu succeeded,59,1.394,0,101607
+elasticsearch,Q1,Q1 tu succeeded,60,1.751,0,101607
+elasticsearch,Q1,Q1 tu succeeded,61,3.193,2,101607
+elasticsearch,Q1,Q1 tu succeeded,62,1.958,1,101607
+elasticsearch,Q1,Q1 tu succeeded,63,1.572,0,101607
+elasticsearch,Q1,Q1 tu succeeded,64,1.274,0,101607
+elasticsearch,Q1,Q1 tu succeeded,65,1.713,0,101607
+elasticsearch,Q1,Q1 tu succeeded,66,1.750,1,101607
+elasticsearch,Q1,Q1 tu succeeded,67,1.466,0,101607
+elasticsearch,Q1,Q1 tu succeeded,68,1.552,0,101607
+elasticsearch,Q1,Q1 tu succeeded,69,1.649,0,101607
+elasticsearch,Q1,Q1 tu succeeded,70,1.780,0,101607
+elasticsearch,Q1,Q1 tu succeeded,71,1.596,0,101607
+elasticsearch,Q1,Q1 tu succeeded,72,1.520,0,101607
+elasticsearch,Q1,Q1 tu succeeded,73,1.740,1,101607
+elasticsearch,Q1,Q1 tu succeeded,74,1.738,0,101607
+elasticsearch,Q1,Q1 tu succeeded,75,1.531,0,101607
+elasticsearch,Q1,Q1 tu succeeded,76,1.332,0,101607
+elasticsearch,Q1,Q1 tu succeeded,77,1.595,0,101607
+elasticsearch,Q1,Q1 tu succeeded,78,1.824,1,101607
+elasticsearch,Q1,Q1 tu succeeded,79,1.671,0,101607
+elasticsearch,Q1,Q1 tu succeeded,80,18.132,0,101607
+elasticsearch,Q1,Q1 tu succeeded,81,2.487,1,101607
+elasticsearch,Q1,Q1 tu succeeded,82,1.985,1,101607
+elasticsearch,Q1,Q1 tu succeeded,83,1.873,1,101607
+elasticsearch,Q1,Q1 tu succeeded,84,1.919,1,101607
+elasticsearch,Q1,Q1 tu succeeded,85,1.771,0,101607
+elasticsearch,Q1,Q1 tu succeeded,86,1.629,0,101607
+elasticsearch,Q1,Q1 tu succeeded,87,1.725,0,101607
+elasticsearch,Q1,Q1 tu succeeded,88,2.123,1,101607
+elasticsearch,Q1,Q1 tu succeeded,89,2.085,1,101607
+elasticsearch,Q1,Q1 tu succeeded,90,1.691,0,101607
+elasticsearch,Q1,Q1 tu succeeded,91,1.524,0,101607
+elasticsearch,Q1,Q1 tu succeeded,92,1.755,1,101607
+elasticsearch,Q1,Q1 tu succeeded,93,1.664,0,101607
+elasticsearch,Q1,Q1 tu succeeded,94,1.519,0,101607
+elasticsearch,Q1,Q1 tu succeeded,95,1.546,0,101607
+elasticsearch,Q1,Q1 tu succeeded,96,1.719,0,101607
+elasticsearch,Q1,Q1 tu succeeded,97,1.416,0,101607
+elasticsearch,Q1,Q1 tu succeeded,98,1.537,0,101607
+elasticsearch,Q1,Q1 tu succeeded,99,1.582,0,101607
+elasticsearch,Q1,Q1 tu succeeded,100,1.451,0,101607
+elasticsearch,Q2,Q2 cum is added to,1,56.758,55,1248377
+elasticsearch,Q2,Q2 cum is added to,2,55.345,54,1248377
+elasticsearch,Q2,Q2 cum is added to,3,2.394,1,1248377
+elasticsearch,Q2,Q2 cum is added to,4,1.924,1,1248377
+elasticsearch,Q2,Q2 cum is added to,5,1.932,0,1248377
+elasticsearch,Q2,Q2 cum is added to,6,1.576,0,1248377
+elasticsearch,Q2,Q2 cum is added to,7,1.468,0,1248377
+elasticsearch,Q2,Q2 cum is added to,8,1.471,0,1248377
+elasticsearch,Q2,Q2 cum is added to,9,1.808,1,1248377
+elasticsearch,Q2,Q2 cum is added to,10,1.799,0,1248377
+elasticsearch,Q2,Q2 cum is added to,11,1.619,0,1248377
+elasticsearch,Q2,Q2 cum is added to,12,1.462,0,1248377
+elasticsearch,Q2,Q2 cum is added to,13,1.389,0,1248377
+elasticsearch,Q2,Q2 cum is added to,14,1.379,0,1248377
+elasticsearch,Q2,Q2 cum is added to,15,1.359,0,1248377
+elasticsearch,Q2,Q2 cum is added to,16,1.292,0,1248377
+elasticsearch,Q2,Q2 cum is added to,17,1.269,0,1248377
+elasticsearch,Q2,Q2 cum is added to,18,1.316,0,1248377
+elasticsearch,Q2,Q2 cum is added to,19,1.510,0,1248377
+elasticsearch,Q2,Q2 cum is added to,20,1.331,0,1248377
+elasticsearch,Q2,Q2 cum is added to,21,1.718,1,1248377
+elasticsearch,Q2,Q2 cum is added to,22,3.522,2,1248377
+elasticsearch,Q2,Q2 cum is added to,23,1.674,0,1248377
+elasticsearch,Q2,Q2 cum is added to,24,1.810,0,1248377
+elasticsearch,Q2,Q2 cum is added to,25,2.114,1,1248377
+elasticsearch,Q2,Q2 cum is added to,26,1.992,1,1248377
+elasticsearch,Q2,Q2 cum is added to,27,1.692,0,1248377
+elasticsearch,Q2,Q2 cum is added to,28,1.611,0,1248377
+elasticsearch,Q2,Q2 cum is added to,29,1.527,0,1248377
+elasticsearch,Q2,Q2 cum is added to,30,1.556,0,1248377
+elasticsearch,Q2,Q2 cum is added to,31,2.356,1,1248377
+elasticsearch,Q2,Q2 cum is added to,32,1.753,0,1248377
+elasticsearch,Q2,Q2 cum is added to,33,1.391,0,1248377
+elasticsearch,Q2,Q2 cum is added to,34,2.065,1,1248377
+elasticsearch,Q2,Q2 cum is added to,35,2.154,0,1248377
+elasticsearch,Q2,Q2 cum is added to,36,1.774,0,1248377
+elasticsearch,Q2,Q2 cum is added to,37,1.159,0,1248377
+elasticsearch,Q2,Q2 cum is added to,38,1.366,0,1248377
+elasticsearch,Q2,Q2 cum is added to,39,1.355,0,1248377
+elasticsearch,Q2,Q2 cum is added to,40,1.472,0,1248377
+elasticsearch,Q2,Q2 cum is added to,41,1.579,0,1248377
+elasticsearch,Q2,Q2 cum is added to,42,1.598,0,1248377
+elasticsearch,Q2,Q2 cum is added to,43,1.672,0,1248377
+elasticsearch,Q2,Q2 cum is added to,44,1.560,0,1248377
+elasticsearch,Q2,Q2 cum is added to,45,1.259,0,1248377
+elasticsearch,Q2,Q2 cum is added to,46,1.321,0,1248377
+elasticsearch,Q2,Q2 cum is added to,47,1.440,0,1248377
+elasticsearch,Q2,Q2 cum is added to,48,1.549,0,1248377
+elasticsearch,Q2,Q2 cum is added to,49,1.476,0,1248377
+elasticsearch,Q2,Q2 cum is added to,50,1.269,0,1248377
+elasticsearch,Q2,Q2 cum is added to,51,1.460,0,1248377
+elasticsearch,Q2,Q2 cum is added to,52,1.657,0,1248377
+elasticsearch,Q2,Q2 cum is added to,53,1.491,0,1248377
+elasticsearch,Q2,Q2 cum is added to,54,1.738,1,1248377
+elasticsearch,Q2,Q2 cum is added to,55,1.663,0,1248377
+elasticsearch,Q2,Q2 cum is added to,56,1.356,0,1248377
+elasticsearch,Q2,Q2 cum is added to,57,1.427,0,1248377
+elasticsearch,Q2,Q2 cum is added to,58,1.314,0,1248377
+elasticsearch,Q2,Q2 cum is added to,59,1.548,0,1248377
+elasticsearch,Q2,Q2 cum is added to,60,1.465,0,1248377
+elasticsearch,Q2,Q2 cum is added to,61,1.429,0,1248377
+elasticsearch,Q2,Q2 cum is added to,62,1.378,0,1248377
+elasticsearch,Q2,Q2 cum is added to,63,1.267,0,1248377
+elasticsearch,Q2,Q2 cum is added to,64,1.411,0,1248377
+elasticsearch,Q2,Q2 cum is added to,65,1.688,1,1248377
+elasticsearch,Q2,Q2 cum is added to,66,1.608,0,1248377
+elasticsearch,Q2,Q2 cum is added to,67,1.437,0,1248377
+elasticsearch,Q2,Q2 cum is added to,68,1.606,0,1248377
+elasticsearch,Q2,Q2 cum is added to,69,1.527,0,1248377
+elasticsearch,Q2,Q2 cum is added to,70,1.436,0,1248377
+elasticsearch,Q2,Q2 cum is added to,71,1.610,0,1248377
+elasticsearch,Q2,Q2 cum is added to,72,1.385,0,1248377
+elasticsearch,Q2,Q2 cum is added to,73,1.273,0,1248377
+elasticsearch,Q2,Q2 cum is added to,74,1.295,0,1248377
+elasticsearch,Q2,Q2 cum is added to,75,1.155,0,1248377
+elasticsearch,Q2,Q2 cum is added to,76,1.401,0,1248377
+elasticsearch,Q2,Q2 cum is added to,77,1.565,0,1248377
+elasticsearch,Q2,Q2 cum is added to,78,1.342,0,1248377
+elasticsearch,Q2,Q2 cum is added to,79,1.256,0,1248377
+elasticsearch,Q2,Q2 cum is added to,80,1.216,0,1248377
+elasticsearch,Q2,Q2 cum is added to,81,1.667,0,1248377
+elasticsearch,Q2,Q2 cum is added to,82,4.806,4,1248377
+elasticsearch,Q2,Q2 cum is added to,83,1.738,0,1248377
+elasticsearch,Q2,Q2 cum is added to,84,1.244,0,1248377
+elasticsearch,Q2,Q2 cum is added to,85,1.270,0,1248377
+elasticsearch,Q2,Q2 cum is added to,86,1.441,0,1248377
+elasticsearch,Q2,Q2 cum is added to,87,1.430,0,1248377
+elasticsearch,Q2,Q2 cum is added to,88,1.542,0,1248377
+elasticsearch,Q2,Q2 cum is added to,89,1.421,0,1248377
+elasticsearch,Q2,Q2 cum is added to,90,1.216,0,1248377
+elasticsearch,Q2,Q2 cum is added to,91,1.172,0,1248377
+elasticsearch,Q2,Q2 cum is added to,92,1.155,0,1248377
+elasticsearch,Q2,Q2 cum is added to,93,1.215,0,1248377
+elasticsearch,Q2,Q2 cum is added to,94,1.756,1,1248377
+elasticsearch,Q2,Q2 cum is added to,95,1.576,0,1248377
+elasticsearch,Q2,Q2 cum is added to,96,1.437,0,1248377
+elasticsearch,Q2,Q2 cum is added to,97,1.220,0,1248377
+elasticsearch,Q2,Q2 cum is added to,98,1.369,0,1248377
+elasticsearch,Q2,Q2 cum is added to,99,1.380,0,1248377
+elasticsearch,Q2,Q2 cum is added to,100,1.576,0,1248377
+elasticsearch,Q3,Q3 dem theo level,1,2.220,1,2
+elasticsearch,Q3,Q3 dem theo level,2,2.526,1,2
+elasticsearch,Q3,Q3 dem theo level,3,3.031,1,2
+elasticsearch,Q3,Q3 dem theo level,4,2.574,1,2
+elasticsearch,Q3,Q3 dem theo level,5,2.577,1,2
+elasticsearch,Q3,Q3 dem theo level,6,2.177,1,2
+elasticsearch,Q3,Q3 dem theo level,7,2.053,1,2
+elasticsearch,Q3,Q3 dem theo level,8,2.232,1,2
+elasticsearch,Q3,Q3 dem theo level,9,2.069,1,2
+elasticsearch,Q3,Q3 dem theo level,10,2.336,1,2
+elasticsearch,Q3,Q3 dem theo level,11,2.537,1,2
+elasticsearch,Q3,Q3 dem theo level,12,2.136,1,2
+elasticsearch,Q3,Q3 dem theo level,13,1.982,1,2
+elasticsearch,Q3,Q3 dem theo level,14,2.451,1,2
+elasticsearch,Q3,Q3 dem theo level,15,2.192,1,2
+elasticsearch,Q3,Q3 dem theo level,16,2.259,1,2
+elasticsearch,Q3,Q3 dem theo level,17,2.756,1,2
+elasticsearch,Q3,Q3 dem theo level,18,2.373,1,2
+elasticsearch,Q3,Q3 dem theo level,19,2.469,1,2
+elasticsearch,Q3,Q3 dem theo level,20,2.424,1,2
+elasticsearch,Q3,Q3 dem theo level,21,2.437,1,2
+elasticsearch,Q3,Q3 dem theo level,22,2.391,1,2
+elasticsearch,Q3,Q3 dem theo level,23,7.734,6,2
+elasticsearch,Q3,Q3 dem theo level,24,2.456,1,2
+elasticsearch,Q3,Q3 dem theo level,25,2.223,1,2
+elasticsearch,Q3,Q3 dem theo level,26,2.069,1,2
+elasticsearch,Q3,Q3 dem theo level,27,1.820,1,2
+elasticsearch,Q3,Q3 dem theo level,28,1.727,0,2
+elasticsearch,Q3,Q3 dem theo level,29,2.490,1,2
+elasticsearch,Q3,Q3 dem theo level,30,2.595,1,2
+elasticsearch,Q3,Q3 dem theo level,31,2.620,1,2
+elasticsearch,Q3,Q3 dem theo level,32,2.511,1,2
+elasticsearch,Q3,Q3 dem theo level,33,2.342,1,2
+elasticsearch,Q3,Q3 dem theo level,34,2.476,1,2
+elasticsearch,Q3,Q3 dem theo level,35,2.400,1,2
+elasticsearch,Q3,Q3 dem theo level,36,2.396,1,2
+elasticsearch,Q3,Q3 dem theo level,37,2.115,1,2
+elasticsearch,Q3,Q3 dem theo level,38,2.399,1,2
+elasticsearch,Q3,Q3 dem theo level,39,2.231,1,2
+elasticsearch,Q3,Q3 dem theo level,40,2.490,1,2
+elasticsearch,Q3,Q3 dem theo level,41,1.894,1,2
+elasticsearch,Q3,Q3 dem theo level,42,19.029,17,2
+elasticsearch,Q3,Q3 dem theo level,43,2.763,1,2
+elasticsearch,Q3,Q3 dem theo level,44,2.362,1,2
+elasticsearch,Q3,Q3 dem theo level,45,2.282,1,2
+elasticsearch,Q3,Q3 dem theo level,46,2.317,1,2
+elasticsearch,Q3,Q3 dem theo level,47,3.212,2,2
+elasticsearch,Q3,Q3 dem theo level,48,2.225,1,2
+elasticsearch,Q3,Q3 dem theo level,49,3.322,2,2
+elasticsearch,Q3,Q3 dem theo level,50,2.549,1,2
+elasticsearch,Q3,Q3 dem theo level,51,2.382,1,2
+elasticsearch,Q3,Q3 dem theo level,52,2.453,1,2
+elasticsearch,Q3,Q3 dem theo level,53,2.288,1,2
+elasticsearch,Q3,Q3 dem theo level,54,2.151,1,2
+elasticsearch,Q3,Q3 dem theo level,55,1.949,1,2
+elasticsearch,Q3,Q3 dem theo level,56,1.666,1,2
+elasticsearch,Q3,Q3 dem theo level,57,1.776,1,2
+elasticsearch,Q3,Q3 dem theo level,58,2.277,1,2
+elasticsearch,Q3,Q3 dem theo level,59,2.132,1,2
+elasticsearch,Q3,Q3 dem theo level,60,2.094,1,2
+elasticsearch,Q3,Q3 dem theo level,61,2.381,1,2
+elasticsearch,Q3,Q3 dem theo level,62,2.048,1,2
+elasticsearch,Q3,Q3 dem theo level,63,2.014,1,2
+elasticsearch,Q3,Q3 dem theo level,64,2.358,1,2
+elasticsearch,Q3,Q3 dem theo level,65,2.409,1,2
+elasticsearch,Q3,Q3 dem theo level,66,2.105,1,2
+elasticsearch,Q3,Q3 dem theo level,67,1.792,1,2
+elasticsearch,Q3,Q3 dem theo level,68,1.962,1,2
+elasticsearch,Q3,Q3 dem theo level,69,1.793,1,2
+elasticsearch,Q3,Q3 dem theo level,70,1.870,1,2
+elasticsearch,Q3,Q3 dem theo level,71,2.229,1,2
+elasticsearch,Q3,Q3 dem theo level,72,2.474,1,2
+elasticsearch,Q3,Q3 dem theo level,73,1.904,1,2
+elasticsearch,Q3,Q3 dem theo level,74,1.900,1,2
+elasticsearch,Q3,Q3 dem theo level,75,2.143,1,2
+elasticsearch,Q3,Q3 dem theo level,76,2.065,1,2
+elasticsearch,Q3,Q3 dem theo level,77,2.068,1,2
+elasticsearch,Q3,Q3 dem theo level,78,2.035,1,2
+elasticsearch,Q3,Q3 dem theo level,79,1.849,1,2
+elasticsearch,Q3,Q3 dem theo level,80,19.107,17,2
+elasticsearch,Q3,Q3 dem theo level,81,2.426,1,2
+elasticsearch,Q3,Q3 dem theo level,82,1.910,1,2
+elasticsearch,Q3,Q3 dem theo level,83,2.734,1,2
+elasticsearch,Q3,Q3 dem theo level,84,2.532,1,2
+elasticsearch,Q3,Q3 dem theo level,85,1.688,1,2
+elasticsearch,Q3,Q3 dem theo level,86,2.252,1,2
+elasticsearch,Q3,Q3 dem theo level,87,2.291,1,2
+elasticsearch,Q3,Q3 dem theo level,88,2.036,1,2
+elasticsearch,Q3,Q3 dem theo level,89,1.889,1,2
+elasticsearch,Q3,Q3 dem theo level,90,1.751,1,2
+elasticsearch,Q3,Q3 dem theo level,91,1.504,0,2
+elasticsearch,Q3,Q3 dem theo level,92,1.491,0,2
+elasticsearch,Q3,Q3 dem theo level,93,2.313,1,2
+elasticsearch,Q3,Q3 dem theo level,94,1.715,1,2
+elasticsearch,Q3,Q3 dem theo level,95,1.822,1,2
+elasticsearch,Q3,Q3 dem theo level,96,1.816,1,2
+elasticsearch,Q3,Q3 dem theo level,97,1.881,1,2
+elasticsearch,Q3,Q3 dem theo level,98,1.901,1,2
+elasticsearch,Q3,Q3 dem theo level,99,2.161,1,2
+elasticsearch,Q3,Q3 dem theo level,100,2.314,1,2
+elasticsearch,Q4,Q4 dem theo service 1 gio,1,70.335,69,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,2,74.816,73,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,3,9.308,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,4,8.883,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,5,8.784,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,6,8.819,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,7,8.609,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,8,10.426,9,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,9,41.440,40,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,10,9.486,8,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,11,8.429,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,12,8.709,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,13,9.183,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,14,8.756,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,15,8.694,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,16,8.495,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,17,10.017,8,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,18,28.785,27,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,19,8.740,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,20,8.980,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,21,9.562,8,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,22,10.260,8,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,23,8.774,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,24,8.229,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,25,7.886,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,26,8.383,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,27,13.061,11,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,28,9.087,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,29,8.626,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,30,8.146,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,31,9.018,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,32,8.423,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,33,8.108,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,34,7.977,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,35,7.846,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,36,8.120,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,37,7.849,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,38,7.330,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,39,7.429,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,40,8.580,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,41,9.621,8,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,42,8.690,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,43,8.404,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,44,8.783,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,45,8.407,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,46,7.942,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,47,7.906,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,48,7.976,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,49,8.032,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,50,7.775,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,51,7.891,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,52,8.052,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,53,7.918,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,54,8.620,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,55,7.794,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,56,8.789,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,57,8.303,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,58,8.697,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,59,8.321,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,60,9.315,8,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,61,8.968,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,62,8.689,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,63,8.729,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,64,8.353,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,65,9.389,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,66,8.284,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,67,8.590,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,68,8.049,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,69,7.593,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,70,7.685,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,71,8.308,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,72,9.539,8,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,73,8.714,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,74,7.843,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,75,8.128,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,76,8.138,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,77,7.751,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,78,8.071,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,79,7.580,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,80,7.950,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,81,8.191,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,82,7.523,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,83,8.046,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,84,7.865,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,85,7.237,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,86,7.715,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,87,7.872,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,88,7.695,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,89,8.761,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,90,7.827,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,91,7.817,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,92,8.213,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,93,8.171,7,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,94,7.311,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,95,7.628,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,96,7.360,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,97,7.883,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,98,7.614,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,99,7.751,6,9
+elasticsearch,Q4,Q4 dem theo service 1 gio,100,7.837,6,9
+elasticsearch,Q5,Q5 100 log WARN moi nhat,1,53.145,50,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,2,17.674,15,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,3,16.135,13,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,4,18.478,14,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,5,64.685,55,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,6,20.002,16,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,7,11.012,9,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,8,10.071,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,9,46.805,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,10,10.210,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,11,10.148,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,12,10.190,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,13,10.708,9,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,14,11.360,9,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,15,10.412,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,16,34.202,32,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,17,12.222,10,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,18,10.105,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,19,9.356,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,20,9.511,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,21,9.601,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,22,45.502,43,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,23,9.629,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,24,9.877,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,25,9.531,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,26,8.828,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,27,9.390,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,28,8.862,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,29,13.027,11,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,30,8.731,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,31,25.954,24,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,32,9.568,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,33,9.625,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,34,9.543,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,35,8.776,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,36,8.918,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,37,8.595,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,38,8.886,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,39,33.266,31,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,40,9.122,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,41,8.964,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,42,9.562,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,43,8.916,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,44,8.583,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,45,8.992,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,46,8.844,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,47,8.851,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,48,32.124,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,49,8.638,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,50,8.602,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,51,8.586,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,52,8.414,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,53,8.779,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,54,9.327,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,55,8.818,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,56,33.348,31,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,57,8.942,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,58,8.482,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,59,8.964,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,60,8.951,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,61,9.680,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,62,9.189,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,63,9.236,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,64,37.003,35,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,65,8.653,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,66,8.798,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,67,8.390,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,68,9.238,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,69,9.394,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,70,8.955,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,71,8.708,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,72,37.267,35,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,73,9.442,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,74,8.462,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,75,8.546,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,76,8.519,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,77,8.650,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,78,9.528,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,79,8.929,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,80,10.725,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,81,29.588,27,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,82,8.857,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,83,10.194,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,84,9.632,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,85,8.252,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,86,8.394,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,87,9.276,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,88,8.326,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,89,8.176,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,90,8.330,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,91,8.624,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,92,12.249,10,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,93,7.762,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,94,7.926,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,95,8.184,6,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,96,9.068,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,97,10.213,8,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,98,9.468,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,99,8.312,7,100
+elasticsearch,Q5,Q5 100 log WARN moi nhat,100,8.549,7,100

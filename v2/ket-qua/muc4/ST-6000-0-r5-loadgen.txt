@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-6000-0-r5: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 25,578  ok 25,179  loi 0  bo qua 4,251  worker dang ban 400/400
+   10s  da gui 54,931  ok 54,841  loi 0  bo qua 5,069  worker dang ban 91/400
+   15s  da gui 83,567  ok 83,267  loi 0  bo qua 6,432  worker dang ban 300/400
+   20s  da gui 112,634  ok 112,234  loi 0  bo qua 7,127  worker dang ban 400/400
+   25s  da gui 142,808  ok 142,538  loi 0  bo qua 7,191  worker dang ban 270/400
+   30s  da gui 172,567  ok 172,291  loi 0  bo qua 7,433  worker dang ban 276/400
+   35s  da gui 202,567  ok 202,224  loi 0  bo qua 7,433  worker dang ban 343/400
+   40s  da gui 231,625  ok 231,225  loi 0  bo qua 8,352  worker dang ban 400/400
+   45s  da gui 261,459  ok 261,095  loi 0  bo qua 8,540  worker dang ban 364/400
+   50s  da gui 291,339  ok 291,044  loi 0  bo qua 8,661  worker dang ban 295/400
+   55s  da gui 321,319  ok 321,051  loi 0  bo qua 8,666  worker dang ban 268/400
+   60s  da gui 350,649  ok 350,353  loi 0  bo qua 9,350  worker dang ban 296/400
+   65s  da gui 380,506  ok 380,186  loi 0  bo qua 9,494  worker dang ban 320/400
+   70s  da gui 410,244  ok 409,892  loi 0  bo qua 9,756  worker dang ban 352/400
+   75s  da gui 439,997  ok 439,726  loi 0  bo qua 10,003  worker dang ban 271/400
+   80s  da gui 468,944  ok 468,568  loi 0  bo qua 11,056  worker dang ban 376/400
+   85s  da gui 498,828  ok 498,508  loi 0  bo qua 11,171  worker dang ban 320/400
+
+===== TONG KET ST-6000-0-r5 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 528,829 / 528,829 / 0
+Bo qua (qua tai phia gui): 11,171   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-6000-0-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-6000-0-r5.properties

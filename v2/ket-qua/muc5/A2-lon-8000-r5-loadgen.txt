@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-lon-8000-r5: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 22,577  ok 22,177  loi 0  bo qua 17,025  worker dang ban 400/400
+   10s  da gui 51,528  ok 51,129  loi 0  bo qua 28,089  worker dang ban 400/400
+   15s  da gui 81,323  ok 80,923  loi 0  bo qua 38,278  worker dang ban 400/400
+   20s  da gui 114,280  ok 113,880  loi 0  bo qua 45,322  worker dang ban 400/400
+   25s  da gui 146,433  ok 146,033  loi 0  bo qua 53,253  worker dang ban 400/400
+   30s  da gui 178,274  ok 177,874  loi 0  bo qua 61,360  worker dang ban 400/400
+   35s  da gui 211,636  ok 211,236  loi 0  bo qua 67,965  worker dang ban 400/400
+   40s  da gui 244,457  ok 244,057  loi 0  bo qua 75,181  worker dang ban 400/400
+   45s  da gui 276,806  ok 276,406  loi 0  bo qua 82,918  worker dang ban 400/400
+   50s  da gui 309,164  ok 308,764  loi 0  bo qua 90,438  worker dang ban 400/400
+   55s  da gui 340,170  ok 339,770  loi 0  bo qua 99,476  worker dang ban 400/400
+   60s  da gui 371,516  ok 371,116  loi 0  bo qua 108,087  worker dang ban 400/400
+   65s  da gui 401,123  ok 400,723  loi 0  bo qua 118,587  worker dang ban 400/400
+   70s  da gui 431,219  ok 430,819  loi 0  bo qua 128,439  worker dang ban 400/400
+   75s  da gui 462,136  ok 461,736  loi 0  bo qua 137,467  worker dang ban 400/400
+   80s  da gui 493,839  ok 493,439  loi 0  bo qua 145,815  worker dang ban 400/400
+   85s  da gui 524,744  ok 524,344  loi 0  bo qua 154,857  worker dang ban 400/400
+
+===== TONG KET A2-lon-8000-r5 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 557,293 / 557,293 / 0
+Bo qua (qua tai phia gui): 162,707   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-lon-8000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-lon-8000-r5.properties

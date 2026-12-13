@@ -1,0 +1,2 @@
+{"run_id": "F7SK-5000-1000-r3", "engine": "spark", "fault": "kafka", "rate": 5000, "expected": 300000, "stored_in_window": 121747, "loss_pct_total": 59.418, "acked_in_window": 120547, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 265403, "loss_pct_after_ack": 0.0, "e2e_p50": 900.0, "e2e_p99": 36397.0, "e2e_max": 36707, "n_over_5s": 5070, "n_over_30s": 3870}
+expected 300000 in window 121747

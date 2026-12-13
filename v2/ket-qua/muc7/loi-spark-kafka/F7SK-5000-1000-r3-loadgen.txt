@@ -1,0 +1,31 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7SK-5000-1000-r3: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,022  ok 20,806  loi 0  bo qua 3,977  worker dang ban 216/400
+   10s  da gui 43,688  ok 43,397  loi 0  bo qua 6,312  worker dang ban 292/400
+   15s  da gui 68,676  ok 68,403  loi 0  bo qua 6,324  worker dang ban 273/400
+   20s  da gui 93,672  ok 93,539  loi 0  bo qua 6,324  worker dang ban 135/400
+   25s  da gui 118,676  ok 118,478  loi 0  bo qua 6,324  worker dang ban 198/400
+   30s  da gui 143,490  ok 143,090  loi 0  bo qua 6,344  worker dang ban 400/400
+   35s  da gui 168,656  ok 168,540  loi 0  bo qua 6,344  worker dang ban 117/400
+   40s  da gui 193,655  ok 193,334  loi 0  bo qua 6,344  worker dang ban 321/400
+   45s  da gui 211,715  ok 211,315  loi 0  bo qua 12,886  worker dang ban 400/400
+   50s  da gui 211,715  ok 211,315  loi 0  bo qua 37,886  worker dang ban 400/400
+   55s  da gui 212,115  ok 211,315  loi 400  bo qua 62,486  worker dang ban 400/400
+   60s  da gui 212,115  ok 211,315  loi 400  bo qua 87,487  worker dang ban 400/400
+   65s  da gui 212,515  ok 211,315  loi 800  bo qua 112,086  worker dang ban 400/400
+   70s  da gui 212,515  ok 211,315  loi 800  bo qua 137,086  worker dang ban 400/400
+   75s  da gui 212,915  ok 211,315  loi 1,200  bo qua 161,687  worker dang ban 400/400
+   80s  da gui 216,257  ok 214,657  loi 1,200  bo qua 183,615  worker dang ban 400/400
+   85s  da gui 241,047  ok 239,720  loi 1,200  bo qua 183,953  worker dang ban 127/400
+   90s  da gui 265,402  ok 264,083  loi 1,200  bo qua 184,597  worker dang ban 120/400
+
+===== TONG KET F7SK-5000-1000-r3 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 265,403 / 264,203 / 1,200
+Bo qua (qua tai phia gui): 184,597   Trung khoa (409): 0
+Cac loai loi           : HttpTimeoutException=1200
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7SK-5000-1000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7SK-5000-1000-r3.properties

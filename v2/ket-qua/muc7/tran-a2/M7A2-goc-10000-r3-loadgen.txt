@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7A2-goc-10000-r3: 10,000 log/s trong 90 giay = 900,000 log
+    5s  da gui 21,763  ok 21,363  loi 0  bo qua 27,948  worker dang ban 400/400
+   10s  da gui 51,613  ok 51,213  loi 0  bo qua 48,148  worker dang ban 400/400
+   15s  da gui 85,080  ok 84,680  loi 0  bo qua 64,804  worker dang ban 400/400
+   20s  da gui 124,846  ok 124,446  loi 0  bo qua 74,834  worker dang ban 400/400
+   25s  da gui 170,925  ok 170,525  loi 0  bo qua 78,832  worker dang ban 400/400
+   30s  da gui 216,386  ok 215,986  loi 0  bo qua 83,277  worker dang ban 400/400
+   35s  da gui 262,140  ok 261,740  loi 0  bo qua 87,463  worker dang ban 400/400
+   40s  da gui 307,255  ok 306,856  loi 0  bo qua 92,645  worker dang ban 400/400
+   45s  da gui 352,904  ok 352,504  loi 0  bo qua 96,814  worker dang ban 400/400
+   50s  da gui 398,607  ok 398,207  loi 0  bo qua 101,160  worker dang ban 400/400
+   55s  da gui 444,497  ok 444,097  loi 0  bo qua 105,196  worker dang ban 400/400
+   60s  da gui 489,289  ok 488,889  loi 0  bo qua 110,386  worker dang ban 400/400
+   65s  da gui 535,955  ok 535,555  loi 0  bo qua 113,766  worker dang ban 400/400
+   70s  da gui 582,868  ok 582,468  loi 0  bo qua 116,825  worker dang ban 400/400
+   75s  da gui 628,612  ok 628,212  loi 0  bo qua 121,224  worker dang ban 400/400
+   80s  da gui 676,136  ok 675,736  loi 0  bo qua 123,524  worker dang ban 400/400
+   85s  da gui 723,517  ok 723,117  loi 0  bo qua 126,223  worker dang ban 400/400
+
+===== TONG KET M7A2-goc-10000-r3 =====
+Tai dat (offered load) : 10,000 log/s, thuc te ban 10,000 log/s
+Tong so log can gui    : 900,000
+Gui di / OK / loi      : 771,304 / 771,304 / 0
+Bo qua (qua tai phia gui): 128,696   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7A2-goc-10000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7A2-goc-10000-r3.properties

@@ -1,0 +1,2 @@
+{"run_id": "F7SD-5000-1000-r1", "engine": "spark", "fault": "spark-driver", "rate": 5000, "expected": 300000, "stored_in_window": 299194, "loss_pct_total": 0.269, "acked_in_window": 299194, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 435269, "loss_pct_after_ack": 0.0, "e2e_p50": 37028.0, "e2e_p99": 68193.0, "e2e_max": 71421, "n_over_5s": 236238, "n_over_30s": 184492}
+expected 300000 in window 299194

@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B2-5000-1000-r2: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 19,474  ok 19,074  loi 0  bo qua 5,424  worker dang ban 400/400
+   10s  da gui 44,208  ok 44,120  loi 0  bo qua 5,778  worker dang ban 88/400
+   15s  da gui 69,222  ok 69,077  loi 0  bo qua 5,778  worker dang ban 145/400
+   20s  da gui 94,123  ok 93,775  loi 0  bo qua 5,877  worker dang ban 348/400
+   25s  da gui 119,122  ok 118,858  loi 0  bo qua 5,877  worker dang ban 264/400
+   30s  da gui 144,123  ok 143,894  loi 0  bo qua 5,877  worker dang ban 229/400
+   35s  da gui 169,122  ok 168,899  loi 0  bo qua 5,877  worker dang ban 223/400
+   40s  da gui 194,122  ok 193,852  loi 0  bo qua 5,877  worker dang ban 270/400
+   45s  da gui 219,123  ok 218,889  loi 0  bo qua 5,877  worker dang ban 234/400
+   50s  da gui 244,123  ok 243,860  loi 0  bo qua 5,877  worker dang ban 263/400
+   55s  da gui 269,123  ok 268,885  loi 0  bo qua 5,877  worker dang ban 238/400
+   60s  da gui 293,970  ok 293,731  loi 0  bo qua 6,030  worker dang ban 239/400
+   65s  da gui 318,969  ok 318,730  loi 0  bo qua 6,030  worker dang ban 239/400
+   70s  da gui 343,883  ok 343,483  loi 0  bo qua 6,030  worker dang ban 400/400
+   75s  da gui 368,971  ok 368,746  loi 0  bo qua 6,030  worker dang ban 225/400
+   80s  da gui 393,953  ok 393,727  loi 0  bo qua 6,047  worker dang ban 226/400
+   85s  da gui 418,953  ok 418,712  loi 0  bo qua 6,047  worker dang ban 241/400
+
+===== TONG KET M6B2-5000-1000-r2 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 443,953 / 443,953 / 0
+Bo qua (qua tai phia gui): 6,047   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B2-5000-1000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B2-5000-1000-r2.properties

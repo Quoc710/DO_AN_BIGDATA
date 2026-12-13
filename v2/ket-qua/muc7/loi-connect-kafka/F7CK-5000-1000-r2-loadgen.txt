@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7CK-5000-1000-r2: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 20,045  ok 19,877  loi 0  bo qua 4,882  worker dang ban 168/400
+   10s  da gui 42,061  ok 41,661  loi 0  bo qua 7,572  worker dang ban 400/400
+   15s  da gui 66,887  ok 66,835  loi 0  bo qua 8,112  worker dang ban 52/400
+   20s  da gui 91,888  ok 91,831  loi 0  bo qua 8,112  worker dang ban 57/400
+   25s  da gui 116,888  ok 116,871  loi 0  bo qua 8,112  worker dang ban 17/400
+   30s  da gui 141,746  ok 141,556  loi 0  bo qua 8,254  worker dang ban 191/400
+   35s  da gui 166,745  ok 166,728  loi 0  bo qua 8,254  worker dang ban 17/400
+   40s  da gui 191,747  ok 191,729  loi 0  bo qua 8,254  worker dang ban 18/400
+   45s  da gui 210,058  ok 209,658  loi 0  bo qua 14,544  worker dang ban 400/400
+   50s  da gui 210,058  ok 209,658  loi 0  bo qua 39,543  worker dang ban 400/400
+   55s  da gui 210,458  ok 209,658  loi 400  bo qua 64,144  worker dang ban 400/400
+   60s  da gui 210,458  ok 209,658  loi 400  bo qua 89,143  worker dang ban 400/400
+   65s  da gui 210,858  ok 209,658  loi 800  bo qua 113,743  worker dang ban 400/400
+   70s  da gui 210,858  ok 209,658  loi 800  bo qua 138,744  worker dang ban 400/400
+   75s  da gui 211,258  ok 209,658  loi 1,200  bo qua 163,344  worker dang ban 400/400
+   80s  da gui 216,095  ok 214,510  loi 1,200  bo qua 183,904  worker dang ban 385/400
+   85s  da gui 240,748  ok 239,148  loi 1,200  bo qua 184,054  worker dang ban 400/400
+
+===== TONG KET F7CK-5000-1000-r2 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 265,010 / 263,810 / 1,200
+Bo qua (qua tai phia gui): 184,990   Trung khoa (409): 0
+Cac loai loi           : HttpTimeoutException=1200
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7CK-5000-1000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7CK-5000-1000-r2.properties

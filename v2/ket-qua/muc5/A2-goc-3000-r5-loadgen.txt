@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-goc-3000-r5: 3,000 log/s trong 90 giay = 270,000 log
+    5s  da gui 15,000  ok 14,994  loi 0  bo qua 0  worker dang ban 6/400
+   10s  da gui 30,000  ok 29,994  loi 0  bo qua 0  worker dang ban 6/400
+   15s  da gui 45,001  ok 44,994  loi 0  bo qua 0  worker dang ban 7/400
+   20s  da gui 60,000  ok 59,995  loi 0  bo qua 0  worker dang ban 6/400
+   25s  da gui 75,000  ok 74,995  loi 0  bo qua 0  worker dang ban 6/400
+   30s  da gui 90,000  ok 89,996  loi 0  bo qua 0  worker dang ban 4/400
+   35s  da gui 105,001  ok 104,995  loi 0  bo qua 0  worker dang ban 6/400
+   40s  da gui 120,001  ok 119,996  loi 0  bo qua 0  worker dang ban 5/400
+   45s  da gui 135,000  ok 134,995  loi 0  bo qua 0  worker dang ban 5/400
+   50s  da gui 150,001  ok 149,995  loi 0  bo qua 0  worker dang ban 6/400
+   55s  da gui 165,001  ok 164,997  loi 0  bo qua 0  worker dang ban 4/400
+   60s  da gui 180,000  ok 179,996  loi 0  bo qua 0  worker dang ban 4/400
+   65s  da gui 195,001  ok 194,995  loi 0  bo qua 0  worker dang ban 6/400
+   70s  da gui 210,000  ok 209,996  loi 0  bo qua 0  worker dang ban 5/400
+   75s  da gui 225,000  ok 224,995  loi 0  bo qua 0  worker dang ban 5/400
+   80s  da gui 240,000  ok 239,996  loi 0  bo qua 0  worker dang ban 4/400
+   85s  da gui 255,000  ok 254,995  loi 0  bo qua 0  worker dang ban 6/400
+
+===== TONG KET A2-goc-3000-r5 =====
+Tai dat (offered load) : 3,000 log/s, thuc te ban 3,000 log/s
+Tong so log can gui    : 270,000
+Gui di / OK / loi      : 270,000 / 270,000 / 0
+Bo qua (qua tai phia gui): 0   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-goc-3000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-goc-3000-r5.properties

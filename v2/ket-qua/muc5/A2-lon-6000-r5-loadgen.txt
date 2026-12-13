@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-lon-6000-r5: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 20,873  ok 20,473  loi 0  bo qua 8,925  worker dang ban 400/400
+   10s  da gui 50,204  ok 50,050  loi 0  bo qua 9,892  worker dang ban 154/400
+   15s  da gui 80,027  ok 79,748  loi 0  bo qua 9,892  worker dang ban 280/400
+   20s  da gui 110,108  ok 109,896  loi 0  bo qua 9,892  worker dang ban 212/400
+   25s  da gui 139,484  ok 139,285  loi 0  bo qua 10,518  worker dang ban 199/400
+   30s  da gui 169,447  ok 169,228  loi 0  bo qua 10,552  worker dang ban 219/400
+   35s  da gui 199,358  ok 199,182  loi 0  bo qua 10,642  worker dang ban 176/400
+   40s  da gui 229,301  ok 228,901  loi 0  bo qua 10,642  worker dang ban 400/400
+   45s  da gui 259,001  ok 258,601  loi 0  bo qua 10,744  worker dang ban 400/400
+   50s  da gui 289,235  ok 289,076  loi 0  bo qua 10,765  worker dang ban 160/400
+   55s  da gui 319,174  ok 318,996  loi 0  bo qua 10,825  worker dang ban 178/400
+   60s  da gui 349,125  ok 348,960  loi 0  bo qua 10,874  worker dang ban 165/400
+   65s  da gui 378,372  ok 378,009  loi 0  bo qua 11,628  worker dang ban 363/400
+   70s  da gui 407,949  ok 407,760  loi 0  bo qua 12,052  worker dang ban 189/400
+   75s  da gui 437,578  ok 437,220  loi 0  bo qua 12,422  worker dang ban 358/400
+   80s  da gui 467,356  ok 467,194  loi 0  bo qua 12,644  worker dang ban 162/400
+   85s  da gui 497,146  ok 496,963  loi 0  bo qua 12,853  worker dang ban 183/400
+
+===== TONG KET A2-lon-6000-r5 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 527,054 / 527,054 / 0
+Bo qua (qua tai phia gui): 12,946   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-lon-6000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-lon-6000-r5.properties

@@ -1,0 +1,211 @@
+nhan,ma,cau,lan,client_ms,ket_qua
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",1,2773.012,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",2,2684.872,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",3,2655.975,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",4,2786.584,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",5,2671.860,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",6,2690.529,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",7,2607.178,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",8,2691.673,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",9,2595.172,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",10,2661.464,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",11,2609.078,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",12,2694.528,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",13,2609.256,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",14,2659.044,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",15,2623.895,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",16,2737.652,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",17,2666.443,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",18,2648.839,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",19,2694.893,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",20,2598.272,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",21,2592.454,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",22,2681.391,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",23,2724.823,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",24,2755.123,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",25,2596.292,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",26,2643.958,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",27,2759.885,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",28,2657.470,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",29,2569.468,101607
+postgresql,Q1_ilike,"Q1 tu succeeded (ILIKE, trigram)",30,2658.157,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),1,2572.997,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),2,2485.142,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),3,2472.908,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),4,2504.195,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),5,2622.426,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),6,2453.184,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),7,2511.394,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),8,2569.504,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),9,2555.456,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),10,2434.620,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),11,2430.564,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),12,2559.395,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),13,2667.517,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),14,2495.570,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),15,2468.641,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),16,2672.001,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),17,2464.465,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),18,2522.695,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),19,2501.586,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),20,2614.570,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),21,2466.882,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),22,2481.016,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),23,2475.931,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),24,2643.556,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),25,2511.120,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),26,2498.269,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),27,2457.027,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),28,2636.065,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),29,2521.266,101607
+postgresql,Q1_tsv,Q1 tu succeeded (tsvector),30,2475.545,101607
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",1,7285.311,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",2,7619.289,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",3,7766.312,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",4,7686.260,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",5,7533.961,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",6,7305.868,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",7,7482.629,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",8,7888.025,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",9,6907.049,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",10,7014.443,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",11,7703.756,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",12,7291.481,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",13,7176.684,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",14,7209.282,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",15,6805.605,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",16,7192.492,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",17,6819.565,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",18,6989.221,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",19,6919.674,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",20,6876.322,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",21,6892.866,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",22,6704.435,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",23,6801.746,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",24,6792.697,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",25,6894.485,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",26,6723.676,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",27,6892.023,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",28,6798.989,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",29,6886.589,1248377
+postgresql,Q2_ilike,"Q2 cum is added to (ILIKE, trigram)",30,6908.616,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),1,5808.903,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),2,5766.594,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),3,5834.211,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),4,5903.325,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),5,5703.826,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),6,5814.340,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),7,5645.168,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),8,5776.859,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),9,5781.742,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),10,5882.940,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),11,5940.081,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),12,5827.322,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),13,5827.142,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),14,5783.045,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),15,5927.063,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),16,5889.247,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),17,5776.439,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),18,5905.597,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),19,5841.903,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),20,5951.267,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),21,5758.242,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),22,5926.835,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),23,5799.466,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),24,5725.297,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),25,5824.930,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),26,5762.278,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),27,5950.666,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),28,5928.959,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),29,5773.901,1248377
+postgresql,Q2_tsv,Q2 cum is added to (tsvector),30,5880.235,1248377
+postgresql,Q3,Q3 dem theo level,1,395.585,2
+postgresql,Q3,Q3 dem theo level,2,526.433,2
+postgresql,Q3,Q3 dem theo level,3,396.038,2
+postgresql,Q3,Q3 dem theo level,4,395.113,2
+postgresql,Q3,Q3 dem theo level,5,396.224,2
+postgresql,Q3,Q3 dem theo level,6,395.470,2
+postgresql,Q3,Q3 dem theo level,7,398.904,2
+postgresql,Q3,Q3 dem theo level,8,404.215,2
+postgresql,Q3,Q3 dem theo level,9,399.213,2
+postgresql,Q3,Q3 dem theo level,10,394.590,2
+postgresql,Q3,Q3 dem theo level,11,397.109,2
+postgresql,Q3,Q3 dem theo level,12,396.995,2
+postgresql,Q3,Q3 dem theo level,13,398.839,2
+postgresql,Q3,Q3 dem theo level,14,400.938,2
+postgresql,Q3,Q3 dem theo level,15,399.684,2
+postgresql,Q3,Q3 dem theo level,16,404.229,2
+postgresql,Q3,Q3 dem theo level,17,409.952,2
+postgresql,Q3,Q3 dem theo level,18,403.118,2
+postgresql,Q3,Q3 dem theo level,19,401.427,2
+postgresql,Q3,Q3 dem theo level,20,409.560,2
+postgresql,Q3,Q3 dem theo level,21,393.000,2
+postgresql,Q3,Q3 dem theo level,22,404.034,2
+postgresql,Q3,Q3 dem theo level,23,405.046,2
+postgresql,Q3,Q3 dem theo level,24,470.959,2
+postgresql,Q3,Q3 dem theo level,25,392.712,2
+postgresql,Q3,Q3 dem theo level,26,418.415,2
+postgresql,Q3,Q3 dem theo level,27,506.280,2
+postgresql,Q3,Q3 dem theo level,28,393.169,2
+postgresql,Q3,Q3 dem theo level,29,399.157,2
+postgresql,Q3,Q3 dem theo level,30,390.817,2
+postgresql,Q4,Q4 dem theo service 1 gio,1,184.566,9
+postgresql,Q4,Q4 dem theo service 1 gio,2,188.596,9
+postgresql,Q4,Q4 dem theo service 1 gio,3,118.850,9
+postgresql,Q4,Q4 dem theo service 1 gio,4,185.304,9
+postgresql,Q4,Q4 dem theo service 1 gio,5,116.109,9
+postgresql,Q4,Q4 dem theo service 1 gio,6,184.455,9
+postgresql,Q4,Q4 dem theo service 1 gio,7,116.678,9
+postgresql,Q4,Q4 dem theo service 1 gio,8,182.376,9
+postgresql,Q4,Q4 dem theo service 1 gio,9,117.160,9
+postgresql,Q4,Q4 dem theo service 1 gio,10,182.637,9
+postgresql,Q4,Q4 dem theo service 1 gio,11,118.212,9
+postgresql,Q4,Q4 dem theo service 1 gio,12,185.743,9
+postgresql,Q4,Q4 dem theo service 1 gio,13,117.663,9
+postgresql,Q4,Q4 dem theo service 1 gio,14,183.070,9
+postgresql,Q4,Q4 dem theo service 1 gio,15,116.232,9
+postgresql,Q4,Q4 dem theo service 1 gio,16,183.962,9
+postgresql,Q4,Q4 dem theo service 1 gio,17,117.125,9
+postgresql,Q4,Q4 dem theo service 1 gio,18,185.353,9
+postgresql,Q4,Q4 dem theo service 1 gio,19,115.883,9
+postgresql,Q4,Q4 dem theo service 1 gio,20,186.667,9
+postgresql,Q4,Q4 dem theo service 1 gio,21,184.201,9
+postgresql,Q4,Q4 dem theo service 1 gio,22,118.755,9
+postgresql,Q4,Q4 dem theo service 1 gio,23,183.884,9
+postgresql,Q4,Q4 dem theo service 1 gio,24,116.973,9
+postgresql,Q4,Q4 dem theo service 1 gio,25,185.995,9
+postgresql,Q4,Q4 dem theo service 1 gio,26,114.839,9
+postgresql,Q4,Q4 dem theo service 1 gio,27,185.948,9
+postgresql,Q4,Q4 dem theo service 1 gio,28,114.304,9
+postgresql,Q4,Q4 dem theo service 1 gio,29,185.443,9
+postgresql,Q4,Q4 dem theo service 1 gio,30,116.261,9
+postgresql,Q5,Q5 100 log WARN moi nhat,1,0.571,100
+postgresql,Q5,Q5 100 log WARN moi nhat,2,0.890,100
+postgresql,Q5,Q5 100 log WARN moi nhat,3,0.598,100
+postgresql,Q5,Q5 100 log WARN moi nhat,4,0.604,100
+postgresql,Q5,Q5 100 log WARN moi nhat,5,0.629,100
+postgresql,Q5,Q5 100 log WARN moi nhat,6,0.627,100
+postgresql,Q5,Q5 100 log WARN moi nhat,7,0.826,100
+postgresql,Q5,Q5 100 log WARN moi nhat,8,0.592,100
+postgresql,Q5,Q5 100 log WARN moi nhat,9,0.557,100
+postgresql,Q5,Q5 100 log WARN moi nhat,10,0.525,100
+postgresql,Q5,Q5 100 log WARN moi nhat,11,0.521,100
+postgresql,Q5,Q5 100 log WARN moi nhat,12,0.522,100
+postgresql,Q5,Q5 100 log WARN moi nhat,13,0.549,100
+postgresql,Q5,Q5 100 log WARN moi nhat,14,0.572,100
+postgresql,Q5,Q5 100 log WARN moi nhat,15,0.524,100
+postgresql,Q5,Q5 100 log WARN moi nhat,16,0.523,100
+postgresql,Q5,Q5 100 log WARN moi nhat,17,0.528,100
+postgresql,Q5,Q5 100 log WARN moi nhat,18,0.533,100
+postgresql,Q5,Q5 100 log WARN moi nhat,19,0.539,100
+postgresql,Q5,Q5 100 log WARN moi nhat,20,0.539,100
+postgresql,Q5,Q5 100 log WARN moi nhat,21,0.525,100
+postgresql,Q5,Q5 100 log WARN moi nhat,22,0.525,100
+postgresql,Q5,Q5 100 log WARN moi nhat,23,0.550,100
+postgresql,Q5,Q5 100 log WARN moi nhat,24,0.569,100
+postgresql,Q5,Q5 100 log WARN moi nhat,25,0.542,100
+postgresql,Q5,Q5 100 log WARN moi nhat,26,0.529,100
+postgresql,Q5,Q5 100 log WARN moi nhat,27,0.524,100
+postgresql,Q5,Q5 100 log WARN moi nhat,28,0.541,100
+postgresql,Q5,Q5 100 log WARN moi nhat,29,0.525,100
+postgresql,Q5,Q5 100 log WARN moi nhat,30,0.549,100

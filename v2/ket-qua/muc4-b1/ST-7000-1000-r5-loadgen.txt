@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-7000-1000-r5: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 23,286  ok 22,886  loi 0  bo qua 11,315  worker dang ban 400/400
+   10s  da gui 55,296  ok 54,898  loi 0  bo qua 14,693  worker dang ban 400/400
+   15s  da gui 87,417  ok 87,017  loi 0  bo qua 17,184  worker dang ban 400/400
+   20s  da gui 120,600  ok 120,394  loi 0  bo qua 19,400  worker dang ban 206/400
+   25s  da gui 151,773  ok 151,540  loi 0  bo qua 23,227  worker dang ban 233/400
+   30s  da gui 184,856  ok 184,610  loi 0  bo qua 25,144  worker dang ban 246/400
+   35s  da gui 217,786  ok 217,386  loi 0  bo qua 27,134  worker dang ban 400/400
+   40s  da gui 250,305  ok 249,905  loi 0  bo qua 29,560  worker dang ban 400/400
+   45s  da gui 280,980  ok 280,719  loi 0  bo qua 34,020  worker dang ban 261/400
+   50s  da gui 314,585  ok 314,207  loi 0  bo qua 35,415  worker dang ban 378/400
+   55s  da gui 345,482  ok 345,082  loi 0  bo qua 39,153  worker dang ban 400/400
+   60s  da gui 378,801  ok 378,490  loi 0  bo qua 41,200  worker dang ban 311/400
+   65s  da gui 409,022  ok 408,690  loi 0  bo qua 45,978  worker dang ban 332/400
+   70s  da gui 442,068  ok 441,864  loi 0  bo qua 47,932  worker dang ban 204/400
+   75s  da gui 474,467  ok 474,067  loi 0  bo qua 50,506  worker dang ban 400/400
+   80s  da gui 506,298  ok 505,992  loi 0  bo qua 53,700  worker dang ban 306/400
+   85s  da gui 538,278  ok 537,878  loi 0  bo qua 56,504  worker dang ban 400/400
+
+===== TONG KET ST-7000-1000-r5 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 572,187 / 572,187 / 0
+Bo qua (qua tai phia gui): 57,813   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-7000-1000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-7000-1000-r5.properties

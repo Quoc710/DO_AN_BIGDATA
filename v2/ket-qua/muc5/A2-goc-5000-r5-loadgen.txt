@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-goc-5000-r5: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,093  ok 21,035  loi 0  bo qua 3,799  worker dang ban 58/400
+   10s  da gui 46,265  ok 46,174  loi 0  bo qua 3,799  worker dang ban 92/400
+   15s  da gui 71,201  ok 71,182  loi 0  bo qua 3,799  worker dang ban 19/400
+   20s  da gui 96,163  ok 95,763  loi 0  bo qua 3,799  worker dang ban 400/400
+   25s  da gui 121,201  ok 121,166  loi 0  bo qua 3,799  worker dang ban 35/400
+   30s  da gui 146,201  ok 146,193  loi 0  bo qua 3,799  worker dang ban 8/400
+   35s  da gui 171,201  ok 170,926  loi 0  bo qua 3,799  worker dang ban 275/400
+   40s  da gui 196,200  ok 196,120  loi 0  bo qua 3,799  worker dang ban 80/400
+   45s  da gui 221,201  ok 221,193  loi 0  bo qua 3,799  worker dang ban 8/400
+   50s  da gui 246,201  ok 246,192  loi 0  bo qua 3,799  worker dang ban 9/400
+   55s  da gui 271,200  ok 271,189  loi 0  bo qua 3,799  worker dang ban 11/400
+   60s  da gui 296,151  ok 296,140  loi 0  bo qua 3,848  worker dang ban 11/400
+   65s  da gui 321,152  ok 321,141  loi 0  bo qua 3,848  worker dang ban 11/400
+   70s  da gui 346,152  ok 346,140  loi 0  bo qua 3,848  worker dang ban 13/400
+   75s  da gui 371,151  ok 371,142  loi 0  bo qua 3,848  worker dang ban 9/400
+   80s  da gui 396,151  ok 396,141  loi 0  bo qua 3,848  worker dang ban 10/400
+   85s  da gui 421,152  ok 421,143  loi 0  bo qua 3,848  worker dang ban 9/400
+   90s  da gui 446,151  ok 446,141  loi 0  bo qua 3,848  worker dang ban 10/400
+
+===== TONG KET A2-goc-5000-r5 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,152 / 446,152 / 0
+Bo qua (qua tai phia gui): 3,848   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-goc-5000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-goc-5000-r5.properties

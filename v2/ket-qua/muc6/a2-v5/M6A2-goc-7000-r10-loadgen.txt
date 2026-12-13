@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6A2-goc-7000-r10: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 21,529  ok 21,129  loi 0  bo qua 13,326  worker dang ban 400/400
+   10s  da gui 50,630  ok 50,233  loi 0  bo qua 19,369  worker dang ban 397/400
+   15s  da gui 81,276  ok 80,876  loi 0  bo qua 23,519  worker dang ban 400/400
+   20s  da gui 111,633  ok 111,384  loi 0  bo qua 28,366  worker dang ban 249/400
+   25s  da gui 142,465  ok 142,066  loi 0  bo qua 32,435  worker dang ban 400/400
+   30s  da gui 173,519  ok 173,119  loi 0  bo qua 36,083  worker dang ban 400/400
+   35s  da gui 205,549  ok 205,149  loi 0  bo qua 39,336  worker dang ban 400/400
+   40s  da gui 238,033  ok 237,633  loi 0  bo qua 41,910  worker dang ban 400/400
+   45s  da gui 268,795  ok 268,590  loi 0  bo qua 46,204  worker dang ban 205/400
+   50s  da gui 300,856  ok 300,574  loi 0  bo qua 49,145  worker dang ban 282/400
+   55s  da gui 331,798  ok 331,398  loi 0  bo qua 52,804  worker dang ban 400/400
+   60s  da gui 363,661  ok 363,261  loi 0  bo qua 56,216  worker dang ban 400/400
+   65s  da gui 394,753  ok 394,558  loi 0  bo qua 60,247  worker dang ban 195/400
+   70s  da gui 426,104  ok 425,762  loi 0  bo qua 63,896  worker dang ban 342/400
+   75s  da gui 457,288  ok 456,985  loi 0  bo qua 67,712  worker dang ban 303/400
+   80s  da gui 487,668  ok 487,307  loi 0  bo qua 72,330  worker dang ban 361/400
+   85s  da gui 518,453  ok 518,053  loi 0  bo qua 76,148  worker dang ban 400/400
+
+===== TONG KET M6A2-goc-7000-r10 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 549,835 / 549,835 / 0
+Bo qua (qua tai phia gui): 80,165   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6A2-goc-7000-r10.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6A2-goc-7000-r10.properties

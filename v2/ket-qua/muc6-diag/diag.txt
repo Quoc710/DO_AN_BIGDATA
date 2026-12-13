@@ -1,0 +1,39 @@
+send: 202 202 202 202 202 202 202 202 202 202 202 202 202 202 202 202 202 202 202 202 
+status: {"name":"logs-es-sink","connector":{"state":"RUNNING","worker_id":"connect:8083"},"tasks":[{"id":0,"state":"RUNNING","worker_id":"connect:8083"},{"id":1,"state":"RUNNING","worker_id":"connect:8083"}],"type":"sink"}
+
+indices: health status index            uuid                   pri rep docs.count docs.deleted store.size pri.store.size dataset.size
+green  open   log_h            7ZdFn3xGS7O8Ev3wXTJyYA   1   0    5000000            0      337mb          337mb        337mb
+green  open   app-logs-connect y0ULuvmaQ8mXKFL5W2IFPw   1   0    1445822            0    143.2mb        143.2mb      143.2mb
+green  open   log_q            YqCLcnE8SaiLWDtO6K7C3A   1   0    5000000            0    247.4mb        247.4mb      247.4mb
+
+
+connect logs:
+ance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException) (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,838] INFO [Consumer clientId=connector-consumer-logs-es-sink-1, groupId=connect-logs-es-sink] (Re-)joining group (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,839] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Successfully joined group with generation Generation{generationId=29, memberId='connector-consumer-logs-es-sink-0-a9559d7d-8a8e-472b-8589-88bb22432f34', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,839] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Finished assignment for group at generation 29: {connector-consumer-logs-es-sink-0-a9559d7d-8a8e-472b-8589-88bb22432f34=Assignment(partitions=[logs-0, logs-1])} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,842] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] SyncGroup failed: The group began another rebalance. Need to re-join the group. Sent generation was Generation{generationId=29, memberId='connector-consumer-logs-es-sink-0-a9559d7d-8a8e-472b-8589-88bb22432f34', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,843] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Request joining group due to: rebalance failed due to 'The group is rebalancing, so a rejoin is needed.' (RebalanceInProgressException) (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,843] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] (Re-)joining group (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,845] INFO [Consumer clientId=connector-consumer-logs-es-sink-1, groupId=connect-logs-es-sink] Successfully joined group with generation Generation{generationId=30, memberId='connector-consumer-logs-es-sink-1-eaec8fa4-9918-4004-851c-aaa42cb34d7c', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,845] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Successfully joined group with generation Generation{generationId=30, memberId='connector-consumer-logs-es-sink-0-a9559d7d-8a8e-472b-8589-88bb22432f34', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,846] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Finished assignment for group at generation 30: {connector-consumer-logs-es-sink-1-eaec8fa4-9918-4004-851c-aaa42cb34d7c=Assignment(partitions=[logs-1]), connector-consumer-logs-es-sink-0-a9559d7d-8a8e-472b-8589-88bb22432f34=Assignment(partitions=[logs-0])} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,849] INFO [Consumer clientId=connector-consumer-logs-es-sink-1, groupId=connect-logs-es-sink] Successfully synced group in generation Generation{generationId=30, memberId='connector-consumer-logs-es-sink-1-eaec8fa4-9918-4004-851c-aaa42cb34d7c', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,849] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Successfully synced group in generation Generation{generationId=30, memberId='connector-consumer-logs-es-sink-0-a9559d7d-8a8e-472b-8589-88bb22432f34', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,850] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Notifying assignor about the new Assignment(partitions=[logs-0]) (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,850] INFO [Consumer clientId=connector-consumer-logs-es-sink-1, groupId=connect-logs-es-sink] Notifying assignor about the new Assignment(partitions=[logs-1]) (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,850] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Adding newly assigned partitions: logs-0 (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,850] INFO [Consumer clientId=connector-consumer-logs-es-sink-1, groupId=connect-logs-es-sink] Adding newly assigned partitions: logs-1 (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,851] INFO [Consumer clientId=connector-consumer-logs-es-sink-1, groupId=connect-logs-es-sink] Setting offset for partition logs-1 to the committed offset FetchPosition{offset=24817213, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka:29092 (id: 1 rack: null)], epoch=44}} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,851] INFO [Consumer clientId=connector-consumer-logs-es-sink-0, groupId=connect-logs-es-sink] Setting offset for partition logs-0 to the committed offset FetchPosition{offset=24789290, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka:29092 (id: 1 rack: null)], epoch=44}} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2026-12-12 18:09:55,934] INFO 172.22.0.5 - - [12/Dec/2026:18:09:55 +0000] "GET /connectors/logs-es-sink/status HTTP/1.1" 200 214 "-" "Python-urllib/3.11" 9 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2026-12-12 18:10:52,293] INFO 172.22.0.5 - - [12/Dec/2026:18:10:52 +0000] "GET /connectors/logs-es-sink/status HTTP/1.1" 200 214 "-" "Python-urllib/3.11" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
+
+lag:
+
+GROUP                TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                            HOST            CLIENT-ID
+connect-logs-es-sink logs            1          24817213        36158913        11341700        connector-consumer-logs-es-sink-1-eaec8fa4-9918-4004-851c-aaa42cb34d7c /172.22.0.7     connector-consumer-logs-es-sink-1
+connect-logs-es-sink logs            0          24789290        36129809        11340519        connector-consumer-logs-es-sink-0-a9559d7d-8a8e-472b-8589-88bb22432f34 /172.22.0.7     connector-consumer-logs-es-sink-0
+topic offsets:
+logs:0:36129809
+logs:1:36158913

@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-8000-0-r3: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 22,922  ok 22,522  loi 0  bo qua 16,973  worker dang ban 400/400
+   10s  da gui 54,682  ok 54,282  loi 0  bo qua 25,038  worker dang ban 400/400
+   15s  da gui 84,803  ok 84,403  loi 0  bo qua 34,873  worker dang ban 400/400
+   20s  da gui 119,482  ok 119,082  loi 0  bo qua 40,162  worker dang ban 400/400
+   25s  da gui 152,593  ok 152,193  loi 0  bo qua 47,051  worker dang ban 400/400
+   30s  da gui 186,354  ok 185,954  loi 0  bo qua 53,298  worker dang ban 400/400
+   35s  da gui 216,181  ok 215,781  loi 0  bo qua 63,421  worker dang ban 400/400
+   40s  da gui 250,059  ok 249,659  loi 0  bo qua 69,550  worker dang ban 400/400
+   45s  da gui 282,312  ok 281,912  loi 0  bo qua 77,478  worker dang ban 400/400
+   50s  da gui 316,478  ok 316,078  loi 0  bo qua 83,275  worker dang ban 400/400
+   55s  da gui 348,082  ok 347,682  loi 0  bo qua 91,731  worker dang ban 400/400
+   60s  da gui 380,619  ok 380,219  loi 0  bo qua 99,054  worker dang ban 400/400
+   65s  da gui 413,464  ok 413,064  loi 0  bo qua 106,196  worker dang ban 400/400
+   70s  da gui 446,816  ok 446,416  loi 0  bo qua 112,852  worker dang ban 400/400
+   75s  da gui 478,129  ok 477,729  loi 0  bo qua 121,578  worker dang ban 400/400
+   80s  da gui 512,248  ok 511,848  loi 0  bo qua 127,354  worker dang ban 400/400
+   85s  da gui 544,562  ok 544,162  loi 0  bo qua 135,040  worker dang ban 400/400
+   90s  da gui 578,427  ok 578,027  loi 0  bo qua 141,173  worker dang ban 400/400
+
+===== TONG KET ST-8000-0-r3 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 578,827 / 578,827 / 0
+Bo qua (qua tai phia gui): 141,173   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-8000-0-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-8000-0-r3.properties

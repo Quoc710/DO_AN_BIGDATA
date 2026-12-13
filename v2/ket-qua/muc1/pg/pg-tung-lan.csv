@@ -1,0 +1,211 @@
+nhan,ma,cau,lan,client_ms,ket_qua
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",1,220.576,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",2,217.399,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",3,220.813,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",4,213.708,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",5,208.702,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",6,196.449,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",7,198.945,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",8,197.217,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",9,196.557,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",10,196.421,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",11,198.087,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",12,200.532,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",13,200.772,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",14,196.397,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",15,203.445,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",16,198.436,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",17,195.517,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",18,199.076,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",19,208.259,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",20,198.447,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",21,197.394,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",22,198.135,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",23,195.608,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",24,196.062,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",25,195.903,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",26,196.124,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",27,196.410,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",28,197.065,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",29,196.583,80000
+postgresql,Q1_ilike,"Q1 tim chu forbidden (ILIKE, trigram)",30,200.172,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),1,131.064,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),2,130.598,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),3,131.599,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),4,132.281,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),5,132.229,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),6,128.716,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),7,130.530,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),8,132.323,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),9,152.703,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),10,260.561,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),11,136.420,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),12,132.152,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),13,131.375,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),14,131.741,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),15,130.092,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),16,130.492,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),17,132.687,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),18,137.679,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),19,132.326,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),20,131.180,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),21,133.971,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),22,133.413,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),23,130.024,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),24,131.125,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),25,133.053,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),26,132.806,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),27,131.459,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),28,130.990,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),29,138.705,80000
+postgresql,Q1_tsv,Q1 tim chu forbidden (tsvector),30,132.898,80000
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",1,4494.233,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",2,4305.096,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",3,4280.579,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",4,4691.254,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",5,4210.923,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",6,4595.639,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",7,4316.798,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",8,4483.543,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",9,4304.256,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",10,4409.398,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",11,4487.370,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",12,4301.358,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",13,4421.834,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",14,4579.390,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",15,4501.839,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",16,4219.253,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",17,4681.038,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",18,4320.862,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",19,4380.165,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",20,4389.643,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",21,4312.710,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",22,4502.963,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",23,4290.767,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",24,4422.052,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",25,4383.286,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",26,4412.006,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",27,4406.337,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",28,4576.363,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",29,4306.151,1347500
+postgresql,Q2_ilike,"Q2 tim cum error state (ILIKE, trigram)",30,4299.812,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),1,4634.135,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),2,4671.811,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),3,4603.423,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),4,4602.231,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),5,4609.895,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),6,4594.029,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),7,4586.952,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),8,4926.315,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),9,4578.044,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),10,4892.679,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),11,4625.343,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),12,4798.738,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),13,4682.799,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),14,4696.356,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),15,4528.532,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),16,4673.884,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),17,4423.126,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),18,4679.698,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),19,4719.057,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),20,4677.442,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),21,4624.799,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),22,4585.821,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),23,4799.531,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),24,4608.396,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),25,4789.867,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),26,4602.472,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),27,4710.359,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),28,4676.415,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),29,4726.396,1347500
+postgresql,Q2_tsv,Q2 tim cum error state (tsvector),30,4576.920,1347500
+postgresql,Q3,Q3 dem theo level,1,702.129,2
+postgresql,Q3,Q3 dem theo level,2,699.984,2
+postgresql,Q3,Q3 dem theo level,3,697.641,2
+postgresql,Q3,Q3 dem theo level,4,637.959,2
+postgresql,Q3,Q3 dem theo level,5,693.832,2
+postgresql,Q3,Q3 dem theo level,6,694.068,2
+postgresql,Q3,Q3 dem theo level,7,695.779,2
+postgresql,Q3,Q3 dem theo level,8,815.379,2
+postgresql,Q3,Q3 dem theo level,9,692.725,2
+postgresql,Q3,Q3 dem theo level,10,699.951,2
+postgresql,Q3,Q3 dem theo level,11,710.652,2
+postgresql,Q3,Q3 dem theo level,12,700.306,2
+postgresql,Q3,Q3 dem theo level,13,703.007,2
+postgresql,Q3,Q3 dem theo level,14,765.998,2
+postgresql,Q3,Q3 dem theo level,15,693.741,2
+postgresql,Q3,Q3 dem theo level,16,700.351,2
+postgresql,Q3,Q3 dem theo level,17,637.734,2
+postgresql,Q3,Q3 dem theo level,18,703.585,2
+postgresql,Q3,Q3 dem theo level,19,695.961,2
+postgresql,Q3,Q3 dem theo level,20,762.149,2
+postgresql,Q3,Q3 dem theo level,21,695.971,2
+postgresql,Q3,Q3 dem theo level,22,819.771,2
+postgresql,Q3,Q3 dem theo level,23,798.060,2
+postgresql,Q3,Q3 dem theo level,24,717.146,2
+postgresql,Q3,Q3 dem theo level,25,696.826,2
+postgresql,Q3,Q3 dem theo level,26,698.811,2
+postgresql,Q3,Q3 dem theo level,27,711.113,2
+postgresql,Q3,Q3 dem theo level,28,759.394,2
+postgresql,Q3,Q3 dem theo level,29,699.243,2
+postgresql,Q3,Q3 dem theo level,30,701.244,2
+postgresql,Q4,Q4 dem theo service 1 ngay,1,29.826,6
+postgresql,Q4,Q4 dem theo service 1 ngay,2,88.488,6
+postgresql,Q4,Q4 dem theo service 1 ngay,3,93.912,6
+postgresql,Q4,Q4 dem theo service 1 ngay,4,93.007,6
+postgresql,Q4,Q4 dem theo service 1 ngay,5,96.477,6
+postgresql,Q4,Q4 dem theo service 1 ngay,6,30.300,6
+postgresql,Q4,Q4 dem theo service 1 ngay,7,89.003,6
+postgresql,Q4,Q4 dem theo service 1 ngay,8,92.055,6
+postgresql,Q4,Q4 dem theo service 1 ngay,9,94.896,6
+postgresql,Q4,Q4 dem theo service 1 ngay,10,93.513,6
+postgresql,Q4,Q4 dem theo service 1 ngay,11,95.195,6
+postgresql,Q4,Q4 dem theo service 1 ngay,12,31.138,6
+postgresql,Q4,Q4 dem theo service 1 ngay,13,89.205,6
+postgresql,Q4,Q4 dem theo service 1 ngay,14,93.172,6
+postgresql,Q4,Q4 dem theo service 1 ngay,15,93.113,6
+postgresql,Q4,Q4 dem theo service 1 ngay,16,94.557,6
+postgresql,Q4,Q4 dem theo service 1 ngay,17,31.237,6
+postgresql,Q4,Q4 dem theo service 1 ngay,18,89.521,6
+postgresql,Q4,Q4 dem theo service 1 ngay,19,93.905,6
+postgresql,Q4,Q4 dem theo service 1 ngay,20,96.536,6
+postgresql,Q4,Q4 dem theo service 1 ngay,21,92.355,6
+postgresql,Q4,Q4 dem theo service 1 ngay,22,94.966,6
+postgresql,Q4,Q4 dem theo service 1 ngay,23,29.990,6
+postgresql,Q4,Q4 dem theo service 1 ngay,24,93.513,6
+postgresql,Q4,Q4 dem theo service 1 ngay,25,91.755,6
+postgresql,Q4,Q4 dem theo service 1 ngay,26,97.090,6
+postgresql,Q4,Q4 dem theo service 1 ngay,27,93.679,6
+postgresql,Q4,Q4 dem theo service 1 ngay,28,96.011,6
+postgresql,Q4,Q4 dem theo service 1 ngay,29,30.082,6
+postgresql,Q4,Q4 dem theo service 1 ngay,30,88.482,6
+postgresql,Q5,Q5 100 log error moi nhat,1,0.447,100
+postgresql,Q5,Q5 100 log error moi nhat,2,0.451,100
+postgresql,Q5,Q5 100 log error moi nhat,3,0.442,100
+postgresql,Q5,Q5 100 log error moi nhat,4,0.472,100
+postgresql,Q5,Q5 100 log error moi nhat,5,0.437,100
+postgresql,Q5,Q5 100 log error moi nhat,6,0.479,100
+postgresql,Q5,Q5 100 log error moi nhat,7,0.431,100
+postgresql,Q5,Q5 100 log error moi nhat,8,0.438,100
+postgresql,Q5,Q5 100 log error moi nhat,9,0.430,100
+postgresql,Q5,Q5 100 log error moi nhat,10,0.432,100
+postgresql,Q5,Q5 100 log error moi nhat,11,0.432,100
+postgresql,Q5,Q5 100 log error moi nhat,12,0.608,100
+postgresql,Q5,Q5 100 log error moi nhat,13,0.532,100
+postgresql,Q5,Q5 100 log error moi nhat,14,0.639,100
+postgresql,Q5,Q5 100 log error moi nhat,15,0.495,100
+postgresql,Q5,Q5 100 log error moi nhat,16,0.508,100
+postgresql,Q5,Q5 100 log error moi nhat,17,0.458,100
+postgresql,Q5,Q5 100 log error moi nhat,18,0.468,100
+postgresql,Q5,Q5 100 log error moi nhat,19,0.439,100
+postgresql,Q5,Q5 100 log error moi nhat,20,0.424,100
+postgresql,Q5,Q5 100 log error moi nhat,21,0.409,100
+postgresql,Q5,Q5 100 log error moi nhat,22,0.468,100
+postgresql,Q5,Q5 100 log error moi nhat,23,0.419,100
+postgresql,Q5,Q5 100 log error moi nhat,24,0.412,100
+postgresql,Q5,Q5 100 log error moi nhat,25,0.401,100
+postgresql,Q5,Q5 100 log error moi nhat,26,0.415,100
+postgresql,Q5,Q5 100 log error moi nhat,27,0.403,100
+postgresql,Q5,Q5 100 log error moi nhat,28,0.400,100
+postgresql,Q5,Q5 100 log error moi nhat,29,0.415,100
+postgresql,Q5,Q5 100 log error moi nhat,30,0.408,100

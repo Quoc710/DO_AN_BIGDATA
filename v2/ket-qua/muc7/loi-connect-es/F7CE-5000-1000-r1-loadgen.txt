@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7CE-5000-1000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 16,015  ok 15,615  loi 0  bo qua 8,681  worker dang ban 400/400
+   10s  da gui 38,528  ok 38,128  loi 0  bo qua 11,294  worker dang ban 400/400
+   15s  da gui 61,713  ok 61,313  loi 0  bo qua 13,090  worker dang ban 400/400
+   20s  da gui 85,740  ok 85,472  loi 0  bo qua 14,255  worker dang ban 268/400
+   25s  da gui 110,745  ok 110,669  loi 0  bo qua 14,255  worker dang ban 76/400
+   30s  da gui 135,745  ok 135,651  loi 0  bo qua 14,255  worker dang ban 94/400
+   35s  da gui 160,626  ok 160,226  loi 0  bo qua 14,258  worker dang ban 400/400
+   40s  da gui 185,667  ok 185,473  loi 0  bo qua 14,333  worker dang ban 194/400
+   45s  da gui 210,666  ok 210,615  loi 0  bo qua 14,333  worker dang ban 51/400
+   50s  da gui 235,667  ok 235,481  loi 0  bo qua 14,333  worker dang ban 186/400
+   55s  da gui 260,658  ok 260,408  loi 0  bo qua 14,338  worker dang ban 250/400
+   60s  da gui 285,662  ok 285,427  loi 0  bo qua 14,338  worker dang ban 235/400
+   65s  da gui 310,661  ok 310,362  loi 0  bo qua 14,338  worker dang ban 299/400
+   70s  da gui 335,662  ok 335,500  loi 0  bo qua 14,338  worker dang ban 162/400
+   75s  da gui 360,521  ok 360,293  loi 0  bo qua 14,479  worker dang ban 228/400
+   80s  da gui 385,520  ok 385,346  loi 0  bo qua 14,479  worker dang ban 174/400
+   85s  da gui 410,204  ok 410,051  loi 0  bo qua 14,796  worker dang ban 153/400
+   90s  da gui 435,203  ok 435,031  loi 0  bo qua 14,796  worker dang ban 172/400
+
+===== TONG KET F7CE-5000-1000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 435,204 / 435,204 / 0
+Bo qua (qua tai phia gui): 14,796   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7CE-5000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7CE-5000-1000-r1.properties

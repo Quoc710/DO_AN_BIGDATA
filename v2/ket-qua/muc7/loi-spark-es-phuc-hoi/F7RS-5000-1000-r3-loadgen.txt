@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7RS-5000-1000-r3: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 19,247  ok 19,206  loi 0  bo qua 5,752  worker dang ban 41/400
+   10s  da gui 44,248  ok 44,243  loi 0  bo qua 5,752  worker dang ban 6/400
+   15s  da gui 68,476  ok 68,076  loi 0  bo qua 6,223  worker dang ban 400/400
+   20s  da gui 93,736  ok 93,627  loi 0  bo qua 6,249  worker dang ban 109/400
+   25s  da gui 118,750  ok 118,603  loi 0  bo qua 6,249  worker dang ban 147/400
+   30s  da gui 143,750  ok 143,575  loi 0  bo qua 6,249  worker dang ban 175/400
+   35s  da gui 167,704  ok 167,304  loi 0  bo qua 6,934  worker dang ban 400/400
+   40s  da gui 193,066  ok 192,938  loi 0  bo qua 6,934  worker dang ban 128/400
+   45s  da gui 218,065  ok 217,842  loi 0  bo qua 6,934  worker dang ban 223/400
+   50s  da gui 243,065  ok 242,902  loi 0  bo qua 6,934  worker dang ban 163/400
+   55s  da gui 267,964  ok 267,811  loi 0  bo qua 7,036  worker dang ban 153/400
+   60s  da gui 292,963  ok 292,784  loi 0  bo qua 7,036  worker dang ban 179/400
+   65s  da gui 317,963  ok 317,786  loi 0  bo qua 7,036  worker dang ban 177/400
+   70s  da gui 342,964  ok 342,839  loi 0  bo qua 7,036  worker dang ban 125/400
+   75s  da gui 367,861  ok 367,678  loi 0  bo qua 7,139  worker dang ban 183/400
+   80s  da gui 392,861  ok 392,732  loi 0  bo qua 7,139  worker dang ban 129/400
+   85s  da gui 417,860  ok 417,697  loi 0  bo qua 7,139  worker dang ban 163/400
+
+===== TONG KET F7RS-5000-1000-r3 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 442,861 / 442,861 / 0
+Bo qua (qua tai phia gui): 7,139   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7RS-5000-1000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7RS-5000-1000-r3.properties

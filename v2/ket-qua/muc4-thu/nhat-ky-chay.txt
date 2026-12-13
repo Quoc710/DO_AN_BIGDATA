@@ -1,0 +1,96 @@
+03:23:59 Bat container ...
+03:24:30 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+03:24:30 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+03:24:30 Khoi dong Kafka Connect (B2)
+03:24:58 201
+03:24:58   RUNNING ['RUNNING', 'RUNNING']
+03:25:28 Chay WU-0: 1000 log/s, trigger 0 ms
+03:27:01   cho 65 giay de pipeline xa het
+03:28:07 Chay ST-1000-0-r1: 1000 log/s, trigger 0 ms
+03:29:39   cho 65 giay de pipeline xa het
+03:30:46   Traceback (most recent call last):
+03:30:46     File "/work/muc3/analyze.py", line 23, in <module>
+03:30:46       page = call(f'{a.es}/{idx}/_search?scroll=2m', 'POST', {'size': 5000, '_source': ['log_id', 'sent_ts', 'kafka_ts', 't_batch', 't_bulk', 'stored_ts'], 'query': {'match_all': {}}})
+03:30:46              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+03:30:46     File "/work/muc3/analyze.py", line 9, in call
+03:30:46       with urllib.request.urlopen(req, timeout=120) as r: return json.loads(r.read())
+03:30:46            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+03:30:46     File "/usr/local/lib/python3.11/urllib/request.py", line 216, in urlopen
+03:30:46       return opener.open(url, data, timeout)
+03:30:46              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+03:30:46     File "/usr/local/lib/python3.11/urllib/request.py", line 525, in open
+03:30:46       response = meth(req, response)
+03:30:46                  ^^^^^^^^^^^^^^^^^^^
+03:30:46     File "/usr/local/lib/python3.11/urllib/request.py", line 634, in http_response
+03:30:46       response = self.parent.error(
+03:30:46                  ^^^^^^^^^^^^^^^^^^
+03:30:46     File "/usr/local/lib/python3.11/urllib/request.py", line 563, in error
+03:30:46       return self._call_chain(*args)
+03:30:46              ^^^^^^^^^^^^^^^^^^^^^^^
+03:30:46     File "/usr/local/lib/python3.11/urllib/request.py", line 496, in _call_chain
+03:30:46       result = func(*args)
+03:30:46                ^^^^^^^^^^^
+03:30:46     File "/usr/local/lib/python3.11/urllib/request.py", line 643, in http_error_default
+03:30:46       raise HTTPError(req.full_url, code, msg, hdrs, fp)
+03:30:46   urllib.error.HTTPError: HTTP Error 404: Not Found
+03:31:06 Chay ST-5000-0-r1: 5000 log/s, trigger 0 ms
+03:32:38   cho 65 giay de pipeline xa het
+03:33:44   Traceback (most recent call last):
+03:33:44     File "/work/muc3/analyze.py", line 23, in <module>
+03:33:44       page = call(f'{a.es}/{idx}/_search?scroll=2m', 'POST', {'size': 5000, '_source': ['log_id', 'sent_ts', 'kafka_ts', 't_batch', 't_bulk', 'stored_ts'], 'query': {'match_all': {}}})
+03:33:44              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+03:33:44     File "/work/muc3/analyze.py", line 9, in call
+03:33:44       with urllib.request.urlopen(req, timeout=120) as r: return json.loads(r.read())
+03:33:44            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+03:33:44     File "/usr/local/lib/python3.11/urllib/request.py", line 216, in urlopen
+03:33:44       return opener.open(url, data, timeout)
+03:33:44              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+03:33:44     File "/usr/local/lib/python3.11/urllib/request.py", line 525, in open
+03:33:44       response = meth(req, response)
+03:33:44                  ^^^^^^^^^^^^^^^^^^^
+03:33:44     File "/usr/local/lib/python3.11/urllib/request.py", line 634, in http_response
+03:33:44       response = self.parent.error(
+03:33:44                  ^^^^^^^^^^^^^^^^^^
+03:33:44     File "/usr/local/lib/python3.11/urllib/request.py", line 563, in error
+03:33:44       return self._call_chain(*args)
+03:33:44              ^^^^^^^^^^^^^^^^^^^^^^^
+03:33:44     File "/usr/local/lib/python3.11/urllib/request.py", line 496, in _call_chain
+03:33:44       result = func(*args)
+03:33:44                ^^^^^^^^^^^
+03:33:44     File "/usr/local/lib/python3.11/urllib/request.py", line 643, in http_error_default
+03:33:44       raise HTTPError(req.full_url, code, msg, hdrs, fp)
+03:33:44   urllib.error.HTTPError: HTTP Error 404: Not Found
+03:34:05 Dung cac container da bat
+03:34:07 XONG
+03:42:53 Bat container ...
+03:43:24 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+03:43:24 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+03:43:24 Khoi dong Kafka Connect (B2)
+03:43:54 Dung cac container da bat
+03:43:56 XONG
+04:04:12 Bat container ...
+04:04:43 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+04:04:43 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+04:04:43 Khoi dong Kafka Connect (B2)
+04:05:14 201
+04:05:14   RUNNING ['RUNNING', 'RUNNING']
+04:05:44 Chay WU-0: 1000 log/s, trigger 0 ms
+04:07:17   cho 65 giay de pipeline xa het
+04:08:23 Chay ST-1000-0-r1: 1000 log/s, trigger 0 ms
+04:09:56   cho 65 giay de pipeline xa het
+04:11:05   s1_http_kafka              n= 60000 p50=     0.0 p95=     1.0 p99=     1.0 max=10
+04:11:05   s5_stored_to_searchable    n= 60000 p50=   582.0 p95=  1039.0 p99=  1096.0 max=1154
+04:11:05   e2e_stored                 n= 60000 p50=    57.0 p95=   104.0 p99=   131.0 max=162
+04:11:05   e2e_searchable             n= 60000 p50=   638.0 p95=  1099.0 p99=  1168.0 max=1256
+04:11:05   s24_kafka_to_stored        n= 60000 p50=    57.0 p95=   104.0 p99=   131.0 max=162
+04:11:05   expected 60000 in window 60000
+04:11:26 Chay ST-5000-0-r1: 5000 log/s, trigger 0 ms
+04:12:58   cho 65 giay de pipeline xa het
+04:15:29   s1_http_kafka              n=299929 p50=     5.0 p95=    40.0 p99=    68.0 max=1054
+04:15:29   s5_stored_to_searchable    n=299929 p50=   588.0 p95=  1051.0 p99=  1110.0 max=1163
+04:15:29   e2e_stored                 n=299929 p50=    72.0 p95=   130.0 p99=   158.0 max=1151
+04:15:29   e2e_searchable             n=299929 p50=   660.0 p95=  1129.0 p99=  1189.0 max=2063
+04:15:29   s24_kafka_to_stored        n=299929 p50=    61.0 p95=   106.0 p99=   136.0 max=234
+04:15:29   expected 300000 in window 299929
+04:15:50 Dung cac container da bat
+04:15:52 XONG

@@ -1,0 +1,89 @@
+03:34:45 Bat container ...
+03:35:16 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+03:35:16 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+03:35:16 Khoi dong Kafka Connect (B2)
+03:35:43 Dung cac container da bat
+03:35:45 XONG
+03:40:17 Bat container ...
+03:40:48 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+03:40:48 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+03:40:48 Khoi dong Kafka Connect (B2)
+03:41:18 201
+03:41:18   RUNNING ['RUNNING', 'RUNNING']
+03:42:15 Dung cac container da bat
+03:42:17 XONG
+03:46:13 Bat container ...
+03:46:49 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+03:46:49 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+03:46:49 Khoi dong Kafka Connect (B2)
+03:47:20 400 {"error_code":400,"message":"Connector configuration is invalid and contains the following 1 error(s):\nindex 'app-logs-connect' does not exist in Elasticsearch\nYou can also find the above list of errors at the endpoint `/connector-plugins/{connectorType}/config/validate`"}
+03:47:20   
+03:47:26   
+03:47:31   
+03:47:36   
+03:47:41   
+03:47:46   
+03:47:52   
+03:47:57   
+03:48:02   
+03:48:07   
+03:48:12   
+03:48:18   
+03:48:23   
+03:48:28   
+03:48:33   
+03:48:38   
+03:48:43   
+03:48:49   
+03:48:54   
+03:48:59   
+03:49:04   
+03:49:10   
+03:49:15   
+03:49:20   
+03:49:25   
+03:49:30   
+03:49:35   
+03:49:41   
+03:49:46   
+03:49:51   
+03:49:56   
+03:50:01   
+03:50:07   
+03:50:12   
+03:50:17   
+03:50:22   
+03:50:27   
+03:50:33   
+03:50:38   
+03:50:43   
+03:50:48   
+03:50:53   
+03:50:59   
+03:51:04   
+03:51:09   
+03:51:14   
+03:51:19   
+03:51:25   
+03:51:30   
+03:51:35   
+03:51:40   
+03:51:45   
+03:51:51   
+03:51:56   
+03:52:01   
+03:52:06   
+03:52:11   
+03:52:17   
+03:52:22   
+03:52:22 Dung cac container da bat
+03:52:24 XONG
+03:56:30 Bat container ...
+03:57:01 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+03:57:01 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+03:57:01 Khoi dong Kafka Connect (B2)
+03:57:32 201
+03:57:33   RUNNING []
+03:57:38   RUNNING ['RUNNING', 'RUNNING']
+03:58:34 Dung cac container da bat
+03:58:36 XONG

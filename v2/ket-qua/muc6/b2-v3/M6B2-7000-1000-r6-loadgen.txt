@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B2-7000-1000-r6: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 18,181  ok 17,781  loi 0  bo qua 16,544  worker dang ban 400/400
+   10s  da gui 41,031  ok 40,631  loi 0  bo qua 28,789  worker dang ban 400/400
+   15s  da gui 65,796  ok 65,396  loi 0  bo qua 38,851  worker dang ban 400/400
+   20s  da gui 92,850  ok 92,450  loi 0  bo qua 46,751  worker dang ban 400/400
+   25s  da gui 120,730  ok 120,330  loi 0  bo qua 53,890  worker dang ban 400/400
+   30s  da gui 142,644  ok 142,244  loi 0  bo qua 66,973  worker dang ban 400/400
+   35s  da gui 167,876  ok 167,476  loi 0  bo qua 76,743  worker dang ban 400/400
+   40s  da gui 193,979  ok 193,579  loi 0  bo qua 85,751  worker dang ban 400/400
+   45s  da gui 221,492  ok 221,092  loi 0  bo qua 93,152  worker dang ban 400/400
+   50s  da gui 243,848  ok 243,448  loi 0  bo qua 105,754  worker dang ban 400/400
+   55s  da gui 265,542  ok 265,142  loi 0  bo qua 119,060  worker dang ban 400/400
+   60s  da gui 287,734  ok 287,334  loi 0  bo qua 131,868  worker dang ban 400/400
+   65s  da gui 311,089  ok 310,689  loi 0  bo qua 143,513  worker dang ban 400/400
+   70s  da gui 331,012  ok 330,612  loi 0  bo qua 158,590  worker dang ban 400/400
+   75s  da gui 352,846  ok 352,446  loi 0  bo qua 171,755  worker dang ban 400/400
+   80s  da gui 378,342  ok 377,942  loi 0  bo qua 181,411  worker dang ban 400/400
+   85s  da gui 404,125  ok 403,725  loi 0  bo qua 190,478  worker dang ban 400/400
+
+===== TONG KET M6B2-7000-1000-r6 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 428,946 / 428,946 / 0
+Bo qua (qua tai phia gui): 201,054   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B2-7000-1000-r6.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B2-7000-1000-r6.properties

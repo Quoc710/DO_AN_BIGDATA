@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7RC-5000-1000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 17,249  ok 16,850  loi 0  bo qua 7,682  worker dang ban 400/400
+   10s  da gui 37,475  ok 37,075  loi 0  bo qua 12,513  worker dang ban 400/400
+   15s  da gui 61,024  ok 60,669  loi 0  bo qua 13,976  worker dang ban 355/400
+   20s  da gui 85,896  ok 85,753  loi 0  bo qua 14,105  worker dang ban 143/400
+   25s  da gui 110,860  ok 110,831  loi 0  bo qua 14,139  worker dang ban 29/400
+   30s  da gui 135,860  ok 135,792  loi 0  bo qua 14,139  worker dang ban 68/400
+   35s  da gui 160,860  ok 160,778  loi 0  bo qua 14,139  worker dang ban 82/400
+   40s  da gui 185,860  ok 185,781  loi 0  bo qua 14,139  worker dang ban 79/400
+   45s  da gui 210,721  ok 210,543  loi 0  bo qua 14,279  worker dang ban 178/400
+   50s  da gui 235,721  ok 235,589  loi 0  bo qua 14,279  worker dang ban 132/400
+   55s  da gui 260,721  ok 260,594  loi 0  bo qua 14,279  worker dang ban 127/400
+   60s  da gui 285,721  ok 285,646  loi 0  bo qua 14,279  worker dang ban 75/400
+   65s  da gui 310,415  ok 310,320  loi 0  bo qua 14,585  worker dang ban 95/400
+   70s  da gui 335,415  ok 335,313  loi 0  bo qua 14,585  worker dang ban 102/400
+   75s  da gui 360,414  ok 360,341  loi 0  bo qua 14,585  worker dang ban 73/400
+   80s  da gui 385,415  ok 385,330  loi 0  bo qua 14,585  worker dang ban 85/400
+   85s  da gui 409,879  ok 409,772  loi 0  bo qua 15,120  worker dang ban 107/400
+
+===== TONG KET F7RC-5000-1000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 434,880 / 434,880 / 0
+Bo qua (qua tai phia gui): 15,120   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7RC-5000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7RC-5000-1000-r1.properties

@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7CC-5000-1000-r3: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,312  ok 20,958  loi 0  bo qua 3,685  worker dang ban 354/400
+   10s  da gui 45,681  ok 45,618  loi 0  bo qua 4,246  worker dang ban 63/400
+   15s  da gui 70,755  ok 70,615  loi 0  bo qua 4,246  worker dang ban 140/400
+   20s  da gui 95,753  ok 95,608  loi 0  bo qua 4,246  worker dang ban 145/400
+   25s  da gui 120,677  ok 120,376  loi 0  bo qua 4,323  worker dang ban 302/400
+   30s  da gui 145,620  ok 145,471  loi 0  bo qua 4,381  worker dang ban 149/400
+   35s  da gui 170,618  ok 170,480  loi 0  bo qua 4,381  worker dang ban 138/400
+   40s  da gui 195,619  ok 195,454  loi 0  bo qua 4,381  worker dang ban 165/400
+   45s  da gui 220,603  ok 220,203  loi 0  bo qua 4,381  worker dang ban 400/400
+   50s  da gui 245,618  ok 245,449  loi 0  bo qua 4,381  worker dang ban 169/400
+   55s  da gui 270,619  ok 270,405  loi 0  bo qua 4,381  worker dang ban 214/400
+   60s  da gui 295,619  ok 295,458  loi 0  bo qua 4,381  worker dang ban 162/400
+   65s  da gui 320,619  ok 320,468  loi 0  bo qua 4,381  worker dang ban 151/400
+   70s  da gui 345,619  ok 345,514  loi 0  bo qua 4,381  worker dang ban 105/400
+   75s  da gui 370,618  ok 370,536  loi 0  bo qua 4,381  worker dang ban 82/400
+   80s  da gui 395,618  ok 395,404  loi 0  bo qua 4,381  worker dang ban 214/400
+   85s  da gui 420,568  ok 420,338  loi 0  bo qua 4,432  worker dang ban 230/400
+
+===== TONG KET F7CC-5000-1000-r3 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 445,568 / 445,568 / 0
+Bo qua (qua tai phia gui): 4,432   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7CC-5000-1000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7CC-5000-1000-r3.properties

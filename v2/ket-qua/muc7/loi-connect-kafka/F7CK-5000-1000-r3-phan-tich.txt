@@ -1,0 +1,2 @@
+{"run_id": "F7CK-5000-1000-r3", "engine": "connect", "fault": "kafka", "rate": 5000, "expected": 300000, "stored_in_window": 121897, "loss_pct_total": 59.368, "acked_in_window": 120697, "acked_missing": 0, "n_reprocessed": 121897, "n_total_in_index": 265478, "loss_pct_after_ack": 0.0, "e2e_p50": 87.0, "e2e_p99": 5910.0, "e2e_max": 35905, "n_over_5s": 1600, "n_over_30s": 400}
+expected 300000 in window 121897

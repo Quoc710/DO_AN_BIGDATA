@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7B2-8000-1000-r3: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 23,737  ok 23,337  loi 0  bo qua 16,040  worker dang ban 400/400
+   10s  da gui 53,730  ok 53,330  loi 0  bo qua 25,946  worker dang ban 400/400
+   15s  da gui 85,029  ok 84,774  loi 0  bo qua 34,971  worker dang ban 255/400
+   20s  da gui 124,557  ok 124,523  loi 0  bo qua 35,441  worker dang ban 34/400
+   25s  da gui 164,558  ok 164,501  loi 0  bo qua 35,441  worker dang ban 57/400
+   30s  da gui 204,097  ok 203,979  loi 0  bo qua 35,904  worker dang ban 118/400
+   35s  da gui 242,349  ok 242,267  loi 0  bo qua 37,652  worker dang ban 82/400
+   40s  da gui 282,330  ok 281,994  loi 0  bo qua 37,652  worker dang ban 336/400
+   45s  da gui 322,348  ok 322,233  loi 0  bo qua 37,652  worker dang ban 115/400
+   50s  da gui 362,262  ok 362,112  loi 0  bo qua 37,738  worker dang ban 150/400
+   55s  da gui 399,273  ok 399,142  loi 0  bo qua 40,727  worker dang ban 131/400
+   60s  da gui 439,270  ok 439,103  loi 0  bo qua 40,727  worker dang ban 167/400
+   65s  da gui 479,034  ok 478,862  loi 0  bo qua 40,966  worker dang ban 172/400
+   70s  da gui 519,033  ok 518,915  loi 0  bo qua 40,966  worker dang ban 118/400
+   75s  da gui 555,632  ok 555,595  loi 0  bo qua 44,367  worker dang ban 38/400
+   80s  da gui 595,630  ok 595,533  loi 0  bo qua 44,367  worker dang ban 98/400
+   85s  da gui 635,633  ok 635,576  loi 0  bo qua 44,367  worker dang ban 57/400
+
+===== TONG KET M7B2-8000-1000-r3 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 675,568 / 675,568 / 0
+Bo qua (qua tai phia gui): 44,432   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7B2-8000-1000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7B2-8000-1000-r3.properties

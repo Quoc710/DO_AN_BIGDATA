@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 3 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7A2-goc-8000-r3: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 22,221  ok 21,821  loi 0  bo qua 17,502  worker dang ban 400/400
+   10s  da gui 52,087  ok 51,687  loi 0  bo qua 27,636  worker dang ban 400/400
+   15s  da gui 87,573  ok 87,206  loi 0  bo qua 32,227  worker dang ban 367/400
+   20s  da gui 127,516  ok 127,131  loi 0  bo qua 32,419  worker dang ban 385/400
+   25s  da gui 166,879  ok 166,802  loi 0  bo qua 33,121  worker dang ban 77/400
+   30s  da gui 206,556  ok 206,156  loi 0  bo qua 33,189  worker dang ban 400/400
+   35s  da gui 246,793  ok 246,767  loi 0  bo qua 33,207  worker dang ban 26/400
+   40s  da gui 286,779  ok 286,670  loi 0  bo qua 33,207  worker dang ban 109/400
+   45s  da gui 326,791  ok 326,773  loi 0  bo qua 33,207  worker dang ban 18/400
+   50s  da gui 366,792  ok 366,763  loi 0  bo qua 33,207  worker dang ban 29/400
+   55s  da gui 406,863  ok 406,818  loi 0  bo qua 33,207  worker dang ban 45/400
+   60s  da gui 446,789  ok 446,738  loi 0  bo qua 33,207  worker dang ban 51/400
+   65s  da gui 486,405  ok 486,365  loi 0  bo qua 33,595  worker dang ban 40/400
+   70s  da gui 526,399  ok 526,314  loi 0  bo qua 33,595  worker dang ban 86/400
+   75s  da gui 566,404  ok 566,380  loi 0  bo qua 33,595  worker dang ban 24/400
+   80s  da gui 606,403  ok 606,268  loi 0  bo qua 33,595  worker dang ban 135/400
+   85s  da gui 646,404  ok 646,353  loi 0  bo qua 33,595  worker dang ban 52/400
+
+===== TONG KET M7A2-goc-8000-r3 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 686,405 / 686,405 / 0
+Bo qua (qua tai phia gui): 33,595   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7A2-goc-8000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7A2-goc-8000-r3.properties

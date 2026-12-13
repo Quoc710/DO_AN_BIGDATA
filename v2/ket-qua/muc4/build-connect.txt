@@ -1,0 +1,60 @@
+ 3:22:02.66 build image Connect 
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 378B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/confluentinc/cp-kafka-connect:7.6.1
+#2 DONE 1.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/confluentinc/cp-kafka-connect:7.6.1@sha256:4539c1f3169f6dca603b29fd42a693295e849bc48cdc0583dff7708748659d76
+#4 resolve docker.io/confluentinc/cp-kafka-connect:7.6.1@sha256:4539c1f3169f6dca603b29fd42a693295e849bc48cdc0583dff7708748659d76 0.0s done
+#4 CACHED
+
+#5 [2/2] RUN confluent-hub install --no-prompt confluentinc/kafka-connect-elasticsearch:latest  && confluent-hub install --no-prompt confluentinc/connect-transforms:latest  && grep -H '"version"' /usr/share/confluent-hub-components/*/manifest.json | tee /usr/share/confluent-hub-components/VERSIONS.txt
+#5 0.467 Running in a "--no-prompt" mode 
+#5 1.959 Implicit acceptance of the license below:  
+#5 1.959 Confluent Community License 
+#5 1.959 http://www.confluent.io/confluent-community-license 
+#5 1.959 Downloading component Kafka Connect Elasticsearch 16.0.1, provided by Confluent, Inc. from Confluent Hub and installing into /usr/share/confluent-hub-components 
+#5 3.617 Adding installation directory to plugin path in the following files: 
+#5 3.617   /etc/kafka/connect-distributed.properties 
+#5 3.646   /etc/kafka/connect-standalone.properties 
+#5 3.649   /etc/schema-registry/connect-avro-distributed.properties 
+#5 3.652   /etc/schema-registry/connect-avro-standalone.properties 
+#5 3.654  
+#5 3.654 Completed 
+#5 3.951 Running in a "--no-prompt" mode 
+#5 5.207 Implicit acceptance of the license below:  
+#5 5.207 Confluent Software License 
+#5 5.207 https://www.confluent.io/software-evaluation-license 
+#5 5.207 Downloading component connect-transformations 1.6.4, provided by Confluent, Inc. from Confluent Hub and installing into /usr/share/confluent-hub-components 
+#5 5.602 Adding installation directory to plugin path in the following files: 
+#5 5.603   /etc/kafka/connect-distributed.properties 
+#5 5.629   /etc/kafka/connect-standalone.properties 
+#5 5.631   /etc/schema-registry/connect-avro-distributed.properties 
+#5 5.632   /etc/schema-registry/connect-avro-standalone.properties 
+#5 5.633  
+#5 5.633 Completed 
+#5 5.660 /usr/share/confluent-hub-components/confluentinc-connect-transforms/manifest.json:  "version" : "1.6.4",
+#5 5.660 /usr/share/confluent-hub-components/confluentinc-kafka-connect-elasticsearch/manifest.json:  "version" : "16.0.1",
+#5 DONE 5.7s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 0.6s done
+#6 exporting manifest sha256:8b8929b81edaf14b0bf6cf4949481cedd718a0b2d98b5e93f716a33f202aa223 done
+#6 exporting config sha256:618fe3d58e9c23c443f51ca1a2ca1d42655c2937a1a3cedd63330ab5203c4533 done
+#6 exporting attestation manifest sha256:191c7c7f494d44779355d99f84d24e49762a43dd9e22c65b33c2dbd7fa5a187a 0.0s done
+#6 exporting manifest list sha256:5c01d38a6d391a25b9ab249a528b85db94d1b24051608f0974bab712e63ecc8c done
+#6 naming to docker.io/library/la-connect-img:latest done
+#6 unpacking to docker.io/library/la-connect-img:latest 0.1s done
+#6 DONE 0.9s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/o5z69xdxutkxjffj64ttevrt5
+ 3:22:11.19 XONG, ma thoat 0 

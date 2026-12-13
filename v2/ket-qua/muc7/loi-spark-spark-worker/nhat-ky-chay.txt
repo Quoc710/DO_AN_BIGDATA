@@ -1,0 +1,26 @@
+06:36:52 Bat container ...
+06:37:29 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+06:37:30 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+06:37:30 Khoi dong Spark voi trigger 1000 ms
+06:38:24 Chay WUF7SW-1000: 1000 log/s, trigger 1000 ms, loi: none
+06:39:58   cho 65 giay de pipeline xa het
+06:41:04 Chay F7SW-5000-1000-r1: 5000 log/s, trigger 1000 ms, loi: spark-worker
+06:41:50   [F7SW-5000-1000-r1] GAY LOI spark-worker trong 15 giay
+06:42:06   [F7SW-5000-1000-r1] ket thuc phan gay loi
+06:42:37   cho 120 giay de pipeline xa het
+06:44:42   {"run_id": "F7SW-5000-1000-r1", "engine": "spark", "fault": "spark-worker", "rate": 5000, "expected": 300000, "stored_in_window": 298375, "loss_pct_total": 0.542, "acked_in_window": 298375, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 434947, "loss_pct_after_ack": 0.0, "e2e_p50": 1332.0, "e2e_p99": 16100.3, "e2e_max": 17604, "n_over_5s": 73203, "n_over_30s": 0}
+06:44:42   expected 300000 in window 298375
+06:45:03 Chay F7SW-5000-1000-r2: 5000 log/s, trigger 1000 ms, loi: spark-worker
+06:45:49   [F7SW-5000-1000-r2] GAY LOI spark-worker trong 15 giay
+06:46:05   [F7SW-5000-1000-r2] ket thuc phan gay loi
+06:46:36   cho 120 giay de pipeline xa het
+06:48:41   {"run_id": "F7SW-5000-1000-r2", "engine": "spark", "fault": "spark-worker", "rate": 5000, "expected": 300000, "stored_in_window": 299493, "loss_pct_total": 0.169, "acked_in_window": 299493, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 444561, "loss_pct_after_ack": 0.0, "e2e_p50": 1217.0, "e2e_p99": 15982.0, "e2e_max": 17670, "n_over_5s": 69946, "n_over_30s": 0}
+06:48:41   expected 300000 in window 299493
+06:49:01 Chay F7SW-5000-1000-r3: 5000 log/s, trigger 1000 ms, loi: spark-worker
+06:49:47   [F7SW-5000-1000-r3] GAY LOI spark-worker trong 15 giay
+06:50:04   [F7SW-5000-1000-r3] ket thuc phan gay loi
+06:50:35   cho 120 giay de pipeline xa het
+06:52:39   {"run_id": "F7SW-5000-1000-r3", "engine": "spark", "fault": "spark-worker", "rate": 5000, "expected": 300000, "stored_in_window": 299539, "loss_pct_total": 0.154, "acked_in_window": 299539, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 445563, "loss_pct_after_ack": 0.0, "e2e_p50": 1488.0, "e2e_p99": 14939.0, "e2e_max": 16462, "n_over_5s": 93963, "n_over_30s": 0}
+06:52:39   expected 300000 in window 299539
+06:53:10 Dung cac container da bat
+06:53:12 XONG

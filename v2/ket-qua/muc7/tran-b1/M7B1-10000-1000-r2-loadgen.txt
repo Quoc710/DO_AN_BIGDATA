@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7B1-10000-1000-r2: 10,000 log/s trong 90 giay = 900,000 log
+    5s  da gui 21,452  ok 21,053  loi 0  bo qua 28,234  worker dang ban 400/400
+   10s  da gui 49,110  ok 48,712  loi 0  bo qua 50,944  worker dang ban 400/400
+   15s  da gui 81,823  ok 81,424  loi 0  bo qua 67,927  worker dang ban 400/400
+   20s  da gui 121,423  ok 121,023  loi 0  bo qua 78,180  worker dang ban 400/400
+   25s  da gui 164,486  ok 164,086  loi 0  bo qua 85,158  worker dang ban 400/400
+   30s  da gui 199,526  ok 199,127  loi 0  bo qua 100,231  worker dang ban 400/400
+   35s  da gui 246,112  ok 245,712  loi 0  bo qua 103,643  worker dang ban 400/400
+   40s  da gui 289,855  ok 289,455  loi 0  bo qua 109,887  worker dang ban 400/400
+   45s  da gui 333,138  ok 332,738  loi 0  bo qua 116,464  worker dang ban 400/400
+   50s  da gui 372,945  ok 372,545  loi 0  bo qua 126,794  worker dang ban 400/400
+   55s  da gui 417,964  ok 417,564  loi 0  bo qua 131,819  worker dang ban 400/400
+   60s  da gui 458,820  ok 458,420  loi 0  bo qua 141,106  worker dang ban 400/400
+   65s  da gui 499,224  ok 498,824  loi 0  bo qua 150,377  worker dang ban 400/400
+   70s  da gui 536,318  ok 535,918  loi 0  bo qua 163,458  worker dang ban 400/400
+   75s  da gui 581,246  ok 580,846  loi 0  bo qua 168,459  worker dang ban 400/400
+   80s  da gui 623,863  ok 623,463  loi 0  bo qua 175,885  worker dang ban 400/400
+   85s  da gui 663,584  ok 663,184  loi 0  bo qua 186,090  worker dang ban 400/400
+
+===== TONG KET M7B1-10000-1000-r2 =====
+Tai dat (offered load) : 10,000 log/s, thuc te ban 10,000 log/s
+Tong so log can gui    : 900,000
+Gui di / OK / loi      : 699,853 / 699,853 / 0
+Bo qua (qua tai phia gui): 200,147   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7B1-10000-1000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7B1-10000-1000-r2.properties

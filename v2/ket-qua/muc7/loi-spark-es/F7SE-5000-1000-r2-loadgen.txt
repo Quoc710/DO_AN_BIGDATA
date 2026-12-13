@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7SE-5000-1000-r2: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,381  ok 20,981  loi 0  bo qua 3,220  worker dang ban 400/400
+   10s  da gui 45,264  ok 45,233  loi 0  bo qua 4,644  worker dang ban 32/400
+   15s  da gui 70,356  ok 70,262  loi 0  bo qua 4,644  worker dang ban 94/400
+   20s  da gui 95,356  ok 95,297  loi 0  bo qua 4,644  worker dang ban 60/400
+   25s  da gui 120,270  ok 119,870  loi 0  bo qua 4,713  worker dang ban 400/400
+   30s  da gui 145,287  ok 145,211  loi 0  bo qua 4,713  worker dang ban 77/400
+   35s  da gui 170,287  ok 170,231  loi 0  bo qua 4,713  worker dang ban 56/400
+   40s  da gui 195,286  ok 195,187  loi 0  bo qua 4,713  worker dang ban 99/400
+   45s  da gui 220,210  ok 220,022  loi 0  bo qua 4,790  worker dang ban 188/400
+   50s  da gui 245,210  ok 245,105  loi 0  bo qua 4,790  worker dang ban 105/400
+   55s  da gui 270,210  ok 270,090  loi 0  bo qua 4,790  worker dang ban 121/400
+   60s  da gui 295,210  ok 295,118  loi 0  bo qua 4,790  worker dang ban 92/400
+   65s  da gui 319,985  ok 319,891  loi 0  bo qua 5,015  worker dang ban 94/400
+   70s  da gui 344,984  ok 344,856  loi 0  bo qua 5,015  worker dang ban 128/400
+   75s  da gui 369,985  ok 369,881  loi 0  bo qua 5,015  worker dang ban 104/400
+   80s  da gui 394,984  ok 394,860  loi 0  bo qua 5,015  worker dang ban 124/400
+   85s  da gui 419,965  ok 419,639  loi 0  bo qua 5,034  worker dang ban 326/400
+   90s  da gui 444,936  ok 444,912  loi 0  bo qua 5,034  worker dang ban 24/400
+
+===== TONG KET F7SE-5000-1000-r2 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 444,966 / 444,966 / 0
+Bo qua (qua tai phia gui): 5,034   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7SE-5000-1000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7SE-5000-1000-r2.properties

@@ -1,0 +1,14 @@
+17:30:34 Cau hinh goc: PostgreSQL 1 CPU, 512 MB; bo nhan 1,5 CPU, 768 MB
+17:30:52 /la-app cpus=1500000000 mem=805306368 ; /la-postgres cpus=1000000000 mem=536870912 ; 
+17:30:52 Gia tri shared_buffers: 128MB
+17:30:52 Chay WU-goc: 1000 log/s
+17:32:46 Chay A2-goc-5000-r1: 5000 log/s
+17:34:22   A2-goc-5000-r1,5000,300000,300000,0.000,5000.0,5.2,40.9,55.3,1031.2
+17:34:42 Cau hinh lon: PostgreSQL 5 CPU, 5632 MB; bo nhan 1,5 CPU, 768 MB
+17:34:59 /la-app cpus=1500000000 mem=805306368 ; /la-postgres cpus=5000000000 mem=5905580032 ; 
+17:34:59 Gia tri shared_buffers: 128MB
+17:34:59 Chay WU-lon: 1000 log/s
+17:36:54 Chay A2-lon-5000-r1: 5000 log/s
+17:38:29   A2-lon-5000-r1,5000,300000,300000,0.000,5003.0,5.0,40.7,55.1,1095.4
+17:38:49 Dung cac container da bat
+17:38:50 XONG

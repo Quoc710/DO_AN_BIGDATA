@@ -1,0 +1,8 @@
+01:08:53 Bat container ...
+01:09:25 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+01:09:25 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+01:09:25 Khoi dong Kafka Connect (B2)
+01:09:55 201
+01:09:55   RUNNING ['RUNNING', 'RUNNING']
+01:10:58 Dung cac container da bat
+01:11:00 XONG

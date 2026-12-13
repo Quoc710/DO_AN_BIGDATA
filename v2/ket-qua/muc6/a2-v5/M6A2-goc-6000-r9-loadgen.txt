@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6A2-goc-6000-r9: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 22,507  ok 22,107  loi 0  bo qua 7,166  worker dang ban 400/400
+   10s  da gui 52,409  ok 52,239  loi 0  bo qua 7,600  worker dang ban 170/400
+   15s  da gui 81,694  ok 81,420  loi 0  bo qua 8,306  worker dang ban 274/400
+   20s  da gui 110,858  ok 110,666  loi 0  bo qua 9,141  worker dang ban 192/400
+   25s  da gui 140,441  ok 140,237  loi 0  bo qua 9,558  worker dang ban 204/400
+   30s  da gui 170,063  ok 169,861  loi 0  bo qua 9,937  worker dang ban 202/400
+   35s  da gui 199,664  ok 199,395  loi 0  bo qua 10,336  worker dang ban 269/400
+   40s  da gui 228,710  ok 228,462  loi 0  bo qua 11,290  worker dang ban 248/400
+   45s  da gui 257,886  ok 257,489  loi 0  bo qua 12,114  worker dang ban 397/400
+   50s  da gui 287,182  ok 286,804  loi 0  bo qua 12,817  worker dang ban 378/400
+   55s  da gui 316,956  ok 316,692  loi 0  bo qua 13,043  worker dang ban 264/400
+   60s  da gui 345,892  ok 345,661  loi 0  bo qua 14,108  worker dang ban 231/400
+   65s  da gui 375,021  ok 374,621  loi 0  bo qua 14,619  worker dang ban 400/400
+   70s  da gui 404,232  ok 404,022  loi 0  bo qua 15,767  worker dang ban 210/400
+   75s  da gui 433,331  ok 432,931  loi 0  bo qua 16,274  worker dang ban 400/400
+   80s  da gui 462,759  ok 462,551  loi 0  bo qua 17,241  worker dang ban 208/400
+   85s  da gui 492,229  ok 491,883  loi 0  bo qua 17,770  worker dang ban 346/400
+
+===== TONG KET M6A2-goc-6000-r9 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 521,472 / 521,472 / 0
+Bo qua (qua tai phia gui): 18,528   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6A2-goc-6000-r9.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6A2-goc-6000-r9.properties

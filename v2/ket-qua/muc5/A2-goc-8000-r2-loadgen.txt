@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 3 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-goc-8000-r2: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 21,568  ok 21,168  loi 0  bo qua 18,033  worker dang ban 400/400
+   10s  da gui 50,665  ok 50,265  loi 0  bo qua 28,966  worker dang ban 400/400
+   15s  da gui 80,592  ok 80,192  loi 0  bo qua 39,009  worker dang ban 400/400
+   20s  da gui 113,909  ok 113,509  loi 0  bo qua 45,839  worker dang ban 400/400
+   25s  da gui 147,127  ok 146,727  loi 0  bo qua 52,742  worker dang ban 400/400
+   30s  da gui 179,149  ok 178,749  loi 0  bo qua 60,595  worker dang ban 400/400
+   35s  da gui 209,591  ok 209,191  loi 0  bo qua 70,163  worker dang ban 400/400
+   40s  da gui 241,573  ok 241,173  loi 0  bo qua 78,029  worker dang ban 400/400
+   45s  da gui 272,747  ok 272,347  loi 0  bo qua 87,053  worker dang ban 400/400
+   50s  da gui 305,385  ok 304,985  loi 0  bo qua 94,388  worker dang ban 400/400
+   55s  da gui 338,786  ok 338,386  loi 0  bo qua 101,131  worker dang ban 400/400
+   60s  da gui 371,768  ok 371,368  loi 0  bo qua 108,054  worker dang ban 400/400
+   65s  da gui 405,250  ok 404,850  loi 0  bo qua 114,527  worker dang ban 400/400
+   70s  da gui 436,075  ok 435,675  loi 0  bo qua 123,527  worker dang ban 400/400
+   75s  da gui 467,100  ok 466,700  loi 0  bo qua 132,501  worker dang ban 400/400
+   80s  da gui 499,175  ok 498,775  loi 0  bo qua 140,426  worker dang ban 400/400
+   85s  da gui 532,184  ok 531,784  loi 0  bo qua 147,630  worker dang ban 400/400
+
+===== TONG KET A2-goc-8000-r2 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 564,464 / 564,464 / 0
+Bo qua (qua tai phia gui): 155,536   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-goc-8000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-goc-8000-r2.properties

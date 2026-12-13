@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7SW-5000-1000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 16,951  ok 16,565  loi 0  bo qua 7,722  worker dang ban 386/400
+   10s  da gui 38,820  ok 38,420  loi 0  bo qua 11,000  worker dang ban 400/400
+   15s  da gui 61,810  ok 61,680  loi 0  bo qua 13,191  worker dang ban 130/400
+   20s  da gui 86,810  ok 86,701  loi 0  bo qua 13,191  worker dang ban 109/400
+   25s  da gui 111,809  ok 111,670  loi 0  bo qua 13,191  worker dang ban 139/400
+   30s  da gui 136,567  ok 136,350  loi 0  bo qua 13,428  worker dang ban 217/400
+   35s  da gui 161,445  ok 161,327  loi 0  bo qua 13,555  worker dang ban 118/400
+   40s  da gui 186,447  ok 186,303  loi 0  bo qua 13,555  worker dang ban 144/400
+   45s  da gui 211,436  ok 211,138  loi 0  bo qua 13,555  worker dang ban 298/400
+   50s  da gui 236,288  ok 235,904  loi 0  bo qua 13,712  worker dang ban 384/400
+   55s  da gui 261,287  ok 261,070  loi 0  bo qua 13,712  worker dang ban 217/400
+   60s  da gui 286,247  ok 286,098  loi 0  bo qua 13,755  worker dang ban 149/400
+   65s  da gui 311,153  ok 311,079  loi 0  bo qua 13,846  worker dang ban 75/400
+   70s  da gui 335,557  ok 335,157  loi 0  bo qua 14,158  worker dang ban 400/400
+   75s  da gui 360,214  ok 359,814  loi 0  bo qua 14,756  worker dang ban 400/400
+   80s  da gui 385,245  ok 385,114  loi 0  bo qua 14,756  worker dang ban 132/400
+   85s  da gui 410,244  ok 410,118  loi 0  bo qua 14,756  worker dang ban 126/400
+
+===== TONG KET F7SW-5000-1000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 434,947 / 434,947 / 0
+Bo qua (qua tai phia gui): 15,053   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7SW-5000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7SW-5000-1000-r1.properties

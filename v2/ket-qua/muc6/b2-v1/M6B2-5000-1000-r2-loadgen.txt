@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B2-5000-1000-r2: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,471  ok 21,126  loi 0  bo qua 3,443  worker dang ban 345/400
+   10s  da gui 46,310  ok 46,058  loi 0  bo qua 3,690  worker dang ban 252/400
+   15s  da gui 71,309  ok 71,292  loi 0  bo qua 3,690  worker dang ban 17/400
+   20s  da gui 96,309  ok 96,296  loi 0  bo qua 3,690  worker dang ban 13/400
+   25s  da gui 121,200  ok 120,800  loi 0  bo qua 3,698  worker dang ban 400/400
+   30s  da gui 146,302  ok 146,270  loi 0  bo qua 3,698  worker dang ban 32/400
+   35s  da gui 171,302  ok 171,265  loi 0  bo qua 3,698  worker dang ban 37/400
+   40s  da gui 196,302  ok 196,270  loi 0  bo qua 3,698  worker dang ban 32/400
+   45s  da gui 220,922  ok 220,522  loi 0  bo qua 3,781  worker dang ban 400/400
+   50s  da gui 246,220  ok 246,189  loi 0  bo qua 3,781  worker dang ban 31/400
+   55s  da gui 271,219  ok 271,203  loi 0  bo qua 3,781  worker dang ban 16/400
+   60s  da gui 296,217  ok 296,180  loi 0  bo qua 3,781  worker dang ban 37/400
+   65s  da gui 321,191  ok 321,179  loi 0  bo qua 3,808  worker dang ban 12/400
+   70s  da gui 346,191  ok 346,169  loi 0  bo qua 3,808  worker dang ban 22/400
+   75s  da gui 371,192  ok 371,184  loi 0  bo qua 3,808  worker dang ban 8/400
+   80s  da gui 396,192  ok 396,169  loi 0  bo qua 3,808  worker dang ban 23/400
+   85s  da gui 421,149  ok 421,137  loi 0  bo qua 3,851  worker dang ban 12/400
+
+===== TONG KET M6B2-5000-1000-r2 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,149 / 446,149 / 0
+Bo qua (qua tai phia gui): 3,851   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B2-5000-1000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B2-5000-1000-r2.properties

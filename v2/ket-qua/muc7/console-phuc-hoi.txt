@@ -1,0 +1,6 @@
+13/12 11:12:51 BAT DAU muc 7 (phuc hoi): 2 khoi
+13/12 11:12:51 loi-spark-es-phuc-hoi: chay (lan thu 1)
+13/12 11:36:02 loi-spark-es-phuc-hoi: xong
+13/12 11:36:02 loi-connect-es-phuc-hoi: chay (lan thu 1)
+13/12 11:59:19 loi-connect-es-phuc-hoi: xong
+13/12 11:59:19 XONG

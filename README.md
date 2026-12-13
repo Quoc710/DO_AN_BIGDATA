@@ -26,6 +26,10 @@ The first start builds the images and takes 10 to 20 minutes. Then open <http://
 
 The tool measures A1, A2, B, the five queries and the long run, then writes `ket-qua-cong-cu/<time>-<name>/bao-cao.html` with tables, 95% confidence intervals, Mann-Whitney tests and charts.
 
+## Second round (paper V2, Tables 6 to 13)
+
+The V2 experiments (queries on non-repeating HDFS logs, stage latency, Kafka Connect instead of Spark, A2 with the same budget, 10 interleaved runs with statistics, fault injection and a 3-CPU receiver) have their own launcher: double-click `v2\CHAY-CONG-CU-V2.bat`, open <http://localhost:8091>, and start a section. The table of sections, commands and durations is in [v2/README.md](v2/README.md).
+
 ## Reproducing the numbers in the paper
 
 | Result in the paper | How to reproduce with the tool |

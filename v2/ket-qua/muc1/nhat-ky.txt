@@ -1,0 +1,90 @@
+ 0:27:56.52 bat dau muc 1 
+Collecting psycopg2-binary
+  Downloading psycopg2_binary-2.9.13-cp311-cp311-win_amd64.whl.metadata (5.1 kB)
+Downloading psycopg2_binary-2.9.13-cp311-cp311-win_amd64.whl (2.8 MB)
+   ---------------------------------------- 2.8/2.8 MB 11.0 MB/s eta 0:00:00
+Installing collected packages: psycopg2-binary
+Successfully installed psycopg2-binary-2.9.13
+
+[notice] A new release of pip is available: 24.0 -> 26.3.1
+[notice] To update, run: C:\Users\ASUS\AppData\Local\Programs\Python\Python311\python.exe -m pip install --upgrade pip
+la-elasticsearch
+la-postgres
+ 0:28:26.28 nap 5 trieu dong vao PostgreSQL 
+DROP TABLE
+NOTICE:  table "log_q" does not exist, skipping
+DROP TABLE
+NOTICE:  table "raw_q" does not exist, skipping
+CREATE TABLE
+COPY 500000
+CREATE TABLE
+INSERT 0 5000000
+DROP TABLE
+VACUUM
+ so_dong |  bang  | chi_muc 
+---------+--------+---------
+ 5000000 | 653 MB | 107 MB
+(1 row)
+
+ 0:29:18.61 tao chi muc cu (trigram, btree) 
+NOTICE:  extension "pg_trgm" already exists, skipping
+CREATE EXTENSION
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+ANALYZE
+    chi_muc     | kich_thuoc 
+----------------+------------
+ log_q_level_ts | 150 MB
+ log_q_msg_trgm | 252 MB
+ log_q_pkey     | 107 MB
+ log_q_ts_svc   | 297 MB
+(4 rows)
+
+ 0:30:07.96 them tsvector va chi muc GIN 
+Timing is on.
+ALTER TABLE
+Time: 82102.295 ms (01:22.102)
+CREATE INDEX
+Time: 10358.626 ms (00:10.359)
+ERROR:  could not resize shared memory segment "/PostgreSQL.1641468046" to 67145376 bytes: No space left on device
+Time: 4.617 ms
+ 0:31:40.60 do truy van PostgreSQL phia client 
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\v2\pg_query_bench.py", line 64, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\v2\pg_query_bench.py", line 28, in main
+    con = psycopg2.connect(host=a.host, port=5432, user='loguser', password='logpass', dbname='logdb')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\Python\Python311\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "loguser"
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "loguser"
+
+ 0:31:40.94 chuyen sang Elasticsearch 
+la-postgres
+la-elasticsearch
+ 0:32:01.23 nap va do Elasticsearch 
+Doc 500,000 dong, nap 5,000,000 document vao log_q ...
+  500,000 / 5,000,000  (13 giay)
+  1,000,000 / 5,000,000  (23 giay)
+  1,500,000 / 5,000,000  (33 giay)
+  2,000,000 / 5,000,000  (43 giay)
+  2,500,000 / 5,000,000  (52 giay)
+  3,000,000 / 5,000,000  (62 giay)
+  3,500,000 / 5,000,000  (73 giay)
+  4,000,000 / 5,000,000  (88 giay)
+  4,500,000 / 5,000,000  (98 giay)
+  5,000,000 / 5,000,000  (109 giay)
+Nap xong sau 109 giay. Refresh va force merge ...
+Force merge xong sau 7 giay.
+Index log_q: 5,000,000 document, 435 MB
+Q1 tim chu forbidden         took trung vi      1.00 ms  client     45.77 ms  ket qua 80,000
+Q2 tim cum error state       took trung vi      1.00 ms  client     44.31 ms  ket qua 1,347,500
+Q3 dem theo level            took trung vi      2.00 ms  client     47.61 ms  ket qua 2
+Q4 dem theo service 1 ngay   took trung vi      3.00 ms  client     48.28 ms  ket qua 6
+Q5 100 log error moi nhat    took trung vi      9.00 ms  client     55.74 ms  ket qua 100
+Da ghi ket-qua/truy-van-es.csv, truy-van-es-tung-lan.csv, truy-van-es-kich-thuoc.txt
+la-elasticsearch
+ 0:34:09.24 XONG muc 1 

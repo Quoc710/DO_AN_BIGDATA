@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6A2-goc-5000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 20,241  ok 20,221  loi 0  bo qua 4,758  worker dang ban 20/400
+   10s  da gui 45,215  ok 44,871  loi 0  bo qua 4,785  worker dang ban 345/400
+   15s  da gui 70,214  ok 70,065  loi 0  bo qua 4,785  worker dang ban 149/400
+   20s  da gui 95,215  ok 95,044  loi 0  bo qua 4,785  worker dang ban 172/400
+   25s  da gui 120,215  ok 120,010  loi 0  bo qua 4,785  worker dang ban 205/400
+   30s  da gui 145,214  ok 145,016  loi 0  bo qua 4,785  worker dang ban 198/400
+   35s  da gui 170,214  ok 170,063  loi 0  bo qua 4,785  worker dang ban 151/400
+   40s  da gui 195,215  ok 195,027  loi 0  bo qua 4,785  worker dang ban 189/400
+   45s  da gui 218,706  ok 218,403  loi 0  bo qua 6,293  worker dang ban 303/400
+   50s  da gui 243,706  ok 243,534  loi 0  bo qua 6,293  worker dang ban 172/400
+   55s  da gui 268,707  ok 268,538  loi 0  bo qua 6,293  worker dang ban 169/400
+   60s  da gui 293,708  ok 293,500  loi 0  bo qua 6,293  worker dang ban 208/400
+   65s  da gui 318,707  ok 318,575  loi 0  bo qua 6,293  worker dang ban 132/400
+   70s  da gui 343,706  ok 343,563  loi 0  bo qua 6,293  worker dang ban 143/400
+   75s  da gui 368,707  ok 368,547  loi 0  bo qua 6,293  worker dang ban 160/400
+   80s  da gui 393,707  ok 393,568  loi 0  bo qua 6,293  worker dang ban 139/400
+   85s  da gui 418,706  ok 418,575  loi 0  bo qua 6,293  worker dang ban 131/400
+
+===== TONG KET M6A2-goc-5000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 443,707 / 443,707 / 0
+Bo qua (qua tai phia gui): 6,293   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6A2-goc-5000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6A2-goc-5000-r1.properties

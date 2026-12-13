@@ -1,0 +1,25 @@
+ 1:28:32.76 PG lai 
+la-elasticsearch
+la-postgres
+la-bench
+ 1:28:58.22 PG nap 
+COPY 5M dong: 30.6 s
+GIN trigram message: 81.2 s
+btree (level, ts): 6.3 s
+btree (ts, service_id): 4.1 s
+cot msg_tsv (generated): 136.1 s
+GIN tsvector: 23.0 s
+VACUUM ANALYZE: 5.3 s
+rows 5000000 table 1713881088 indexes 879935488
+ 1:33:45.59 PG do 
+nen SELECT 1 p50 0.117 ms
+Q1 tu succeeded (ILIKE, trigram)         p50    2660.25 p95    2767.10 ket qua 101,607
+Q1 tu succeeded (tsvector)               p50    2502.89 p95    2656.73 ket qua 101,607
+Q2 cum is added to (ILIKE, trigram)      p50    6954.45 p95    7738.16 ket qua 1,248,377
+Q2 cum is added to (tsvector)            p50    5826.04 p95    5945.90 ket qua 1,248,377
+Q3 dem theo level                        p50     399.19 p95     490.39 ket qua 2
+Q4 dem theo service 1 gio                p50     182.51 p95     186.36 ket qua 9
+Q5 100 log WARN moi nhat                 p50       0.54 p95       0.74 ket qua 100
+la-postgres
+la-bench
+ 1:44:22.99 XONG 

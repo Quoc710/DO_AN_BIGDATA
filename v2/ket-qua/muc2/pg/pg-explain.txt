@@ -1,0 +1,149 @@
+=== Q1 tim chu forbidden (ILIKE, trigram)
+SELECT count(*) FROM log_q WHERE message ILIKE '%forbidden%'
+Aggregate  (cost=122037.34..122037.35 rows=1 width=8) (actual time=203.262..203.263 rows=1 loops=1)
+  Buffers: shared hit=99 read=36358
+  ->  Bitmap Heap Scan on log_q  (cost=1317.65..121872.94 rows=65761 width=0) (actual time=27.999..199.540 rows=80000 loops=1)
+        Recheck Cond: ((message)::text ~~* '%forbidden%'::text)
+        Heap Blocks: exact=36245
+        Buffers: shared hit=99 read=36358
+        ->  Bitmap Index Scan on log_q_msg_trgm  (cost=0.00..1301.21 rows=65761 width=0) (actual time=21.098..21.098 rows=80000 loops=1)
+              Index Cond: ((message)::text ~~* '%forbidden%'::text)
+              Buffers: shared hit=99 read=113
+Planning:
+  Buffers: shared read=1
+Planning Time: 0.148 ms
+JIT:
+  Functions: 5
+  Options: Inlining false, Optimization false, Expressions true, Deforming true
+  Timing: Generation 0.216 ms, Inlining 0.000 ms, Optimization 0.168 ms, Emission 2.537 ms, Total 2.921 ms
+Execution Time: 204.313 ms
+
+=== Q1 tim chu forbidden (tsvector)
+SELECT count(*) FROM log_q WHERE msg_tsv @@ phraseto_tsquery('simple','forbidden')
+Aggregate  (cost=133510.75..133510.76 rows=1 width=8) (actual time=139.398..139.399 rows=1 loops=1)
+  Buffers: shared hit=1 read=36264
+  ->  Bitmap Heap Scan on log_q  (cost=558.51..133307.86 rows=81158 width=0) (actual time=18.243..135.856 rows=80000 loops=1)
+        Recheck Cond: (msg_tsv @@ '''forbidden'''::tsquery)
+        Heap Blocks: exact=36245
+        Buffers: shared hit=1 read=36264
+        ->  Bitmap Index Scan on log_q_msg_tsv  (cost=0.00..538.22 rows=81158 width=0) (actual time=10.761..10.761 rows=80000 loops=1)
+              Index Cond: (msg_tsv @@ '''forbidden'''::tsquery)
+              Buffers: shared hit=1 read=19
+Planning:
+  Buffers: shared read=1
+Planning Time: 0.192 ms
+JIT:
+  Functions: 5
+  Options: Inlining false, Optimization false, Expressions true, Deforming true
+  Timing: Generation 0.301 ms, Inlining 0.000 ms, Optimization 0.239 ms, Emission 2.937 ms, Total 3.477 ms
+Execution Time: 140.331 ms
+
+=== Q2 tim cum error state (ILIKE, trigram)
+SELECT count(*) FROM log_q WHERE message ILIKE '%error state%'
+Finalize Aggregate  (cost=180960.49..180960.50 rows=1 width=8) (actual time=4695.261..4706.926 rows=1 loops=1)
+  Buffers: shared hit=16199 read=136313
+  ->  Gather  (cost=180960.27..180960.48 rows=2 width=8) (actual time=4695.080..4706.911 rows=3 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=16199 read=136313
+        ->  Partial Aggregate  (cost=179960.27..179960.28 rows=1 width=8) (actual time=4636.661..4636.662 rows=1 loops=3)
+              Buffers: shared hit=16199 read=136313
+              ->  Parallel Seq Scan on log_q  (cost=0.00..178550.99 rows=563713 width=0) (actual time=4.845..4616.083 rows=449167 loops=3)
+                    Filter: ((message)::text ~~* '%error state%'::text)
+                    Rows Removed by Filter: 1217500
+                    Buffers: shared hit=16199 read=136313
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.250 ms
+JIT:
+  Functions: 14
+  Options: Inlining false, Optimization false, Expressions true, Deforming true
+  Timing: Generation 1.194 ms, Inlining 0.000 ms, Optimization 0.945 ms, Emission 12.795 ms, Total 14.933 ms
+Execution Time: 4707.318 ms
+
+=== Q2 tim cum error state (tsvector)
+SELECT count(*) FROM log_q WHERE msg_tsv @@ phraseto_tsquery('simple','error state')
+Finalize Aggregate  (cost=177243.10..177243.11 rows=1 width=8) (actual time=4896.598..4909.033 rows=1 loops=1)
+  Buffers: shared hit=150 read=152894
+  ->  Gather  (cost=177242.88..177243.09 rows=2 width=8) (actual time=4894.581..4909.008 rows=3 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=150 read=152894
+        ->  Partial Aggregate  (cost=176242.88..176242.89 rows=1 width=8) (actual time=4829.255..4829.256 rows=1 loops=3)
+              Buffers: shared hit=150 read=152894
+              ->  Parallel Bitmap Heap Scan on log_q  (cost=2495.70..175861.64 rows=152498 width=0) (actual time=192.830..4779.430 rows=449167 loops=3)
+                    Recheck Cond: (msg_tsv @@ '''error'' <-> ''state'''::tsquery)
+                    Rows Removed by Index Recheck: 788833
+                    Heap Blocks: exact=17374 lossy=34581
+                    Buffers: shared hit=150 read=152894
+                    ->  Bitmap Index Scan on log_q_msg_tsv  (cost=0.00..2404.20 rows=365994 width=0) (actual time=245.600..245.600 rows=1347500 loops=1)
+                          Index Cond: (msg_tsv @@ '''error'' <-> ''state'''::tsquery)
+                          Buffers: shared hit=150 read=394
+Planning:
+  Buffers: shared read=1
+Planning Time: 0.171 ms
+JIT:
+  Functions: 17
+  Options: Inlining false, Optimization false, Expressions true, Deforming true
+  Timing: Generation 3.624 ms, Inlining 0.000 ms, Optimization 1.001 ms, Emission 13.406 ms, Total 18.031 ms
+Execution Time: 4909.454 ms
+
+=== Q3 dem theo level
+SELECT level, count(*) FROM log_q GROUP BY level
+Finalize GroupAggregate  (cost=1000.46..134307.11 rows=2 width=14) (actual time=741.907..799.773 rows=2 loops=1)
+  Group Key: level
+  Buffers: shared hit=29 read=19159
+  ->  Gather Merge  (cost=1000.46..134307.07 rows=4 width=14) (actual time=741.818..799.730 rows=6 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=29 read=19159
+        ->  Partial GroupAggregate  (cost=0.43..133306.59 rows=2 width=14) (actual time=256.908..576.723 rows=2 loops=3)
+              Group Key: level
+              Buffers: shared hit=29 read=19159
+              ->  Parallel Index Only Scan using log_q_level_ts on log_q  (cost=0.43..122890.97 rows=2083119 width=6) (actual time=0.113..396.407 rows=1666667 loops=3)
+                    Heap Fetches: 0
+                    Buffers: shared hit=29 read=19159
+Planning Time: 0.086 ms
+JIT:
+  Functions: 12
+  Options: Inlining false, Optimization false, Expressions true, Deforming true
+  Timing: Generation 1.039 ms, Inlining 0.000 ms, Optimization 0.845 ms, Emission 80.015 ms, Total 81.899 ms
+Execution Time: 800.274 ms
+
+=== Q4 dem theo service 1 ngay
+SELECT service_id, count(*) FROM log_q WHERE ts >= '2026-01-10' AND ts < '2026-01-11' GROUP BY service_id
+Finalize GroupAggregate  (cost=8532.86..8534.38 rows=6 width=37) (actual time=89.946..96.229 rows=6 loops=1)
+  Group Key: service_id
+  Buffers: shared hit=1287
+  ->  Gather Merge  (cost=8532.86..8534.26 rows=12 width=37) (actual time=89.940..96.221 rows=18 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=1287
+        ->  Sort  (cost=7532.84..7532.85 rows=6 width=37) (actual time=32.331..32.332 rows=6 loops=3)
+              Sort Key: service_id
+              Sort Method: quicksort  Memory: 25kB
+              Buffers: shared hit=1287
+              Worker 0:  Sort Method: quicksort  Memory: 25kB
+              Worker 1:  Sort Method: quicksort  Memory: 25kB
+              ->  Partial HashAggregate  (cost=7532.70..7532.76 rows=6 width=37) (actual time=32.279..32.280 rows=6 loops=3)
+                    Group Key: service_id
+                    Batches: 1  Memory Usage: 24kB
+                    Buffers: shared hit=1271
+                    Worker 0:  Batches: 1  Memory Usage: 24kB
+                    Worker 1:  Batches: 1  Memory Usage: 24kB
+                    ->  Parallel Index Only Scan using log_q_ts_svc on log_q  (cost=0.43..7197.54 rows=67032 width=29) (actual time=0.033..25.875 rows=55556 loops=3)
+                          Index Cond: ((ts >= '2026-01-10 00:00:00+00'::timestamp with time zone) AND (ts < '2026-01-11 00:00:00+00'::timestamp with time zone))
+                          Heap Fetches: 0
+                          Buffers: shared hit=1271
+Planning Time: 0.105 ms
+Execution Time: 96.315 ms
+
+=== Q5 100 log error moi nhat
+SELECT * FROM log_q WHERE level = 'error' ORDER BY ts DESC LIMIT 100
+Limit  (cost=0.43..37.58 rows=100 width=204) (actual time=0.088..0.169 rows=100 loops=1)
+  Buffers: shared hit=16
+  ->  Index Scan Backward using log_q_level_ts on log_q  (cost=0.43..555203.27 rows=1494513 width=204) (actual time=0.087..0.159 rows=100 loops=1)
+        Index Cond: ((level)::text = 'error'::text)
+        Buffers: shared hit=16
+Planning Time: 0.048 ms
+Execution Time: 0.260 ms

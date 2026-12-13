@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-lon-8000-r2: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 22,632  ok 22,232  loi 0  bo qua 17,044  worker dang ban 400/400
+   10s  da gui 51,123  ok 50,723  loi 0  bo qua 28,577  worker dang ban 400/400
+   15s  da gui 83,564  ok 83,164  loi 0  bo qua 36,043  worker dang ban 400/400
+   20s  da gui 117,238  ok 116,838  loi 0  bo qua 42,376  worker dang ban 400/400
+   25s  da gui 148,945  ok 148,545  loi 0  bo qua 50,717  worker dang ban 400/400
+   30s  da gui 181,722  ok 181,322  loi 0  bo qua 57,880  worker dang ban 400/400
+   35s  da gui 213,766  ok 213,366  loi 0  bo qua 65,947  worker dang ban 400/400
+   40s  da gui 247,086  ok 246,686  loi 0  bo qua 72,515  worker dang ban 400/400
+   45s  da gui 280,487  ok 280,087  loi 0  bo qua 79,115  worker dang ban 400/400
+   50s  da gui 312,269  ok 311,869  loi 0  bo qua 87,332  worker dang ban 400/400
+   55s  da gui 345,046  ok 344,646  loi 0  bo qua 94,745  worker dang ban 400/400
+   60s  da gui 377,459  ok 377,059  loi 0  bo qua 102,299  worker dang ban 400/400
+   65s  da gui 410,589  ok 410,189  loi 0  bo qua 109,173  worker dang ban 400/400
+   70s  da gui 444,073  ok 443,673  loi 0  bo qua 115,618  worker dang ban 400/400
+   75s  da gui 477,400  ok 477,000  loi 0  bo qua 122,226  worker dang ban 400/400
+   80s  da gui 510,045  ok 509,645  loi 0  bo qua 129,556  worker dang ban 400/400
+   85s  da gui 542,350  ok 541,950  loi 0  bo qua 137,251  worker dang ban 400/400
+   90s  da gui 574,729  ok 574,329  loi 0  bo qua 144,880  worker dang ban 400/400
+
+===== TONG KET A2-lon-8000-r2 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 7,999 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 575,120 / 575,120 / 0
+Bo qua (qua tai phia gui): 144,880   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-lon-8000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-lon-8000-r2.properties

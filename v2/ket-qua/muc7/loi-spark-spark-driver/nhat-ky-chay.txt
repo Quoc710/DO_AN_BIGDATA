@@ -1,0 +1,29 @@
+06:53:12 Bat container ...
+06:53:52 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+06:53:52 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+06:53:52 Khoi dong Spark voi trigger 1000 ms
+06:54:42 Chay WUF7SD-1000: 1000 log/s, trigger 1000 ms, loi: none
+06:56:16   cho 65 giay de pipeline xa het
+06:57:22 Chay F7SD-5000-1000-r1: 5000 log/s, trigger 1000 ms, loi: spark-driver
+06:58:08   [F7SD-5000-1000-r1] GAY LOI spark-driver trong 15 giay
+06:58:37   da nop lai job Spark voi checkpoint cu
+06:58:37   [F7SD-5000-1000-r1] ket thuc phan gay loi
+06:58:56   cho 120 giay de pipeline xa het
+07:01:01   {"run_id": "F7SD-5000-1000-r1", "engine": "spark", "fault": "spark-driver", "rate": 5000, "expected": 300000, "stored_in_window": 299194, "loss_pct_total": 0.269, "acked_in_window": 299194, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 435269, "loss_pct_after_ack": 0.0, "e2e_p50": 37028.0, "e2e_p99": 68193.0, "e2e_max": 71421, "n_over_5s": 236238, "n_over_30s": 184492}
+07:01:01   expected 300000 in window 299194
+07:01:21 Chay F7SD-5000-1000-r2: 5000 log/s, trigger 1000 ms, loi: spark-driver
+07:02:08   [F7SD-5000-1000-r2] GAY LOI spark-driver trong 15 giay
+07:02:35   da nop lai job Spark voi checkpoint cu
+07:02:35   [F7SD-5000-1000-r2] ket thuc phan gay loi
+07:02:55   cho 120 giay de pipeline xa het
+07:05:00   {"run_id": "F7SD-5000-1000-r2", "engine": "spark", "fault": "spark-driver", "rate": 5000, "expected": 300000, "stored_in_window": 299485, "loss_pct_total": 0.172, "acked_in_window": 299485, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 442624, "loss_pct_after_ack": 0.0, "e2e_p50": 36946.0, "e2e_p99": 66404.2, "e2e_max": 69442, "n_over_5s": 237532, "n_over_30s": 184535}
+07:05:00   expected 300000 in window 299485
+07:05:20 Chay F7SD-5000-1000-r3: 5000 log/s, trigger 1000 ms, loi: spark-driver
+07:06:06   [F7SD-5000-1000-r3] GAY LOI spark-driver trong 15 giay
+07:06:34   da nop lai job Spark voi checkpoint cu
+07:06:34   [F7SD-5000-1000-r3] ket thuc phan gay loi
+07:06:53   cho 120 giay de pipeline xa het
+07:08:58   {"run_id": "F7SD-5000-1000-r3", "engine": "spark", "fault": "spark-driver", "rate": 5000, "expected": 300000, "stored_in_window": 299885, "loss_pct_total": 0.038, "acked_in_window": 299885, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 442540, "loss_pct_after_ack": 0.0, "e2e_p50": 35474.0, "e2e_p99": 65831.0, "e2e_max": 68482, "n_over_5s": 236291, "n_over_30s": 177222}
+07:08:58   expected 300000 in window 299885
+07:09:29 Dung cac container da bat
+07:09:31 XONG

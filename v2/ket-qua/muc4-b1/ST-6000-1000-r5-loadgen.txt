@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-6000-1000-r5: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 21,981  ok 21,581  loi 0  bo qua 7,877  worker dang ban 400/400
+   10s  da gui 45,254  ok 44,854  loi 0  bo qua 14,545  worker dang ban 400/400
+   15s  da gui 74,788  ok 74,519  loi 0  bo qua 15,211  worker dang ban 269/400
+   20s  da gui 103,696  ok 103,413  loi 0  bo qua 16,304  worker dang ban 283/400
+   25s  da gui 133,622  ok 133,343  loi 0  bo qua 16,378  worker dang ban 280/400
+   30s  da gui 162,448  ok 162,122  loi 0  bo qua 17,551  worker dang ban 326/400
+   35s  da gui 192,449  ok 192,108  loi 0  bo qua 17,551  worker dang ban 341/400
+   40s  da gui 222,145  ok 221,869  loi 0  bo qua 17,854  worker dang ban 276/400
+   45s  da gui 251,797  ok 251,518  loi 0  bo qua 18,203  worker dang ban 279/400
+   50s  da gui 281,291  ok 280,891  loi 0  bo qua 18,502  worker dang ban 400/400
+   55s  da gui 311,415  ok 311,015  loi 0  bo qua 18,502  worker dang ban 400/400
+   60s  da gui 341,183  ok 340,810  loi 0  bo qua 18,816  worker dang ban 373/400
+   65s  da gui 369,943  ok 369,543  loi 0  bo qua 19,966  worker dang ban 400/400
+   70s  da gui 399,845  ok 399,521  loi 0  bo qua 20,155  worker dang ban 324/400
+   75s  da gui 429,605  ok 429,205  loi 0  bo qua 20,326  worker dang ban 400/400
+   80s  da gui 459,603  ok 459,238  loi 0  bo qua 20,397  worker dang ban 365/400
+   85s  da gui 487,445  ok 487,107  loi 0  bo qua 22,554  worker dang ban 338/400
+
+===== TONG KET ST-6000-1000-r5 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 516,893 / 516,893 / 0
+Bo qua (qua tai phia gui): 23,107   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-6000-1000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-6000-1000-r5.properties

@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-1000-0-r5: 1,000 log/s trong 90 giay = 90,000 log
+    5s  da gui 5,000  ok 4,999  loi 0  bo qua 0  worker dang ban 2/400
+   10s  da gui 10,000  ok 9,999  loi 0  bo qua 0  worker dang ban 1/400
+   15s  da gui 15,000  ok 15,000  loi 0  bo qua 0  worker dang ban 1/400
+   20s  da gui 20,000  ok 19,999  loi 0  bo qua 0  worker dang ban 1/400
+   25s  da gui 25,000  ok 25,000  loi 0  bo qua 0  worker dang ban 0/400
+   30s  da gui 30,000  ok 30,000  loi 0  bo qua 0  worker dang ban 1/400
+   35s  da gui 35,000  ok 35,000  loi 0  bo qua 0  worker dang ban 0/400
+   40s  da gui 40,000  ok 40,000  loi 0  bo qua 0  worker dang ban 0/400
+   45s  da gui 45,000  ok 44,999  loi 0  bo qua 0  worker dang ban 1/400
+   50s  da gui 50,000  ok 50,000  loi 0  bo qua 0  worker dang ban 0/400
+   55s  da gui 55,000  ok 54,999  loi 0  bo qua 0  worker dang ban 1/400
+   60s  da gui 60,000  ok 59,999  loi 0  bo qua 0  worker dang ban 1/400
+   65s  da gui 65,000  ok 64,999  loi 0  bo qua 0  worker dang ban 1/400
+   70s  da gui 70,000  ok 69,999  loi 0  bo qua 0  worker dang ban 1/400
+   75s  da gui 75,000  ok 75,000  loi 0  bo qua 0  worker dang ban 0/400
+   80s  da gui 80,000  ok 80,000  loi 0  bo qua 0  worker dang ban 0/400
+   85s  da gui 85,000  ok 84,999  loi 0  bo qua 0  worker dang ban 1/400
+
+===== TONG KET ST-1000-0-r5 =====
+Tai dat (offered load) : 1,000 log/s, thuc te ban 1,000 log/s
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 90,000 / 90,000 / 0
+Bo qua (qua tai phia gui): 0   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-1000-0-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-1000-0-r5.properties

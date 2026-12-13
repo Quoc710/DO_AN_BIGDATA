@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7SD-5000-1000-r2: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 18,320  ok 17,920  loi 0  bo qua 6,509  worker dang ban 400/400
+   10s  da gui 43,490  ok 43,481  loi 0  bo qua 6,509  worker dang ban 10/400
+   15s  da gui 68,492  ok 68,398  loi 0  bo qua 6,509  worker dang ban 94/400
+   20s  da gui 93,491  ok 93,445  loi 0  bo qua 6,509  worker dang ban 46/400
+   25s  da gui 118,140  ok 117,905  loi 0  bo qua 6,861  worker dang ban 236/400
+   30s  da gui 143,137  ok 142,984  loi 0  bo qua 6,861  worker dang ban 153/400
+   35s  da gui 168,140  ok 168,045  loi 0  bo qua 6,861  worker dang ban 95/400
+   40s  da gui 193,139  ok 192,863  loi 0  bo qua 6,861  worker dang ban 276/400
+   45s  da gui 218,139  ok 217,963  loi 0  bo qua 6,861  worker dang ban 176/400
+   50s  da gui 243,139  ok 242,998  loi 0  bo qua 6,861  worker dang ban 141/400
+   55s  da gui 268,137  ok 267,909  loi 0  bo qua 6,861  worker dang ban 228/400
+   60s  da gui 293,140  ok 292,883  loi 0  bo qua 6,861  worker dang ban 257/400
+   65s  da gui 317,895  ok 317,824  loi 0  bo qua 7,105  worker dang ban 71/400
+   70s  da gui 342,894  ok 342,554  loi 0  bo qua 7,105  worker dang ban 340/400
+   75s  da gui 367,896  ok 367,701  loi 0  bo qua 7,105  worker dang ban 195/400
+   80s  da gui 392,895  ok 392,720  loi 0  bo qua 7,105  worker dang ban 175/400
+   85s  da gui 417,624  ok 417,476  loi 0  bo qua 7,376  worker dang ban 148/400
+
+===== TONG KET F7SD-5000-1000-r2 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 442,624 / 442,624 / 0
+Bo qua (qua tai phia gui): 7,376   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7SD-5000-1000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7SD-5000-1000-r2.properties

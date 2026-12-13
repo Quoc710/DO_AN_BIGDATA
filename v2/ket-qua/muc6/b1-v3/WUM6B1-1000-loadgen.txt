@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 3 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=WUM6B1-1000: 1,000 log/s trong 90 giay = 90,000 log
+    5s  da gui 2,370  ok 1,970  loi 0  bo qua 2,231  worker dang ban 400/400
+   10s  da gui 7,248  ok 7,182  loi 0  bo qua 2,752  worker dang ban 66/400
+   15s  da gui 12,248  ok 12,206  loi 0  bo qua 2,752  worker dang ban 42/400
+   20s  da gui 17,249  ok 17,203  loi 0  bo qua 2,752  worker dang ban 46/400
+   25s  da gui 22,248  ok 22,219  loi 0  bo qua 2,752  worker dang ban 29/400
+   30s  da gui 27,248  ok 27,217  loi 0  bo qua 2,752  worker dang ban 32/400
+   35s  da gui 32,248  ok 32,247  loi 0  bo qua 2,752  worker dang ban 1/400
+   40s  da gui 37,248  ok 37,247  loi 0  bo qua 2,752  worker dang ban 1/400
+   45s  da gui 42,248  ok 42,247  loi 0  bo qua 2,752  worker dang ban 1/400
+   50s  da gui 47,248  ok 47,240  loi 0  bo qua 2,752  worker dang ban 9/400
+   55s  da gui 52,248  ok 52,248  loi 0  bo qua 2,752  worker dang ban 0/400
+   60s  da gui 57,248  ok 57,247  loi 0  bo qua 2,752  worker dang ban 1/400
+   65s  da gui 62,248  ok 62,247  loi 0  bo qua 2,752  worker dang ban 1/400
+   70s  da gui 67,248  ok 67,248  loi 0  bo qua 2,752  worker dang ban 0/400
+   75s  da gui 72,248  ok 72,248  loi 0  bo qua 2,752  worker dang ban 0/400
+   80s  da gui 77,248  ok 77,248  loi 0  bo qua 2,752  worker dang ban 0/400
+   85s  da gui 82,248  ok 82,243  loi 0  bo qua 2,752  worker dang ban 5/400
+
+===== TONG KET WUM6B1-1000 =====
+Tai dat (offered load) : 1,000 log/s, thuc te ban 1,000 log/s
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 87,248 / 87,248 / 0
+Bo qua (qua tai phia gui): 2,752   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-WUM6B1-1000.txt
+Metadata de tinh metrics: /work/muc3/runs/run-WUM6B1-1000.properties

@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6A2-goc-5000-r10: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 22,770  ok 22,585  loi 0  bo qua 2,230  worker dang ban 186/400
+   10s  da gui 47,769  ok 47,712  loi 0  bo qua 2,230  worker dang ban 58/400
+   15s  da gui 72,770  ok 72,704  loi 0  bo qua 2,230  worker dang ban 66/400
+   20s  da gui 97,769  ok 97,581  loi 0  bo qua 2,230  worker dang ban 188/400
+   25s  da gui 122,770  ok 122,713  loi 0  bo qua 2,230  worker dang ban 57/400
+   30s  da gui 147,770  ok 147,722  loi 0  bo qua 2,230  worker dang ban 49/400
+   35s  da gui 172,769  ok 172,682  loi 0  bo qua 2,230  worker dang ban 87/400
+   40s  da gui 197,770  ok 197,406  loi 0  bo qua 2,230  worker dang ban 364/400
+   45s  da gui 222,770  ok 222,574  loi 0  bo qua 2,230  worker dang ban 196/400
+   50s  da gui 247,770  ok 247,707  loi 0  bo qua 2,230  worker dang ban 63/400
+   55s  da gui 272,767  ok 272,710  loi 0  bo qua 2,230  worker dang ban 57/400
+   60s  da gui 297,770  ok 297,566  loi 0  bo qua 2,230  worker dang ban 204/400
+   65s  da gui 322,770  ok 322,698  loi 0  bo qua 2,230  worker dang ban 72/400
+   70s  da gui 347,766  ok 347,728  loi 0  bo qua 2,230  worker dang ban 38/400
+   75s  da gui 372,770  ok 372,624  loi 0  bo qua 2,230  worker dang ban 146/400
+   80s  da gui 397,771  ok 397,688  loi 0  bo qua 2,230  worker dang ban 83/400
+   85s  da gui 422,770  ok 422,701  loi 0  bo qua 2,230  worker dang ban 69/400
+   90s  da gui 447,769  ok 447,709  loi 0  bo qua 2,230  worker dang ban 60/400
+
+===== TONG KET M6A2-goc-5000-r10 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 447,770 / 447,770 / 0
+Bo qua (qua tai phia gui): 2,230   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6A2-goc-5000-r10.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6A2-goc-5000-r10.properties

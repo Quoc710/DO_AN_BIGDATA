@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B1-6000-1000-r6: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 23,894  ok 23,494  loi 0  bo qua 6,011  worker dang ban 400/400
+   10s  da gui 53,349  ok 53,308  loi 0  bo qua 6,642  worker dang ban 41/400
+   15s  da gui 83,131  ok 83,072  loi 0  bo qua 6,869  worker dang ban 60/400
+   20s  da gui 112,315  ok 112,125  loi 0  bo qua 7,684  worker dang ban 190/400
+   25s  da gui 142,038  ok 141,932  loi 0  bo qua 7,962  worker dang ban 106/400
+   30s  da gui 172,021  ok 171,915  loi 0  bo qua 7,979  worker dang ban 106/400
+   35s  da gui 201,643  ok 201,493  loi 0  bo qua 8,357  worker dang ban 150/400
+   40s  da gui 230,229  ok 229,829  loi 0  bo qua 9,630  worker dang ban 400/400
+   45s  da gui 260,160  ok 260,044  loi 0  bo qua 9,840  worker dang ban 116/400
+   50s  da gui 289,271  ok 289,168  loi 0  bo qua 10,729  worker dang ban 103/400
+   55s  da gui 318,893  ok 318,493  loi 0  bo qua 10,825  worker dang ban 400/400
+   60s  da gui 347,696  ok 347,554  loi 0  bo qua 12,303  worker dang ban 142/400
+   65s  da gui 377,501  ok 377,425  loi 0  bo qua 12,498  worker dang ban 76/400
+   70s  da gui 406,929  ok 406,827  loi 0  bo qua 13,068  worker dang ban 102/400
+   75s  da gui 436,495  ok 436,095  loi 0  bo qua 13,231  worker dang ban 400/400
+   80s  da gui 465,674  ok 465,532  loi 0  bo qua 14,326  worker dang ban 142/400
+   85s  da gui 495,579  ok 495,494  loi 0  bo qua 14,421  worker dang ban 85/400
+
+===== TONG KET M6B1-6000-1000-r6 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 525,051 / 525,051 / 0
+Bo qua (qua tai phia gui): 14,949   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B1-6000-1000-r6.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B1-6000-1000-r6.properties

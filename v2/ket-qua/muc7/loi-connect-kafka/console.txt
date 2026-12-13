@@ -1,0 +1,29 @@
+08:00:43 Bat container ...
+08:01:15 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+08:01:15 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+08:01:15 Khoi dong Kafka Connect (B2)
+08:01:48 Dat offset group connect-logs-es-sink ve cuoi topic (bo backlog cu)
+08:01:49 201
+08:01:49   RUNNING ['RUNNING', 'RUNNING']
+08:02:19 Chay WUF7CK-1000: 1000 log/s, trigger 1000 ms, loi: none
+08:03:52   cho 65 giay de pipeline xa het
+08:04:59 Chay F7CK-5000-1000-r1: 5000 log/s, trigger 1000 ms, loi: kafka
+08:05:46   [F7CK-5000-1000-r1] GAY LOI kafka trong 15 giay
+08:06:32   [F7CK-5000-1000-r1] ket thuc phan gay loi
+08:06:33   cho 120 giay de pipeline xa het
+08:08:36   {"run_id": "F7CK-5000-1000-r1", "engine": "connect", "fault": "kafka", "rate": 5000, "expected": 300000, "stored_in_window": 105159, "loss_pct_total": 64.947, "acked_in_window": 103959, "acked_missing": 0, "n_reprocessed": 105159, "n_total_in_index": 240103, "loss_pct_after_ack": 0.0, "e2e_p50": 84.0, "e2e_p99": 17834.0, "e2e_max": 37866, "n_over_5s": 1600, "n_over_30s": 400}
+08:08:36   expected 300000 in window 105159
+08:08:57 Chay F7CK-5000-1000-r2: 5000 log/s, trigger 1000 ms, loi: kafka
+08:09:43   [F7CK-5000-1000-r2] GAY LOI kafka trong 15 giay
+08:10:35   [F7CK-5000-1000-r2] ket thuc phan gay loi
+08:10:35   cho 120 giay de pipeline xa het
+08:12:38   {"run_id": "F7CK-5000-1000-r2", "engine": "connect", "fault": "kafka", "rate": 5000, "expected": 300000, "stored_in_window": 123264, "loss_pct_total": 58.912, "acked_in_window": 122064, "acked_missing": 0, "n_reprocessed": 123264, "n_total_in_index": 265010, "loss_pct_after_ack": 0.0, "e2e_p50": 83.0, "e2e_p99": 5501.0, "e2e_max": 35245, "n_over_5s": 1600, "n_over_30s": 400}
+08:12:38   expected 300000 in window 123264
+08:12:58 Chay F7CK-5000-1000-r3: 5000 log/s, trigger 1000 ms, loi: kafka
+08:13:45   [F7CK-5000-1000-r3] GAY LOI kafka trong 15 giay
+08:14:31   [F7CK-5000-1000-r3] ket thuc phan gay loi
+08:14:32   cho 120 giay de pipeline xa het
+08:16:35   {"run_id": "F7CK-5000-1000-r3", "engine": "connect", "fault": "kafka", "rate": 5000, "expected": 300000, "stored_in_window": 121897, "loss_pct_total": 59.368, "acked_in_window": 120697, "acked_missing": 0, "n_reprocessed": 121897, "n_total_in_index": 265478, "loss_pct_after_ack": 0.0, "e2e_p50": 87.0, "e2e_p99": 5910.0, "e2e_max": 35905, "n_over_5s": 1600, "n_over_30s": 400}
+08:16:35   expected 300000 in window 121897
+08:17:06 Dung cac container da bat
+08:17:08 XONG

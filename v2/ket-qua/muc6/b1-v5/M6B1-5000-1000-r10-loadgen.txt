@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B1-5000-1000-r10: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 20,902  ok 20,558  loi 0  bo qua 4,092  worker dang ban 344/400
+   10s  da gui 45,725  ok 45,693  loi 0  bo qua 4,276  worker dang ban 32/400
+   15s  da gui 70,724  ok 70,694  loi 0  bo qua 4,276  worker dang ban 30/400
+   20s  da gui 95,723  ok 95,374  loi 0  bo qua 4,276  worker dang ban 349/400
+   25s  da gui 120,576  ok 120,539  loi 0  bo qua 4,423  worker dang ban 37/400
+   30s  da gui 145,577  ok 145,544  loi 0  bo qua 4,423  worker dang ban 33/400
+   35s  da gui 170,577  ok 170,561  loi 0  bo qua 4,423  worker dang ban 16/400
+   40s  da gui 195,469  ok 195,069  loi 0  bo qua 4,423  worker dang ban 400/400
+   45s  da gui 220,577  ok 220,545  loi 0  bo qua 4,423  worker dang ban 32/400
+   50s  da gui 245,577  ok 245,539  loi 0  bo qua 4,423  worker dang ban 38/400
+   55s  da gui 270,577  ok 270,539  loi 0  bo qua 4,423  worker dang ban 38/400
+   60s  da gui 294,937  ok 294,712  loi 0  bo qua 5,061  worker dang ban 225/400
+   65s  da gui 319,939  ok 319,900  loi 0  bo qua 5,061  worker dang ban 39/400
+   70s  da gui 344,939  ok 344,934  loi 0  bo qua 5,061  worker dang ban 5/400
+   75s  da gui 369,939  ok 369,884  loi 0  bo qua 5,061  worker dang ban 56/400
+   80s  da gui 394,618  ok 394,614  loi 0  bo qua 5,382  worker dang ban 4/400
+   85s  da gui 419,520  ok 419,498  loi 0  bo qua 5,480  worker dang ban 22/400
+
+===== TONG KET M6B1-5000-1000-r10 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 444,520 / 444,520 / 0
+Bo qua (qua tai phia gui): 5,480   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B1-5000-1000-r10.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B1-5000-1000-r10.properties

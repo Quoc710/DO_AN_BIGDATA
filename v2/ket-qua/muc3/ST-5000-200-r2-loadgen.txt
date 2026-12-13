@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-5000-200-r2: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 20,746  ok 20,671  loi 0  bo qua 4,122  worker dang ban 75/400
+   10s  da gui 45,836  ok 45,732  loi 0  bo qua 4,122  worker dang ban 104/400
+   15s  da gui 70,840  ok 70,441  loi 0  bo qua 4,122  worker dang ban 400/400
+   20s  da gui 95,878  ok 95,852  loi 0  bo qua 4,122  worker dang ban 26/400
+   25s  da gui 120,875  ok 120,672  loi 0  bo qua 4,122  worker dang ban 203/400
+   30s  da gui 145,870  ok 145,810  loi 0  bo qua 4,122  worker dang ban 60/400
+   35s  da gui 170,877  ok 170,832  loi 0  bo qua 4,122  worker dang ban 45/400
+   40s  da gui 195,878  ok 195,690  loi 0  bo qua 4,122  worker dang ban 188/400
+   45s  da gui 220,877  ok 220,835  loi 0  bo qua 4,122  worker dang ban 42/400
+   50s  da gui 245,864  ok 245,710  loi 0  bo qua 4,122  worker dang ban 154/400
+   55s  da gui 270,871  ok 270,774  loi 0  bo qua 4,129  worker dang ban 97/400
+   60s  da gui 295,871  ok 295,643  loi 0  bo qua 4,129  worker dang ban 228/400
+   65s  da gui 320,869  ok 320,732  loi 0  bo qua 4,129  worker dang ban 137/400
+   70s  da gui 345,871  ok 345,755  loi 0  bo qua 4,129  worker dang ban 116/400
+   75s  da gui 370,870  ok 370,825  loi 0  bo qua 4,129  worker dang ban 45/400
+   80s  da gui 395,871  ok 395,809  loi 0  bo qua 4,129  worker dang ban 62/400
+   85s  da gui 420,870  ok 420,690  loi 0  bo qua 4,129  worker dang ban 180/400
+   90s  da gui 445,841  ok 445,441  loi 0  bo qua 4,129  worker dang ban 400/400
+
+===== TONG KET ST-5000-200-r2 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 445,871 / 445,871 / 0
+Bo qua (qua tai phia gui): 4,129   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-5000-200-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-5000-200-r2.properties

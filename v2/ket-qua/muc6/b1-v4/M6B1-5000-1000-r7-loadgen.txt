@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B1-5000-1000-r7: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 17,586  ok 17,186  loi 0  bo qua 7,188  worker dang ban 400/400
+   10s  da gui 41,588  ok 41,302  loi 0  bo qua 8,411  worker dang ban 286/400
+   15s  da gui 66,512  ok 66,197  loi 0  bo qua 8,487  worker dang ban 315/400
+   20s  da gui 91,512  ok 91,331  loi 0  bo qua 8,487  worker dang ban 181/400
+   25s  da gui 116,258  ok 115,858  loi 0  bo qua 8,487  worker dang ban 400/400
+   30s  da gui 141,513  ok 141,333  loi 0  bo qua 8,487  worker dang ban 180/400
+   35s  da gui 166,512  ok 166,287  loi 0  bo qua 8,487  worker dang ban 225/400
+   40s  da gui 191,482  ok 191,082  loi 0  bo qua 8,487  worker dang ban 400/400
+   45s  da gui 216,410  ok 216,193  loi 0  bo qua 8,588  worker dang ban 217/400
+   50s  da gui 241,410  ok 241,227  loi 0  bo qua 8,588  worker dang ban 183/400
+   55s  da gui 266,412  ok 266,212  loi 0  bo qua 8,588  worker dang ban 200/400
+   60s  da gui 291,412  ok 291,199  loi 0  bo qua 8,588  worker dang ban 213/400
+   65s  da gui 316,412  ok 316,187  loi 0  bo qua 8,588  worker dang ban 225/400
+   70s  da gui 341,412  ok 341,180  loi 0  bo qua 8,588  worker dang ban 232/400
+   75s  da gui 366,412  ok 366,185  loi 0  bo qua 8,588  worker dang ban 227/400
+   80s  da gui 391,412  ok 391,228  loi 0  bo qua 8,588  worker dang ban 184/400
+   85s  da gui 416,412  ok 416,107  loi 0  bo qua 8,588  worker dang ban 305/400
+
+===== TONG KET M6B1-5000-1000-r7 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 441,412 / 441,412 / 0
+Bo qua (qua tai phia gui): 8,588   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B1-5000-1000-r7.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B1-5000-1000-r7.properties

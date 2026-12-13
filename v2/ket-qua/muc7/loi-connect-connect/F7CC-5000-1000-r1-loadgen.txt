@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7CC-5000-1000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 17,956  ok 17,556  loi 0  bo qua 6,736  worker dang ban 400/400
+   10s  da gui 39,273  ok 38,873  loi 0  bo qua 10,415  worker dang ban 400/400
+   15s  da gui 61,229  ok 60,829  loi 0  bo qua 13,586  worker dang ban 400/400
+   20s  da gui 85,426  ok 85,365  loi 0  bo qua 14,574  worker dang ban 62/400
+   25s  da gui 110,425  ok 110,304  loi 0  bo qua 14,574  worker dang ban 121/400
+   30s  da gui 135,426  ok 135,302  loi 0  bo qua 14,574  worker dang ban 124/400
+   35s  da gui 160,152  ok 160,004  loi 0  bo qua 14,847  worker dang ban 148/400
+   40s  da gui 185,153  ok 185,000  loi 0  bo qua 14,847  worker dang ban 154/400
+   45s  da gui 210,153  ok 209,993  loi 0  bo qua 14,847  worker dang ban 160/400
+   50s  da gui 235,153  ok 234,999  loi 0  bo qua 14,847  worker dang ban 155/400
+   55s  da gui 260,137  ok 259,965  loi 0  bo qua 14,862  worker dang ban 172/400
+   60s  da gui 285,137  ok 284,971  loi 0  bo qua 14,862  worker dang ban 166/400
+   65s  da gui 310,137  ok 309,997  loi 0  bo qua 14,862  worker dang ban 140/400
+   70s  da gui 335,138  ok 334,820  loi 0  bo qua 14,862  worker dang ban 318/400
+   75s  da gui 360,079  ok 359,943  loi 0  bo qua 14,920  worker dang ban 136/400
+   80s  da gui 385,080  ok 384,929  loi 0  bo qua 14,920  worker dang ban 151/400
+   85s  da gui 410,080  ok 409,921  loi 0  bo qua 14,920  worker dang ban 159/400
+
+===== TONG KET F7CC-5000-1000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 434,975 / 434,975 / 0
+Bo qua (qua tai phia gui): 15,025   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7CC-5000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7CC-5000-1000-r1.properties

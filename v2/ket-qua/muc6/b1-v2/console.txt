@@ -1,0 +1,68 @@
+01:46:36 Bat container ...
+01:47:16 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+01:47:16 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+01:47:16 Khoi dong Spark voi trigger 1000 ms
+01:48:06 Chay WUM6B1-1000: 1000 log/s, trigger 1000 ms
+01:49:39   cho 65 giay de pipeline xa het
+01:50:45 Chay M6B1-5000-1000-r3: 5000 log/s, trigger 1000 ms
+01:52:18   cho 65 giay de pipeline xa het
+01:53:30   s1_http_kafka              n=299351 p50=     6.0 p95=    43.0 p99=    63.0 max=1041
+01:53:30   s2_wait_trigger            n=299351 p50=   569.0 p95=  1007.0 p99=  1065.0 max=1197
+01:53:30   s3_spark_to_bulk           n=299351 p50=   343.0 p95=   525.0 p99=   653.0 max=717
+01:53:30   s4_bulk_to_stored          n=299351 p50=    10.0 p95=    41.0 p99=    64.0 max=81
+01:53:30   s5_stored_to_searchable    n=299351 p50=   559.0 p95=  1111.0 p99=  1164.0 max=1235
+01:53:30   e2e_stored                 n=299351 p50=   944.0 p95=  1437.0 p99=  1575.0 max=2169
+01:53:30   e2e_searchable             n=299351 p50=  1536.0 p95=  2298.0 p99=  2501.0 max=2963
+01:53:30   expected 300000 in window 299351
+01:53:50 Chay M6B1-5000-1000-r4: 5000 log/s, trigger 1000 ms
+01:55:22   cho 65 giay de pipeline xa het
+01:56:34   s1_http_kafka              n=299086 p50=     6.0 p95=    43.0 p99=    62.0 max=1060
+01:56:34   s2_wait_trigger            n=299086 p50=   572.0 p95=  1010.0 p99=  1062.0 max=1210
+01:56:34   s3_spark_to_bulk           n=299086 p50=   284.0 p95=   561.0 p99=   826.0 max=938
+01:56:34   s4_bulk_to_stored          n=299086 p50=    10.0 p95=    24.0 p99=    64.0 max=84
+01:56:34   s5_stored_to_searchable    n=299086 p50=   637.0 p95=  1080.0 p99=  1137.0 max=1189
+01:56:34   e2e_stored                 n=299086 p50=   898.0 p95=  1403.0 p99=  1624.0 max=2701
+01:56:34   e2e_searchable             n=299086 p50=  1522.0 p95=  2257.0 p99=  2530.0 max=3244
+01:56:34   expected 300000 in window 299086
+01:56:54 Chay M6B1-6000-1000-r3: 6000 log/s, trigger 1000 ms
+01:58:27   cho 65 giay de pipeline xa het
+01:59:39   s1_http_kafka              n=345759 p50=    17.0 p95=    73.0 p99=   110.0 max=186
+01:59:39   s2_wait_trigger            n=345759 p50=   580.0 p95=  1024.0 p99=  1058.0 max=1146
+01:59:39   s3_spark_to_bulk           n=345759 p50=   299.0 p95=   570.0 p99=   690.0 max=862
+01:59:39   s4_bulk_to_stored          n=345759 p50=    10.0 p95=    30.0 p99=    66.0 max=82
+01:59:39   s5_stored_to_searchable    n=345759 p50=   621.0 p95=  1068.0 p99=  1133.0 max=1215
+01:59:39   e2e_stored                 n=345759 p50=   928.0 p95=  1433.0 p99=  1611.0 max=1923
+01:59:39   e2e_searchable             n=345759 p50=  1555.0 p95=  2238.0 p99=  2442.0 max=2763
+01:59:39   expected 360000 in window 345759
+01:59:59 Chay M6B1-6000-1000-r4: 6000 log/s, trigger 1000 ms
+02:01:32   cho 65 giay de pipeline xa het
+02:02:45   s1_http_kafka              n=352971 p50=    15.0 p95=    67.0 p99=   105.0 max=226
+02:02:45   s2_wait_trigger            n=352971 p50=   582.0 p95=  1028.0 p99=  1047.0 max=1145
+02:02:45   s3_spark_to_bulk           n=352971 p50=   249.0 p95=   436.0 p99=   712.0 max=811
+02:02:45   s4_bulk_to_stored          n=352971 p50=     9.0 p95=    17.0 p99=    35.0 max=76
+02:02:45   s5_stored_to_searchable    n=352971 p50=   657.0 p95=  1073.0 p99=  1126.0 max=1163
+02:02:45   e2e_stored                 n=352971 p50=   874.0 p95=  1351.0 p99=  1501.0 max=1919
+02:02:45   e2e_searchable             n=352971 p50=  1517.0 p95=  2203.0 p99=  2373.0 max=2737
+02:02:45   expected 360000 in window 352971
+02:03:05 Chay M6B1-7000-1000-r3: 7000 log/s, trigger 1000 ms
+02:04:38   cho 65 giay de pipeline xa het
+02:05:50   s1_http_kafka              n=360573 p50=    19.0 p95=    81.0 p99=   119.0 max=201
+02:05:50   s2_wait_trigger            n=360573 p50=   578.0 p95=  1040.0 p99=  1064.0 max=1192
+02:05:50   s3_spark_to_bulk           n=360573 p50=   264.0 p95=   460.0 p99=   634.0 max=777
+02:05:50   s4_bulk_to_stored          n=360573 p50=     8.0 p95=    16.0 p99=    37.3 max=70
+02:05:50   s5_stored_to_searchable    n=360573 p50=   646.0 p95=  1085.0 p99=  1147.0 max=1192
+02:05:50   e2e_stored                 n=360573 p50=   901.0 p95=  1395.0 p99=  1544.0 max=1928
+02:05:50   e2e_searchable             n=360573 p50=  1553.0 p95=  2266.0 p99=  2461.0 max=2657
+02:05:50   expected 420000 in window 360573
+02:06:11 Chay M6B1-7000-1000-r4: 7000 log/s, trigger 1000 ms
+02:07:43   cho 65 giay de pipeline xa het
+02:08:56   s1_http_kafka              n=370816 p50=    19.0 p95=    78.0 p99=   126.0 max=239
+02:08:56   s2_wait_trigger            n=370816 p50=   610.0 p95=  1051.0 p99=  1089.0 max=1206
+02:08:56   s3_spark_to_bulk           n=370816 p50=   262.0 p95=   410.0 p99=   539.0 max=717
+02:08:56   s4_bulk_to_stored          n=370816 p50=     8.0 p95=    16.0 p99=    36.0 max=74
+02:08:56   s5_stored_to_searchable    n=370816 p50=   648.0 p95=  1069.0 p99=  1134.0 max=1176
+02:08:56   e2e_stored                 n=370816 p50=   911.0 p95=  1386.0 p99=  1511.0 max=1782
+02:08:56   e2e_searchable             n=370816 p50=  1549.0 p95=  2231.0 p99=  2416.0 max=2722
+02:08:56   expected 420000 in window 370816
+02:09:23 Dung cac container da bat
+02:09:25 XONG

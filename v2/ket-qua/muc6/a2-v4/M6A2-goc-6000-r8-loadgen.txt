@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6A2-goc-6000-r8: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 21,148  ok 20,752  loi 0  bo qua 8,612  worker dang ban 400/400
+   10s  da gui 49,911  ok 49,859  loi 0  bo qua 10,241  worker dang ban 54/400
+   15s  da gui 78,820  ok 78,420  loi 0  bo qua 11,071  worker dang ban 400/400
+   20s  da gui 108,769  ok 108,412  loi 0  bo qua 11,230  worker dang ban 357/400
+   25s  da gui 138,576  ok 138,186  loi 0  bo qua 11,424  worker dang ban 390/400
+   30s  da gui 168,334  ok 167,934  loi 0  bo qua 11,552  worker dang ban 400/400
+   35s  da gui 197,944  ok 197,544  loi 0  bo qua 11,935  worker dang ban 400/400
+   40s  da gui 227,451  ok 227,051  loi 0  bo qua 12,306  worker dang ban 400/400
+   45s  da gui 257,291  ok 256,891  loi 0  bo qua 12,638  worker dang ban 400/400
+   50s  da gui 286,972  ok 286,572  loi 0  bo qua 12,893  worker dang ban 400/400
+   55s  da gui 316,602  ok 316,202  loi 0  bo qua 13,374  worker dang ban 400/400
+   60s  da gui 346,399  ok 346,004  loi 0  bo qua 13,601  worker dang ban 395/400
+   65s  da gui 375,424  ok 375,048  loi 0  bo qua 14,576  worker dang ban 376/400
+   70s  da gui 404,791  ok 404,444  loi 0  bo qua 15,208  worker dang ban 347/400
+   75s  da gui 433,626  ok 433,226  loi 0  bo qua 16,262  worker dang ban 400/400
+   80s  da gui 462,578  ok 462,178  loi 0  bo qua 17,315  worker dang ban 400/400
+   85s  da gui 492,172  ok 491,772  loi 0  bo qua 17,787  worker dang ban 400/400
+
+===== TONG KET M6A2-goc-6000-r8 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 520,889 / 520,889 / 0
+Bo qua (qua tai phia gui): 19,111   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6A2-goc-6000-r8.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6A2-goc-6000-r8.properties

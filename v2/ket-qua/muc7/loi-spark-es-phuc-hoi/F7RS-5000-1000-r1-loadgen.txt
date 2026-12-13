@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7RS-5000-1000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 17,599  ok 17,199  loi 0  bo qua 7,142  worker dang ban 400/400
+   10s  da gui 39,245  ok 38,845  loi 0  bo qua 10,432  worker dang ban 400/400
+   15s  da gui 61,795  ok 61,395  loi 0  bo qua 13,119  worker dang ban 400/400
+   20s  da gui 86,254  ok 86,245  loi 0  bo qua 13,746  worker dang ban 9/400
+   25s  da gui 111,254  ok 111,203  loi 0  bo qua 13,746  worker dang ban 51/400
+   30s  da gui 136,197  ok 135,797  loi 0  bo qua 13,746  worker dang ban 400/400
+   35s  da gui 161,253  ok 161,180  loi 0  bo qua 13,746  worker dang ban 73/400
+   40s  da gui 186,254  ok 186,245  loi 0  bo qua 13,746  worker dang ban 10/400
+   45s  da gui 211,254  ok 211,078  loi 0  bo qua 13,746  worker dang ban 176/400
+   50s  da gui 236,255  ok 236,214  loi 0  bo qua 13,746  worker dang ban 41/400
+   55s  da gui 261,254  ok 261,228  loi 0  bo qua 13,746  worker dang ban 26/400
+   60s  da gui 286,250  ok 286,159  loi 0  bo qua 13,746  worker dang ban 91/400
+   65s  da gui 311,252  ok 311,225  loi 0  bo qua 13,746  worker dang ban 27/400
+   70s  da gui 336,117  ok 335,762  loi 0  bo qua 13,882  worker dang ban 355/400
+   75s  da gui 361,118  ok 360,956  loi 0  bo qua 13,882  worker dang ban 162/400
+   80s  da gui 386,117  ok 386,088  loi 0  bo qua 13,882  worker dang ban 29/400
+   85s  da gui 411,119  ok 411,099  loi 0  bo qua 13,882  worker dang ban 20/400
+
+===== TONG KET F7RS-5000-1000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 436,118 / 436,118 / 0
+Bo qua (qua tai phia gui): 13,882   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7RS-5000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7RS-5000-1000-r1.properties

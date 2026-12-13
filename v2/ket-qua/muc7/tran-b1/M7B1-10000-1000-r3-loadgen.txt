@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7B1-10000-1000-r3: 10,000 log/s trong 90 giay = 900,000 log
+    5s  da gui 22,676  ok 22,276  loi 0  bo qua 27,313  worker dang ban 400/400
+   10s  da gui 54,951  ok 54,551  loi 0  bo qua 45,037  worker dang ban 400/400
+   15s  da gui 92,883  ok 92,483  loi 0  bo qua 57,074  worker dang ban 400/400
+   20s  da gui 137,546  ok 137,148  loi 0  bo qua 62,456  worker dang ban 400/400
+   25s  da gui 176,569  ok 176,169  loi 0  bo qua 73,241  worker dang ban 400/400
+   30s  da gui 223,118  ok 222,718  loi 0  bo qua 76,581  worker dang ban 400/400
+   35s  da gui 271,410  ok 271,154  loi 0  bo qua 78,591  worker dang ban 256/400
+   40s  da gui 316,151  ok 315,751  loi 0  bo qua 83,452  worker dang ban 400/400
+   45s  da gui 358,544  ok 358,242  loi 0  bo qua 91,428  worker dang ban 302/400
+   50s  da gui 405,306  ok 404,913  loi 0  bo qua 94,690  worker dang ban 393/400
+   55s  da gui 451,444  ok 451,044  loi 0  bo qua 98,449  worker dang ban 400/400
+   60s  da gui 492,814  ok 492,414  loi 0  bo qua 107,007  worker dang ban 400/400
+   65s  da gui 535,521  ok 535,121  loi 0  bo qua 114,386  worker dang ban 400/400
+   70s  da gui 582,188  ok 581,788  loi 0  bo qua 117,572  worker dang ban 400/400
+   75s  da gui 629,668  ok 629,268  loi 0  bo qua 120,168  worker dang ban 400/400
+   80s  da gui 671,007  ok 670,607  loi 0  bo qua 128,595  worker dang ban 400/400
+   85s  da gui 716,251  ok 715,924  loi 0  bo qua 133,735  worker dang ban 327/400
+
+===== TONG KET M7B1-10000-1000-r3 =====
+Tai dat (offered load) : 10,000 log/s, thuc te ban 10,000 log/s
+Tong so log can gui    : 900,000
+Gui di / OK / loi      : 763,206 / 763,206 / 0
+Bo qua (qua tai phia gui): 136,794   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7B1-10000-1000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7B1-10000-1000-r3.properties

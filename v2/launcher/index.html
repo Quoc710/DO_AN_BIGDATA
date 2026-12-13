@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>V2 experiments</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;background:#f6f7f9;color:#1b1f24}
+header{background:#1f3a5f;color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+main{max-width:1100px;margin:20px auto;padding:0 16px}
+.card{background:#fff;border:1px solid #dde1e6;border-radius:8px;padding:14px 16px;margin-bottom:12px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.grow{flex:1;min-width:260px}
+button{border:1px solid #1f3a5f;background:#1f3a5f;color:#fff;border-radius:6px;padding:6px 14px;cursor:pointer}
+button.alt{background:#fff;color:#1f3a5f}button:disabled{opacity:.4;cursor:default}
+.tag{font-size:12px;border-radius:10px;padding:2px 9px;background:#e8ecf1}
+.running{background:#ffe9b3}.has{background:#d3f0d6}
+pre{background:#101418;color:#d6dde5;padding:10px;border-radius:6px;max-height:320px;overflow:auto;font-size:12px;white-space:pre-wrap}
+table{border-collapse:collapse;margin:6px 0 12px;font-size:13px}td,th{border:1px solid #dde1e6;padding:3px 8px;text-align:right}th{background:#eef1f5}td:first-child,td:nth-child(2),th:first-child{text-align:left}
+code{background:#eef1f5;padding:1px 5px;border-radius:4px;font-size:12px}small{color:#5a6573}
+</style></head><body>
+<header><div><b id="title">V2 experiments</b><br><small style="color:#c8d4e3" id="sub"></small></div>
+<div><select id="lang"><option value="en">English</option><option value="vi">Tiếng Việt</option></select></div></header>
+<main>
+<div class="card" id="warn" style="display:none;background:#fff3cd"></div>
+<div id="list"></div>
+<div class="card" id="logcard" style="display:none"><div class="row"><b id="logt"></b><span class="grow"></span><button class="alt" id="stopbtn"></button></div><pre id="log"></pre></div>
+</main>
+<script>
+const T={en:{title:'V2 experiments (paper sections 5.4 to 5.12)',sub:'Starts the same commands as v2/README.md, one section at a time. Do not use the computer for other work while a section runs.',start:'Start',stop:'Stop',results:'Results',cmd:'Commands',sec:'Section',table:'Table',min:'Seen: about',h:'h',m:'min',nt:'not timed as a whole',not:'not run',has:'has results',running:'running',nowin:'This launcher starts the .bat files and needs Windows. On Mac or Linux run the Python commands in v2/README.md.',confirm:'Start this section? It runs for hours.',log:'Log',elapsed:'elapsed',nores:'No results yet.',files:'CSV files',step:'step'},
+vi:{title:'Thí nghiệm V2 (Mục 5.4 tới 5.12 của bài)',sub:'Chạy đúng các lệnh trong v2/README.md, mỗi lần một mục. Không dùng máy cho việc khác khi đang chạy.',start:'Chạy',stop:'Dừng',results:'Kết quả',cmd:'Lệnh',sec:'Mục',table:'Bảng',min:'Đã thấy: khoảng',h:'giờ',m:'phút',nt:'chưa đo tổng thời gian',not:'chưa chạy',has:'đã có kết quả',running:'đang chạy',nowin:'Trang này chạy các file .bat nên cần Windows. Trên Mac hoặc Linux chạy các lệnh Python trong v2/README.md.',confirm:'Chạy mục này? Mất nhiều giờ.',log:'Nhật ký',elapsed:'đã chạy',nores:'Chưa có kết quả.',files:'File CSV',step:'bước'}};
+let L=localStorage.getItem('lang')||'en',cur=null,data=null;
+const $=id=>document.getElementById(id),t=k=>T[L][k];
+function dur(m){if(m==null)return t('nt');const h=Math.floor(m/60),r=m%60;return (h?h+' '+t('h')+' ':'')+(r?r+' '+t('m'):'')}
+function esc(s){return String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+async function load(){data=await (await fetch('/api/sections')).json();render()}
+function render(){
+ $('title').textContent=t('title');$('sub').textContent=t('sub');$('lang').value=L;
+ $('warn').style.display=data.windows?'none':'block';$('warn').textContent=t('nowin');
+ const busy=!!data.running;let h='';
+ for(const s of data.sections){
+  const st=s.status,lab=st==='running'?t('running'):st==='has results'?t('has'):t('not');
+  h+=`<div class="card"><div class="row"><div class="grow"><b>${t('sec')} ${s.sec}</b> · ${t('table')} ${s.table}<br>${esc(s[L])}<br><small>${t('min')} ${dur(s.minutes)}${s.note?' · '+esc(s.note):''}</small></div>
+  <span class="tag ${st==='running'?'running':st==='has results'?'has':''}">${lab}${st==='running'?' · '+t('step')+' '+data.step+'/'+data.steps+' · '+t('elapsed')+' '+Math.round(data.elapsed/60)+' '+t('m'):''}</span>
+  ${s.commands.length?`<button ${busy||!data.windows?'disabled':''} onclick="go('${s.id}')">${t('start')}</button>`:''}
+  <button class="alt" onclick="res('${s.id}')">${t('results')}</button></div>
+  ${s.commands.length?`<small>${t('cmd')}: ${s.commands.map(c=>'<code>'+esc(c.replace(/^cmd \/c .*?(CHAY[^\\]*)$/,'$1'))+'</code>').join(' → ')}</small>`:''}
+  <div id="r-${s.id}"></div></div>`}
+ $('list').innerHTML=h;
+ const run=data.running;$('logcard').style.display=(run||cur)?'block':'none';
+ if(run)cur=run;$('logt').textContent=t('log')+': '+(cur||'');$('stopbtn').textContent=t('stop');$('stopbtn').disabled=!run;
+}
+async function go(id){if(!confirm(t('confirm')))return;const r=await (await fetch('/api/start',{method:'POST',body:JSON.stringify({id})})).json();if(r.error)alert(r.error);cur=id;await load();tick()}
+$('stopbtn').onclick=async()=>{await fetch('/api/stop',{method:'POST',body:'{}'});await load()};
+async function res(id){const r=await (await fetch('/api/results/'+id)).json();let h='';
+ if(!r.tables||!r.tables.length)h+='<small>'+t('nores')+'</small>';
+ for(const tb of r.tables||[]){h+=`<b>${esc(tb.title)}</b><table><tr>${tb.head.map(x=>'<th>'+esc(x)+'</th>').join('')}</tr>${tb.rows.map(row=>'<tr>'+row.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')}</table>`}
+ if(r.files&&r.files.length)h+=`<small>${t('files')}: ${r.files.length} · <code>${esc(r.dir)}</code></small>`;
+ document.getElementById('r-'+id).innerHTML=h}
+async function tick(){if(!cur)return;const x=await (await fetch('/api/log/'+cur)).text();const p=$('log');const bottom=p.scrollTop+p.clientHeight>=p.scrollHeight-20;p.textContent=x;if(bottom)p.scrollTop=p.scrollHeight}
+$('lang').onchange=e=>{L=e.target.value;localStorage.setItem('lang',L);render()};
+setInterval(async()=>{await load();await tick()},5000);load();
+</script></body></html>

@@ -1,0 +1,60 @@
+ 1:13:22.74 muc 2 HDFS 
+la-elasticsearch
+la-postgres
+la-bench
+Requirement already satisfied: psycopg2-binary in /usr/local/lib/python3.11/site-packages (2.9.9)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+
+[notice] A new release of pip is available: 24.0 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ 1:13:51.39 PG nap 
+Traceback (most recent call last):
+  File "/work/v2/hdfs_run.py", line 173, in <module>
+    {'pg-load': lambda: pg_load(a.host), 'pg-bench': lambda: pg_bench(a.host, a.reps),
+  File "/work/v2/hdfs_run.py", line 173, in <lambda>
+    {'pg-load': lambda: pg_load(a.host), 'pg-bench': lambda: pg_bench(a.host, a.reps),
+                        ^^^^^^^^^^^^^^^
+  File "/work/v2/hdfs_run.py", line 69, in pg_load
+    cur.copy_expert("COPY log_h FROM STDIN WITH (FORMAT csv)", Stream(), size=1 << 20)
+psycopg2.errors.StringDataRightTruncation: value too long for type character varying(255)
+CONTEXT:  COPY log_h, line 118679, column message: "PacketResponder blk_4241467193520768333 2 Exception java.net.SocketTimeoutException: 120000 millis t..."
+
+ 1:14:22.55 PG do 
+nen SELECT 1 p50 0.120 ms
+Q1 tu succeeded (ILIKE, trigram)         p50       3.16 p95       3.65 ket qua 0
+Traceback (most recent call last):
+  File "/work/v2/hdfs_run.py", line 173, in <module>
+    {'pg-load': lambda: pg_load(a.host), 'pg-bench': lambda: pg_bench(a.host, a.reps),
+  File "/work/v2/hdfs_run.py", line 173, in <lambda>
+    {'pg-load': lambda: pg_load(a.host), 'pg-bench': lambda: pg_bench(a.host, a.reps),
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/v2/hdfs_run.py", line 94, in pg_bench
+    cur.execute(sql); rows = cur.fetchall()
+    ^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column "msg_tsv" does not exist
+LINE 1: SELECT count(*) FROM log_h WHERE msg_tsv @@ phraseto_tsquery...
+                                         ^
+
+la-postgres
+ 1:14:23.36 ES nap 
+la-elasticsearch
+  500,000 (15 s)
+  1,000,000 (26 s)
+  1,500,000 (37 s)
+  2,000,000 (47 s)
+  2,500,000 (58 s)
+  3,000,000 (74 s)
+  3,500,000 (84 s)
+  4,000,000 (95 s)
+  4,500,000 (106 s)
+  5,000,000 (118 s)
+nap 118.2 s; forcemerge 9.2 s; docs=5000000; store_bytes=353383522
+ 1:17:01.13 ES do 
+Q1 tu succeeded                client p50     1.66 p95     2.49 | took p50    0.0 | ket qua 101,607
+Q2 cum is added to             client p50     1.47 p95     2.36 | took p50    0.0 | ket qua 1,248,377
+Q3 dem theo level              client p50     2.24 p95     3.04 | took p50    1.0 | ket qua 2
+Q4 dem theo service 1 gio      client p50     8.31 p95    10.56 | took p50    7.0 | ket qua 9
+Q5 100 log WARN moi nhat       client p50     9.26 p95    37.02 | took p50    7.0 | ket qua 100
+la-elasticsearch
+la-bench
+ 1:17:36.78 XONG 

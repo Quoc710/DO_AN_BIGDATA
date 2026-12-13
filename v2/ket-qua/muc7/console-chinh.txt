@@ -1,0 +1,22 @@
+13/12 06:36:52 BAT DAU muc 7: 10 khoi
+13/12 06:36:52 loi-spark-spark-worker: chay (lan thu 1)
+13/12 06:53:12 loi-spark-spark-worker: xong
+13/12 06:53:12 loi-spark-spark-driver: chay (lan thu 1)
+13/12 07:09:31 loi-spark-spark-driver: xong
+13/12 07:09:31 loi-spark-kafka: chay (lan thu 1)
+13/12 07:25:44 loi-spark-kafka: xong
+13/12 07:25:44 loi-spark-es: chay (lan thu 1)
+13/12 07:44:17 loi-spark-es: xong
+13/12 07:44:17 loi-connect-connect: chay (lan thu 1)
+13/12 08:00:43 loi-connect-connect: xong
+13/12 08:00:43 loi-connect-kafka: chay (lan thu 1)
+13/12 08:17:08 loi-connect-kafka: xong
+13/12 08:17:08 loi-connect-es: chay (lan thu 1)
+13/12 08:36:07 loi-connect-es: xong
+13/12 08:36:07 tran-a2: chay (lan thu 1)
+13/12 09:01:37 tran-a2: xong
+13/12 09:01:37 tran-b1: chay (lan thu 1)
+13/12 09:43:45 tran-b1: xong
+13/12 09:43:45 tran-b2: chay (lan thu 1)
+13/12 11:08:53 tran-b2: xong
+13/12 11:08:53 XONG

@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-3000-0-r3: 3,000 log/s trong 90 giay = 270,000 log
+    5s  da gui 14,699  ok 14,650  loi 0  bo qua 302  worker dang ban 49/400
+   10s  da gui 29,698  ok 29,693  loi 0  bo qua 302  worker dang ban 5/400
+   15s  da gui 44,699  ok 44,695  loi 0  bo qua 302  worker dang ban 4/400
+   20s  da gui 59,698  ok 59,695  loi 0  bo qua 302  worker dang ban 3/400
+   25s  da gui 74,698  ok 74,690  loi 0  bo qua 302  worker dang ban 8/400
+   30s  da gui 89,698  ok 89,695  loi 0  bo qua 302  worker dang ban 4/400
+   35s  da gui 104,698  ok 104,693  loi 0  bo qua 302  worker dang ban 5/400
+   40s  da gui 119,699  ok 119,695  loi 0  bo qua 302  worker dang ban 4/400
+   45s  da gui 134,695  ok 134,690  loi 0  bo qua 302  worker dang ban 5/400
+   50s  da gui 149,698  ok 149,603  loi 0  bo qua 302  worker dang ban 95/400
+   55s  da gui 164,698  ok 164,695  loi 0  bo qua 302  worker dang ban 3/400
+   60s  da gui 179,699  ok 179,691  loi 0  bo qua 302  worker dang ban 8/400
+   65s  da gui 194,698  ok 194,695  loi 0  bo qua 302  worker dang ban 3/400
+   70s  da gui 209,698  ok 209,690  loi 0  bo qua 302  worker dang ban 8/400
+   75s  da gui 224,698  ok 224,695  loi 0  bo qua 302  worker dang ban 4/400
+   80s  da gui 239,698  ok 239,695  loi 0  bo qua 302  worker dang ban 3/400
+   85s  da gui 254,698  ok 254,695  loi 0  bo qua 302  worker dang ban 3/400
+   90s  da gui 269,697  ok 269,676  loi 0  bo qua 302  worker dang ban 21/400
+
+===== TONG KET ST-3000-0-r3 =====
+Tai dat (offered load) : 3,000 log/s, thuc te ban 3,000 log/s
+Tong so log can gui    : 270,000
+Gui di / OK / loi      : 269,698 / 269,698 / 0
+Bo qua (qua tai phia gui): 302   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-3000-0-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-3000-0-r3.properties

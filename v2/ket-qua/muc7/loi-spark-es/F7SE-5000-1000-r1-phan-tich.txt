@@ -1,0 +1,2 @@
+{"run_id": "F7SE-5000-1000-r1", "engine": "spark", "fault": "es", "rate": 5000, "expected": 300000, "stored_in_window": 60580, "loss_pct_total": 79.807, "acked_in_window": 298923, "acked_missing": 238343, "n_reprocessed": 0, "n_total_in_index": 199964, "loss_pct_after_ack": 79.7339, "e2e_p50": 926.0, "e2e_p99": 1743.0, "e2e_max": 2107, "n_over_5s": 0, "n_over_30s": 0}
+expected 300000 in window 60580

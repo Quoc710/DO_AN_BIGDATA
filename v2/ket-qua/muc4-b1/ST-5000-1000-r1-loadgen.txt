@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-5000-1000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,029  ok 20,927  loi 0  bo qua 3,970  worker dang ban 104/400
+   10s  da gui 46,029  ok 45,991  loi 0  bo qua 3,970  worker dang ban 38/400
+   15s  da gui 71,015  ok 70,943  loi 0  bo qua 3,984  worker dang ban 73/400
+   20s  da gui 95,982  ok 95,859  loi 0  bo qua 4,019  worker dang ban 123/400
+   25s  da gui 120,981  ok 120,808  loi 0  bo qua 4,019  worker dang ban 173/400
+   30s  da gui 145,980  ok 145,853  loi 0  bo qua 4,019  worker dang ban 127/400
+   35s  da gui 170,914  ok 170,791  loi 0  bo qua 4,086  worker dang ban 123/400
+   40s  da gui 195,914  ok 195,797  loi 0  bo qua 4,086  worker dang ban 117/400
+   45s  da gui 220,914  ok 220,769  loi 0  bo qua 4,086  worker dang ban 145/400
+   50s  da gui 245,914  ok 245,807  loi 0  bo qua 4,086  worker dang ban 107/400
+   55s  da gui 270,914  ok 270,783  loi 0  bo qua 4,086  worker dang ban 131/400
+   60s  da gui 295,913  ok 295,799  loi 0  bo qua 4,086  worker dang ban 114/400
+   65s  da gui 320,914  ok 320,810  loi 0  bo qua 4,086  worker dang ban 104/400
+   70s  da gui 345,773  ok 345,554  loi 0  bo qua 4,227  worker dang ban 219/400
+   75s  da gui 370,755  ok 370,618  loi 0  bo qua 4,244  worker dang ban 137/400
+   80s  da gui 395,756  ok 395,635  loi 0  bo qua 4,244  worker dang ban 121/400
+   85s  da gui 420,756  ok 420,570  loi 0  bo qua 4,244  worker dang ban 186/400
+
+===== TONG KET ST-5000-1000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 445,749 / 445,749 / 0
+Bo qua (qua tai phia gui): 4,251   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-5000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-5000-1000-r1.properties

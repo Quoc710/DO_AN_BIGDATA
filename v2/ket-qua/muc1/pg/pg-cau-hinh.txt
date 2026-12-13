@@ -1,0 +1,18 @@
+server_version=16.12
+shared_buffers=128MB
+jit=on
+max_parallel_workers_per_gather=2
+work_mem=4MB
+maintenance_work_mem=64MB
+log_q_rows=5000000
+index log_q_level_ts bytes=157736960
+index log_q_msg_trgm bytes=273137664
+index log_q_msg_tsv bytes=48447488
+index log_q_pkey bytes=112336896
+index log_q_ts_svc bytes=311730176
+CREATE INDEX log_q_level_ts ON public.log_q USING btree (level, ts)
+CREATE INDEX log_q_msg_trgm ON public.log_q USING gin (message gin_trgm_ops)
+CREATE INDEX log_q_msg_tsv ON public.log_q USING gin (msg_tsv)
+CREATE UNIQUE INDEX log_q_pkey ON public.log_q USING btree (log_id)
+CREATE INDEX log_q_ts_svc ON public.log_q USING btree (ts, service_id)
+table_bytes=1249755136

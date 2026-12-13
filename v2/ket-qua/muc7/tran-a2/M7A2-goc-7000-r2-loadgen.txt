@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7A2-goc-7000-r2: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 21,913  ok 21,513  loi 0  bo qua 12,821  worker dang ban 400/400
+   10s  da gui 51,952  ok 51,552  loi 0  bo qua 17,898  worker dang ban 400/400
+   15s  da gui 86,543  ok 86,519  loi 0  bo qua 18,457  worker dang ban 24/400
+   20s  da gui 121,542  ok 121,527  loi 0  bo qua 18,457  worker dang ban 15/400
+   25s  da gui 156,543  ok 156,525  loi 0  bo qua 18,457  worker dang ban 18/400
+   30s  da gui 191,542  ok 191,527  loi 0  bo qua 18,457  worker dang ban 15/400
+   35s  da gui 226,542  ok 226,520  loi 0  bo qua 18,457  worker dang ban 22/400
+   40s  da gui 261,543  ok 261,530  loi 0  bo qua 18,457  worker dang ban 13/400
+   45s  da gui 296,542  ok 296,525  loi 0  bo qua 18,457  worker dang ban 17/400
+   50s  da gui 331,543  ok 331,530  loi 0  bo qua 18,457  worker dang ban 13/400
+   55s  da gui 366,543  ok 366,422  loi 0  bo qua 18,457  worker dang ban 121/400
+   60s  da gui 401,541  ok 401,528  loi 0  bo qua 18,457  worker dang ban 13/400
+   65s  da gui 436,542  ok 436,523  loi 0  bo qua 18,457  worker dang ban 19/400
+   70s  da gui 471,543  ok 471,527  loi 0  bo qua 18,457  worker dang ban 16/400
+   75s  da gui 506,542  ok 506,529  loi 0  bo qua 18,457  worker dang ban 13/400
+   80s  da gui 541,543  ok 541,526  loi 0  bo qua 18,457  worker dang ban 18/400
+   85s  da gui 576,542  ok 576,528  loi 0  bo qua 18,457  worker dang ban 14/400
+
+===== TONG KET M7A2-goc-7000-r2 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 611,543 / 611,543 / 0
+Bo qua (qua tai phia gui): 18,457   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7A2-goc-7000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7A2-goc-7000-r2.properties

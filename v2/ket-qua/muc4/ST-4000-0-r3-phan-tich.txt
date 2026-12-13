@@ -1,0 +1,6 @@
+s1_http_kafka              n=240000 p50=     1.0 p95=    24.0 p99=    33.0 max=1034
+s5_stored_to_searchable    n=240000 p50=   595.0 p95=  1058.0 p99=  1114.0 max=1184
+e2e_stored                 n=240000 p50=    67.0 p95=   125.0 p99=   155.0 max=1147
+e2e_searchable             n=240000 p50=   663.0 p95=  1132.0 p99=  1200.0 max=1491
+s24_kafka_to_stored        n=240000 p50=    63.0 p95=   120.0 p99=   150.0 max=257
+expected 240000 in window 240000

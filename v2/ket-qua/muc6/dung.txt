@@ -1,0 +1,12 @@
+ 1:07:08.77 dung muc 6 
+la-app
+la-kafka
+la-elasticsearch
+la-spark-master
+la-spark-worker-1
+la-spark-worker-2
+la-bench
+la-postgres
+Error response from daemon: No such container: la-connect
+Error response from daemon: No such container: la-connect
+ 1:07:11.47 XONG 

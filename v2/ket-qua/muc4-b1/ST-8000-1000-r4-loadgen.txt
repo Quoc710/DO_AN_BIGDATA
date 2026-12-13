@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-8000-1000-r4: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 22,759  ok 22,359  loi 0  bo qua 16,995  worker dang ban 400/400
+   10s  da gui 53,176  ok 52,776  loi 0  bo qua 26,699  worker dang ban 400/400
+   15s  da gui 85,971  ok 85,571  loi 0  bo qua 33,868  worker dang ban 400/400
+   20s  da gui 118,718  ok 118,318  loi 0  bo qua 40,883  worker dang ban 400/400
+   25s  da gui 150,826  ok 150,426  loi 0  bo qua 49,067  worker dang ban 400/400
+   30s  da gui 183,467  ok 183,067  loi 0  bo qua 56,435  worker dang ban 400/400
+   35s  da gui 216,691  ok 216,291  loi 0  bo qua 63,145  worker dang ban 400/400
+   40s  da gui 249,078  ok 248,678  loi 0  bo qua 70,782  worker dang ban 400/400
+   45s  da gui 280,948  ok 280,548  loi 0  bo qua 78,934  worker dang ban 400/400
+   50s  da gui 314,089  ok 313,689  loi 0  bo qua 85,908  worker dang ban 400/400
+   55s  da gui 346,771  ok 346,371  loi 0  bo qua 93,160  worker dang ban 400/400
+   60s  da gui 378,204  ok 377,804  loi 0  bo qua 101,723  worker dang ban 400/400
+   65s  da gui 405,329  ok 404,929  loi 0  bo qua 114,274  worker dang ban 400/400
+   70s  da gui 436,169  ok 435,769  loi 0  bo qua 123,678  worker dang ban 400/400
+   75s  da gui 467,965  ok 467,565  loi 0  bo qua 131,790  worker dang ban 400/400
+   80s  da gui 498,890  ok 498,490  loi 0  bo qua 140,711  worker dang ban 400/400
+   85s  da gui 531,543  ok 531,143  loi 0  bo qua 148,286  worker dang ban 400/400
+
+===== TONG KET ST-8000-1000-r4 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 562,350 / 562,350 / 0
+Bo qua (qua tai phia gui): 157,650   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-8000-1000-r4.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-8000-1000-r4.properties

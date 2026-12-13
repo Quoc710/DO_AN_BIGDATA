@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-7000-0-r3: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 23,202  ok 22,828  loi 0  bo qua 11,621  worker dang ban 374/400
+   10s  da gui 54,039  ok 53,641  loi 0  bo qua 15,773  worker dang ban 400/400
+   15s  da gui 86,350  ok 85,950  loi 0  bo qua 18,564  worker dang ban 400/400
+   20s  da gui 117,931  ok 117,531  loi 0  bo qua 21,816  worker dang ban 400/400
+   25s  da gui 150,021  ok 149,621  loi 0  bo qua 24,825  worker dang ban 400/400
+   30s  da gui 182,844  ok 182,444  loi 0  bo qua 26,985  worker dang ban 400/400
+   35s  da gui 215,726  ok 215,326  loi 0  bo qua 29,028  worker dang ban 400/400
+   40s  da gui 248,133  ok 247,761  loi 0  bo qua 31,866  worker dang ban 372/400
+   45s  da gui 281,196  ok 280,796  loi 0  bo qua 33,667  worker dang ban 400/400
+   50s  da gui 314,673  ok 314,274  loi 0  bo qua 35,083  worker dang ban 400/400
+   55s  da gui 346,869  ok 346,469  loi 0  bo qua 37,949  worker dang ban 400/400
+   60s  da gui 378,953  ok 378,564  loi 0  bo qua 41,048  worker dang ban 389/400
+   65s  da gui 410,516  ok 410,116  loi 0  bo qua 44,311  worker dang ban 400/400
+   70s  da gui 442,734  ok 442,334  loi 0  bo qua 46,934  worker dang ban 400/400
+   75s  da gui 473,303  ok 472,903  loi 0  bo qua 51,299  worker dang ban 400/400
+   80s  da gui 505,595  ok 505,196  loi 0  bo qua 54,225  worker dang ban 400/400
+   85s  da gui 539,255  ok 538,855  loi 0  bo qua 55,477  worker dang ban 400/400
+
+===== TONG KET ST-7000-0-r3 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 571,770 / 571,770 / 0
+Bo qua (qua tai phia gui): 58,230   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-7000-0-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-7000-0-r3.properties

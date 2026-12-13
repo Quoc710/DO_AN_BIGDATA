@@ -1,0 +1,28 @@
+{
+  "name": "logs-es-sink",
+  "config": {
+    "connector.class": "io.confluent.connect.elasticsearch.ElasticsearchSinkConnector",
+    "tasks.max": "2",
+    "topics": "logs",
+    "connection.url": "http://elasticsearch:9200",
+    "key.converter": "org.apache.kafka.connect.storage.StringConverter",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "false",
+    "key.ignore": "false",
+    "schema.ignore": "true",
+    "write.method": "INSERT",
+    "behavior.on.malformed.documents": "fail",
+    "batch.size": "500",
+    "max.in.flight.requests": "2",
+    "linger.ms": "100",
+    "flush.timeout.ms": "60000",
+    "max.retries": "5",
+    "retry.backoff.ms": "500",
+    "read.timeout.ms": "60000",
+    "transforms": "ts",
+    "transforms.ts.type": "org.apache.kafka.connect.transforms.InsertField$Value",
+    "transforms.ts.timestamp.field": "kafka_ts",
+    "external.resource.usage": "INDEX",
+    "topic.to.external.resource.mapping": "logs:app-logs-connect"
+  }
+}

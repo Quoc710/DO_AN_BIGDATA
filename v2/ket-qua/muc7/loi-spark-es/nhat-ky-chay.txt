@@ -1,0 +1,30 @@
+07:25:44 Bat container ...
+07:26:24 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+07:26:24 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+07:26:24 Khoi dong Spark voi trigger 1000 ms
+07:27:14 Chay WUF7SE-1000: 1000 log/s, trigger 1000 ms, loi: none
+07:28:47   cho 65 giay de pipeline xa het
+07:29:54 Chay F7SE-5000-1000-r1: 5000 log/s, trigger 1000 ms, loi: es
+07:30:40   [F7SE-5000-1000-r1] GAY LOI es trong 15 giay
+07:31:42   [F7SE-5000-1000-r1] ket thuc phan gay loi
+07:31:42   cho 120 giay de pipeline xa het
+07:33:45   {"run_id": "F7SE-5000-1000-r1", "engine": "spark", "fault": "es", "rate": 5000, "expected": 300000, "stored_in_window": 60580, "loss_pct_total": 79.807, "acked_in_window": 298923, "acked_missing": 238343, "n_reprocessed": 0, "n_total_in_index": 199964, "loss_pct_after_ack": 79.7339, "e2e_p50": 926.0, "e2e_p99": 1743.0, "e2e_max": 2107, "n_over_5s": 0, "n_over_30s": 0}
+07:33:45   expected 300000 in window 60580
+07:34:06 Chay F7SE-5000-1000-r2: 5000 log/s, trigger 1000 ms, loi: es
+07:34:07   job Spark khong con chay, khoi dong lai (checkpoint moi)
+07:34:07 Khoi dong Spark voi trigger 1000 ms
+07:35:42   [F7SE-5000-1000-r2] GAY LOI es trong 15 giay
+07:36:39   [F7SE-5000-1000-r2] ket thuc phan gay loi
+07:36:39   cho 120 giay de pipeline xa het
+07:38:42   {"run_id": "F7SE-5000-1000-r2", "engine": "spark", "fault": "es", "rate": 5000, "expected": 300000, "stored_in_window": 27183, "loss_pct_total": 90.939, "acked_in_window": 299679, "acked_missing": 272496, "n_reprocessed": 0, "n_total_in_index": 172470, "loss_pct_after_ack": 90.9293, "e2e_p50": 7151.0, "e2e_p99": 11499.4, "e2e_max": 12187, "n_over_5s": 22533, "n_over_30s": 0}
+07:38:42   expected 300000 in window 27183
+07:39:03 Chay F7SE-5000-1000-r3: 5000 log/s, trigger 1000 ms, loi: es
+07:39:04   job Spark khong con chay, khoi dong lai (checkpoint moi)
+07:39:04 Khoi dong Spark voi trigger 1000 ms
+07:40:44   [F7SE-5000-1000-r3] GAY LOI es trong 15 giay
+07:41:41   [F7SE-5000-1000-r3] ket thuc phan gay loi
+07:41:41   cho 120 giay de pipeline xa het
+07:43:45   {"run_id": "F7SE-5000-1000-r3", "engine": "spark", "fault": "es", "rate": 5000, "expected": 300000, "stored_in_window": 54248, "loss_pct_total": 81.917, "acked_in_window": 299346, "acked_missing": 245098, "n_reprocessed": 0, "n_total_in_index": 198764, "loss_pct_after_ack": 81.8778, "e2e_p50": 3688.5, "e2e_p99": 7450.0, "e2e_max": 8041, "n_over_5s": 12613, "n_over_30s": 0}
+07:43:45   expected 300000 in window 54248
+07:44:15 Dung cac container da bat
+07:44:17 XONG

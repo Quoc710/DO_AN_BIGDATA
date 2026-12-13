@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-5000-0-r4: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 22,184  ok 22,001  loi 0  bo qua 2,815  worker dang ban 183/400
+   10s  da gui 47,186  ok 47,173  loi 0  bo qua 2,815  worker dang ban 13/400
+   15s  da gui 72,184  ok 72,039  loi 0  bo qua 2,815  worker dang ban 145/400
+   20s  da gui 96,826  ok 96,734  loi 0  bo qua 3,173  worker dang ban 92/400
+   25s  da gui 121,827  ok 121,760  loi 0  bo qua 3,173  worker dang ban 68/400
+   30s  da gui 146,827  ok 146,719  loi 0  bo qua 3,173  worker dang ban 108/400
+   35s  da gui 171,827  ok 171,669  loi 0  bo qua 3,173  worker dang ban 158/400
+   40s  da gui 196,827  ok 196,747  loi 0  bo qua 3,173  worker dang ban 80/400
+   45s  da gui 221,345  ok 221,192  loi 0  bo qua 3,560  worker dang ban 153/400
+   50s  da gui 245,700  ok 245,300  loi 0  bo qua 4,146  worker dang ban 400/400
+   55s  da gui 269,241  ok 268,841  loi 0  bo qua 5,518  worker dang ban 400/400
+   60s  da gui 294,381  ok 294,302  loi 0  bo qua 5,619  worker dang ban 79/400
+   65s  da gui 319,024  ok 318,909  loi 0  bo qua 5,976  worker dang ban 115/400
+   70s  da gui 343,282  ok 343,200  loi 0  bo qua 6,717  worker dang ban 82/400
+   75s  da gui 368,283  ok 367,965  loi 0  bo qua 6,717  worker dang ban 318/400
+   80s  da gui 393,199  ok 393,113  loi 0  bo qua 6,802  worker dang ban 86/400
+   85s  da gui 417,513  ok 417,113  loi 0  bo qua 7,088  worker dang ban 400/400
+
+===== TONG KET ST-5000-0-r4 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 442,608 / 442,608 / 0
+Bo qua (qua tai phia gui): 7,392   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-5000-0-r4.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-5000-0-r4.properties

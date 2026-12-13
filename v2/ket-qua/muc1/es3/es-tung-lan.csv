@@ -1,0 +1,501 @@
+nhan,ma,cau,lan,client_ms,took_ms,ket_qua
+elasticsearch,Q1,Q1 tim chu forbidden,1,18.916,17,80000
+elasticsearch,Q1,Q1 tim chu forbidden,2,2.786,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,3,2.318,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,4,2.555,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,5,2.907,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,6,2.463,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,7,2.460,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,8,2.337,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,9,2.673,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,10,2.563,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,11,2.265,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,12,2.241,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,13,2.461,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,14,2.210,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,15,2.447,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,16,2.515,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,17,2.111,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,18,2.070,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,19,2.919,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,20,2.698,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,21,2.531,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,22,2.542,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,23,2.564,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,24,2.513,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,25,2.484,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,26,2.289,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,27,37.694,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,28,2.961,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,29,2.400,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,30,2.584,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,31,2.390,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,32,2.833,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,33,3.089,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,34,2.885,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,35,2.791,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,36,2.937,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,37,2.897,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,38,2.560,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,39,2.507,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,40,2.413,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,41,2.246,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,42,2.120,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,43,2.889,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,44,2.334,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,45,2.029,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,46,1.994,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,47,2.063,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,48,2.105,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,49,2.368,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,50,2.685,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,51,2.319,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,52,2.300,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,53,37.450,36,80000
+elasticsearch,Q1,Q1 tim chu forbidden,54,2.915,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,55,1.859,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,56,2.065,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,57,2.062,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,58,2.550,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,59,2.167,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,60,2.319,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,61,2.073,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,62,1.586,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,63,1.794,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,64,1.936,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,65,2.180,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,66,1.754,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,67,1.741,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,68,2.139,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,69,2.118,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,70,2.146,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,71,2.133,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,72,2.595,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,73,2.251,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,74,2.417,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,75,2.596,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,76,2.263,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,77,2.328,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,78,2.113,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,79,1.612,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,80,2.106,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,81,2.054,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,82,1.892,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,83,1.924,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,84,2.144,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,85,2.062,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,86,2.103,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,87,2.192,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,88,2.305,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,89,1.952,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,90,24.642,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,91,2.224,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,92,1.803,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,93,2.015,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,94,2.454,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,95,1.819,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,96,1.928,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,97,2.771,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,98,2.114,0,80000
+elasticsearch,Q1,Q1 tim chu forbidden,99,2.096,1,80000
+elasticsearch,Q1,Q1 tim chu forbidden,100,2.473,1,80000
+elasticsearch,Q2,Q2 tim cum error state,1,35.363,33,1347500
+elasticsearch,Q2,Q2 tim cum error state,2,80.750,79,1347500
+elasticsearch,Q2,Q2 tim cum error state,3,2.849,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,4,2.017,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,5,1.947,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,6,2.094,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,7,1.905,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,8,1.757,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,9,1.764,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,10,2.268,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,11,1.980,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,12,1.862,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,13,1.977,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,14,1.900,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,15,1.612,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,16,30.293,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,17,2.316,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,18,1.931,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,19,1.317,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,20,1.791,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,21,36.228,34,1347500
+elasticsearch,Q2,Q2 tim cum error state,22,2.665,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,23,2.299,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,24,2.123,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,25,2.083,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,26,1.694,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,27,2.497,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,28,2.377,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,29,2.369,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,30,1.862,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,31,1.962,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,32,1.694,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,33,1.485,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,34,1.687,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,35,8.277,6,1347500
+elasticsearch,Q2,Q2 tim cum error state,36,2.298,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,37,18.573,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,38,1.582,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,39,1.465,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,40,1.633,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,41,1.601,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,42,2.221,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,43,1.712,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,44,1.628,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,45,1.690,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,46,2.029,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,47,1.833,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,48,1.876,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,49,2.054,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,50,1.708,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,51,2.140,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,52,1.766,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,53,1.745,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,54,1.514,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,55,1.223,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,56,1.490,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,57,1.569,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,58,1.860,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,59,1.571,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,60,1.496,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,61,1.784,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,62,2.056,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,63,1.807,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,64,1.606,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,65,1.836,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,66,1.766,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,67,1.684,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,68,1.762,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,69,1.850,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,70,1.876,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,71,1.438,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,72,1.585,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,73,1.978,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,74,2.117,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,75,2.249,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,76,2.122,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,77,1.713,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,78,1.449,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,79,1.457,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,80,1.732,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,81,2.122,1,1347500
+elasticsearch,Q2,Q2 tim cum error state,82,1.767,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,83,1.262,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,84,1.287,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,85,1.520,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,86,1.486,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,87,1.470,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,88,1.278,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,89,1.779,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,90,1.706,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,91,1.441,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,92,6.452,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,93,1.359,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,94,1.385,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,95,1.338,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,96,1.476,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,97,1.698,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,98,1.802,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,99,1.184,0,1347500
+elasticsearch,Q2,Q2 tim cum error state,100,1.408,0,1347500
+elasticsearch,Q3,Q3 dem theo level,1,3.081,1,2
+elasticsearch,Q3,Q3 dem theo level,2,3.370,2,2
+elasticsearch,Q3,Q3 dem theo level,3,3.158,1,2
+elasticsearch,Q3,Q3 dem theo level,4,3.158,1,2
+elasticsearch,Q3,Q3 dem theo level,5,2.678,1,2
+elasticsearch,Q3,Q3 dem theo level,6,2.423,1,2
+elasticsearch,Q3,Q3 dem theo level,7,2.589,1,2
+elasticsearch,Q3,Q3 dem theo level,8,2.203,1,2
+elasticsearch,Q3,Q3 dem theo level,9,3.056,1,2
+elasticsearch,Q3,Q3 dem theo level,10,2.913,1,2
+elasticsearch,Q3,Q3 dem theo level,11,2.520,1,2
+elasticsearch,Q3,Q3 dem theo level,12,2.484,1,2
+elasticsearch,Q3,Q3 dem theo level,13,2.212,1,2
+elasticsearch,Q3,Q3 dem theo level,14,2.813,1,2
+elasticsearch,Q3,Q3 dem theo level,15,2.372,1,2
+elasticsearch,Q3,Q3 dem theo level,16,2.145,1,2
+elasticsearch,Q3,Q3 dem theo level,17,2.274,1,2
+elasticsearch,Q3,Q3 dem theo level,18,4.275,3,2
+elasticsearch,Q3,Q3 dem theo level,19,3.131,1,2
+elasticsearch,Q3,Q3 dem theo level,20,2.491,1,2
+elasticsearch,Q3,Q3 dem theo level,21,2.843,1,2
+elasticsearch,Q3,Q3 dem theo level,22,3.041,1,2
+elasticsearch,Q3,Q3 dem theo level,23,2.903,1,2
+elasticsearch,Q3,Q3 dem theo level,24,2.718,1,2
+elasticsearch,Q3,Q3 dem theo level,25,2.491,1,2
+elasticsearch,Q3,Q3 dem theo level,26,2.643,1,2
+elasticsearch,Q3,Q3 dem theo level,27,2.726,1,2
+elasticsearch,Q3,Q3 dem theo level,28,2.293,1,2
+elasticsearch,Q3,Q3 dem theo level,29,2.477,1,2
+elasticsearch,Q3,Q3 dem theo level,30,2.294,1,2
+elasticsearch,Q3,Q3 dem theo level,31,2.010,1,2
+elasticsearch,Q3,Q3 dem theo level,32,1.916,1,2
+elasticsearch,Q3,Q3 dem theo level,33,2.400,1,2
+elasticsearch,Q3,Q3 dem theo level,34,2.208,1,2
+elasticsearch,Q3,Q3 dem theo level,35,2.396,1,2
+elasticsearch,Q3,Q3 dem theo level,36,3.049,1,2
+elasticsearch,Q3,Q3 dem theo level,37,2.617,1,2
+elasticsearch,Q3,Q3 dem theo level,38,2.852,1,2
+elasticsearch,Q3,Q3 dem theo level,39,3.014,1,2
+elasticsearch,Q3,Q3 dem theo level,40,2.733,1,2
+elasticsearch,Q3,Q3 dem theo level,41,2.443,1,2
+elasticsearch,Q3,Q3 dem theo level,42,2.366,1,2
+elasticsearch,Q3,Q3 dem theo level,43,2.397,1,2
+elasticsearch,Q3,Q3 dem theo level,44,2.289,1,2
+elasticsearch,Q3,Q3 dem theo level,45,2.038,1,2
+elasticsearch,Q3,Q3 dem theo level,46,2.500,1,2
+elasticsearch,Q3,Q3 dem theo level,47,2.805,1,2
+elasticsearch,Q3,Q3 dem theo level,48,2.280,1,2
+elasticsearch,Q3,Q3 dem theo level,49,2.971,1,2
+elasticsearch,Q3,Q3 dem theo level,50,20.976,19,2
+elasticsearch,Q3,Q3 dem theo level,51,2.791,1,2
+elasticsearch,Q3,Q3 dem theo level,52,2.474,1,2
+elasticsearch,Q3,Q3 dem theo level,53,2.678,1,2
+elasticsearch,Q3,Q3 dem theo level,54,2.316,1,2
+elasticsearch,Q3,Q3 dem theo level,55,2.358,1,2
+elasticsearch,Q3,Q3 dem theo level,56,2.526,1,2
+elasticsearch,Q3,Q3 dem theo level,57,2.317,1,2
+elasticsearch,Q3,Q3 dem theo level,58,2.703,1,2
+elasticsearch,Q3,Q3 dem theo level,59,2.615,1,2
+elasticsearch,Q3,Q3 dem theo level,60,2.379,1,2
+elasticsearch,Q3,Q3 dem theo level,61,2.894,1,2
+elasticsearch,Q3,Q3 dem theo level,62,2.785,1,2
+elasticsearch,Q3,Q3 dem theo level,63,2.537,1,2
+elasticsearch,Q3,Q3 dem theo level,64,2.706,1,2
+elasticsearch,Q3,Q3 dem theo level,65,2.420,1,2
+elasticsearch,Q3,Q3 dem theo level,66,2.876,1,2
+elasticsearch,Q3,Q3 dem theo level,67,2.420,1,2
+elasticsearch,Q3,Q3 dem theo level,68,2.227,1,2
+elasticsearch,Q3,Q3 dem theo level,69,2.665,1,2
+elasticsearch,Q3,Q3 dem theo level,70,2.211,1,2
+elasticsearch,Q3,Q3 dem theo level,71,1.937,1,2
+elasticsearch,Q3,Q3 dem theo level,72,2.482,1,2
+elasticsearch,Q3,Q3 dem theo level,73,1.997,1,2
+elasticsearch,Q3,Q3 dem theo level,74,1.926,1,2
+elasticsearch,Q3,Q3 dem theo level,75,2.201,1,2
+elasticsearch,Q3,Q3 dem theo level,76,2.310,1,2
+elasticsearch,Q3,Q3 dem theo level,77,1.988,1,2
+elasticsearch,Q3,Q3 dem theo level,78,2.192,1,2
+elasticsearch,Q3,Q3 dem theo level,79,2.121,1,2
+elasticsearch,Q3,Q3 dem theo level,80,1.923,1,2
+elasticsearch,Q3,Q3 dem theo level,81,2.206,1,2
+elasticsearch,Q3,Q3 dem theo level,82,2.705,1,2
+elasticsearch,Q3,Q3 dem theo level,83,2.733,1,2
+elasticsearch,Q3,Q3 dem theo level,84,2.345,1,2
+elasticsearch,Q3,Q3 dem theo level,85,1.984,1,2
+elasticsearch,Q3,Q3 dem theo level,86,1.959,1,2
+elasticsearch,Q3,Q3 dem theo level,87,12.902,11,2
+elasticsearch,Q3,Q3 dem theo level,88,2.218,1,2
+elasticsearch,Q3,Q3 dem theo level,89,2.143,1,2
+elasticsearch,Q3,Q3 dem theo level,90,2.262,1,2
+elasticsearch,Q3,Q3 dem theo level,91,2.299,1,2
+elasticsearch,Q3,Q3 dem theo level,92,2.501,1,2
+elasticsearch,Q3,Q3 dem theo level,93,2.857,1,2
+elasticsearch,Q3,Q3 dem theo level,94,2.582,1,2
+elasticsearch,Q3,Q3 dem theo level,95,2.377,1,2
+elasticsearch,Q3,Q3 dem theo level,96,2.036,1,2
+elasticsearch,Q3,Q3 dem theo level,97,1.807,1,2
+elasticsearch,Q3,Q3 dem theo level,98,2.297,1,2
+elasticsearch,Q3,Q3 dem theo level,99,2.115,1,2
+elasticsearch,Q3,Q3 dem theo level,100,2.819,1,2
+elasticsearch,Q4,Q4 dem theo service 1 ngay,1,27.989,26,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,2,29.685,28,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,3,56.609,55,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,4,26.985,25,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,5,53.768,52,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,6,25.159,23,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,7,18.799,17,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,8,5.603,4,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,9,5.837,4,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,10,5.955,4,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,11,31.656,30,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,12,5.981,4,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,13,4.697,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,14,5.222,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,15,4.804,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,16,5.183,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,17,4.697,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,18,5.248,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,19,5.423,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,20,5.150,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,21,4.809,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,22,4.502,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,23,4.418,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,24,5.085,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,25,38.166,36,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,26,4.155,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,27,4.887,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,28,4.968,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,29,4.530,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,30,4.752,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,31,4.146,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,32,4.263,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,33,4.477,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,34,4.534,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,35,4.786,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,36,4.519,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,37,3.821,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,38,4.012,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,39,4.400,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,40,36.715,35,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,41,4.422,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,42,3.906,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,43,4.189,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,44,4.240,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,45,4.474,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,46,4.549,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,47,4.741,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,48,4.478,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,49,4.455,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,50,4.579,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,51,3.895,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,52,4.304,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,53,4.344,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,54,4.203,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,55,4.515,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,56,4.027,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,57,31.062,29,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,58,4.730,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,59,4.986,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,60,4.732,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,61,4.958,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,62,4.111,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,63,3.756,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,64,3.563,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,65,3.620,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,66,4.285,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,67,4.267,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,68,3.609,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,69,3.685,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,70,3.992,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,71,4.182,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,72,4.531,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,73,3.989,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,74,4.067,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,75,4.362,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,76,4.024,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,77,19.295,17,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,78,4.661,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,79,4.302,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,80,4.704,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,81,4.455,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,82,4.464,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,83,5.501,4,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,84,4.985,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,85,4.794,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,86,4.305,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,87,4.190,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,88,4.425,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,89,3.721,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,90,3.835,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,91,4.560,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,92,4.305,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,93,30.129,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,94,4.477,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,95,4.373,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,96,4.023,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,97,3.719,2,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,98,4.205,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,99,4.417,3,6
+elasticsearch,Q4,Q4 dem theo service 1 ngay,100,4.015,2,6
+elasticsearch,Q5,Q5 100 log error moi nhat,1,51.658,13,100
+elasticsearch,Q5,Q5 100 log error moi nhat,2,15.057,12,100
+elasticsearch,Q5,Q5 100 log error moi nhat,3,16.501,14,100
+elasticsearch,Q5,Q5 100 log error moi nhat,4,17.450,15,100
+elasticsearch,Q5,Q5 100 log error moi nhat,5,52.811,15,100
+elasticsearch,Q5,Q5 100 log error moi nhat,6,18.864,16,100
+elasticsearch,Q5,Q5 100 log error moi nhat,7,17.271,15,100
+elasticsearch,Q5,Q5 100 log error moi nhat,8,51.223,49,100
+elasticsearch,Q5,Q5 100 log error moi nhat,9,16.694,14,100
+elasticsearch,Q5,Q5 100 log error moi nhat,10,12.088,10,100
+elasticsearch,Q5,Q5 100 log error moi nhat,11,11.294,9,100
+elasticsearch,Q5,Q5 100 log error moi nhat,12,12.013,10,100
+elasticsearch,Q5,Q5 100 log error moi nhat,13,11.854,9,100
+elasticsearch,Q5,Q5 100 log error moi nhat,14,42.304,40,100
+elasticsearch,Q5,Q5 100 log error moi nhat,15,12.963,10,100
+elasticsearch,Q5,Q5 100 log error moi nhat,16,16.993,14,100
+elasticsearch,Q5,Q5 100 log error moi nhat,17,20.502,15,100
+elasticsearch,Q5,Q5 100 log error moi nhat,18,41.429,38,100
+elasticsearch,Q5,Q5 100 log error moi nhat,19,15.567,12,100
+elasticsearch,Q5,Q5 100 log error moi nhat,20,15.863,12,100
+elasticsearch,Q5,Q5 100 log error moi nhat,21,13.616,10,100
+elasticsearch,Q5,Q5 100 log error moi nhat,22,65.827,62,100
+elasticsearch,Q5,Q5 100 log error moi nhat,23,16.051,13,100
+elasticsearch,Q5,Q5 100 log error moi nhat,24,18.431,15,100
+elasticsearch,Q5,Q5 100 log error moi nhat,25,15.087,12,100
+elasticsearch,Q5,Q5 100 log error moi nhat,26,42.606,40,100
+elasticsearch,Q5,Q5 100 log error moi nhat,27,20.766,18,100
+elasticsearch,Q5,Q5 100 log error moi nhat,28,14.539,11,100
+elasticsearch,Q5,Q5 100 log error moi nhat,29,13.864,11,100
+elasticsearch,Q5,Q5 100 log error moi nhat,30,12.125,10,100
+elasticsearch,Q5,Q5 100 log error moi nhat,31,37.646,35,100
+elasticsearch,Q5,Q5 100 log error moi nhat,32,10.379,8,100
+elasticsearch,Q5,Q5 100 log error moi nhat,33,9.830,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,34,10.060,8,100
+elasticsearch,Q5,Q5 100 log error moi nhat,35,9.762,8,100
+elasticsearch,Q5,Q5 100 log error moi nhat,36,9.644,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,37,9.856,8,100
+elasticsearch,Q5,Q5 100 log error moi nhat,38,39.246,37,100
+elasticsearch,Q5,Q5 100 log error moi nhat,39,9.299,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,40,9.560,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,41,9.439,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,42,8.912,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,43,9.674,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,44,9.527,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,45,9.082,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,46,36.216,34,100
+elasticsearch,Q5,Q5 100 log error moi nhat,47,9.552,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,48,9.222,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,49,9.202,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,50,8.824,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,51,8.964,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,52,8.766,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,53,9.514,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,54,35.193,33,100
+elasticsearch,Q5,Q5 100 log error moi nhat,55,9.069,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,56,9.975,8,100
+elasticsearch,Q5,Q5 100 log error moi nhat,57,9.472,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,58,8.985,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,59,8.997,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,60,8.619,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,61,9.655,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,62,35.290,33,100
+elasticsearch,Q5,Q5 100 log error moi nhat,63,8.789,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,64,9.356,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,65,8.849,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,66,9.004,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,67,36.958,35,100
+elasticsearch,Q5,Q5 100 log error moi nhat,68,9.150,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,69,19.229,17,100
+elasticsearch,Q5,Q5 100 log error moi nhat,70,9.339,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,71,9.002,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,72,9.331,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,73,9.303,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,74,9.110,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,75,8.697,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,76,47.286,45,100
+elasticsearch,Q5,Q5 100 log error moi nhat,77,8.874,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,78,8.600,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,79,9.108,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,80,8.621,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,81,9.080,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,82,9.534,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,83,12.024,10,100
+elasticsearch,Q5,Q5 100 log error moi nhat,84,31.744,30,100
+elasticsearch,Q5,Q5 100 log error moi nhat,85,8.942,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,86,11.232,9,100
+elasticsearch,Q5,Q5 100 log error moi nhat,87,9.867,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,88,9.043,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,89,8.585,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,90,9.142,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,91,8.747,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,92,9.280,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,93,19.835,18,100
+elasticsearch,Q5,Q5 100 log error moi nhat,94,8.915,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,95,9.385,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,96,8.800,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,97,9.111,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,98,10.035,8,100
+elasticsearch,Q5,Q5 100 log error moi nhat,99,9.592,7,100
+elasticsearch,Q5,Q5 100 log error moi nhat,100,9.756,7,100

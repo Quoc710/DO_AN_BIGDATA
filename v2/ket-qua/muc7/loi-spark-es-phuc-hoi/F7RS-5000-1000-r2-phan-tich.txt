@@ -1,0 +1,2 @@
+{"run_id": "F7RS-5000-1000-r2", "engine": "spark", "fault": "es", "rate": 5000, "expected": 300000, "stored_in_window": 298621, "loss_pct_total": 0.46, "acked_in_window": 298621, "acked_missing": 0, "n_reprocessed": 4476, "n_total_in_index": 443880, "loss_pct_after_ack": 0.0, "e2e_p50": 72826.0, "e2e_p99": 105043.8, "e2e_max": 108883, "n_over_5s": 239717, "n_over_30s": 239717}
+expected 300000 in window 298621

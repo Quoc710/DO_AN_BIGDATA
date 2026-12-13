@@ -1,0 +1,50 @@
+ 0:36:28.33 PostgreSQL: VACUUM, do phia client 
+la-elasticsearch
+la-postgres
+Timing is on.
+SET
+Time: 0.265 ms
+VACUUM
+Time: 3513.934 ms (00:03.514)
+    chi_muc     | kich_thuoc 
+----------------+------------
+ log_q_level_ts | 150 MB
+ log_q_msg_trgm | 260 MB
+ log_q_msg_tsv  | 46 MB
+ log_q_pkey     | 107 MB
+ log_q_ts_svc   | 297 MB
+(5 rows)
+
+Time: 19.074 ms
+ so_dong |  bang   | chi_muc 
+---------+---------+---------
+ 5000000 | 1192 MB | 862 MB
+(1 row)
+
+Time: 1421.913 ms (00:01.422)
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\v2\pg_query_bench.py", line 70, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Desktop\BigData\DO_AN_BIGDATA\v2\pg_query_bench.py", line 28, in main
+    con = psycopg2.connect(host=a.host, port=5432, user='loguser', password='logpass', dbname='logdb')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\Python\Python311\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "loguser"
+connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "loguser"
+
+la-postgres
+ 0:36:58.97 Elasticsearch: do lai phia client 
+la-elasticsearch
+nodelay=False: GET / p50=1.59 ms; POST match_none p50=4.47 ms
+nodelay=True: GET / p50=2.70 ms; POST match_none p50=5.47 ms
+segments=1; indices=[{'health': 'green', 'status': 'open', 'index': 'log_q', 'uuid': 'YqCLcnE8SaiLWDtO6K7C3A', 'pri': '1', 'rep': '0', 'docs.count': '5000000', 'docs.deleted': '0', 'store.size': '259418585', 'pri.store.size': '259418585', 'dataset.size': '259418585'}]
+docs=5000000 store_mb=247.4
+Q1 tim chu forbidden           client p50     4.25 p95    16.65 | took p50    1.0 | ket qua 80,000
+Q2 tim cum error state         client p50     3.56 p95    34.68 | took p50    1.0 | ket qua 1,347,500
+Q3 dem theo level              client p50     4.64 p95     4.98 | took p50    2.0 | ket qua 2
+Q4 dem theo service 1 ngay     client p50     6.93 p95    48.72 | took p50    4.0 | ket qua 6
+Q5 100 log error moi nhat      client p50    12.59 p95    53.48 | took p50    9.0 | ket qua 100
+la-elasticsearch
+ 0:38:04.06 XONG 

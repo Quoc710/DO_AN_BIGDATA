@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M7A2-goc-8000-r2: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 23,530  ok 23,130  loi 0  bo qua 16,289  worker dang ban 400/400
+   10s  da gui 53,097  ok 52,697  loi 0  bo qua 26,900  worker dang ban 400/400
+   15s  da gui 87,762  ok 87,363  loi 0  bo qua 32,008  worker dang ban 400/400
+   20s  da gui 127,776  ok 127,647  loi 0  bo qua 32,224  worker dang ban 129/400
+   25s  da gui 167,607  ok 167,568  loi 0  bo qua 32,392  worker dang ban 39/400
+   30s  da gui 207,490  ok 207,475  loi 0  bo qua 32,511  worker dang ban 16/400
+   35s  da gui 247,489  ok 247,471  loi 0  bo qua 32,511  worker dang ban 19/400
+   40s  da gui 287,490  ok 287,454  loi 0  bo qua 32,511  worker dang ban 36/400
+   45s  da gui 327,423  ok 327,368  loi 0  bo qua 32,511  worker dang ban 55/400
+   50s  da gui 367,488  ok 367,456  loi 0  bo qua 32,511  worker dang ban 32/400
+   55s  da gui 407,489  ok 407,468  loi 0  bo qua 32,511  worker dang ban 21/400
+   60s  da gui 447,489  ok 447,469  loi 0  bo qua 32,511  worker dang ban 20/400
+   65s  da gui 487,489  ok 487,473  loi 0  bo qua 32,511  worker dang ban 16/400
+   70s  da gui 527,489  ok 527,467  loi 0  bo qua 32,511  worker dang ban 23/400
+   75s  da gui 567,487  ok 567,454  loi 0  bo qua 32,511  worker dang ban 33/400
+   80s  da gui 607,024  ok 607,004  loi 0  bo qua 32,976  worker dang ban 20/400
+   85s  da gui 647,023  ok 647,003  loi 0  bo qua 32,976  worker dang ban 20/400
+
+===== TONG KET M7A2-goc-8000-r2 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 687,024 / 687,024 / 0
+Bo qua (qua tai phia gui): 32,976   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M7A2-goc-8000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M7A2-goc-8000-r2.properties

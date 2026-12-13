@@ -1,0 +1,2 @@
+{"run_id": "F7SW-5000-1000-r1", "engine": "spark", "fault": "spark-worker", "rate": 5000, "expected": 300000, "stored_in_window": 298375, "loss_pct_total": 0.542, "acked_in_window": 298375, "acked_missing": 0, "n_reprocessed": 0, "n_total_in_index": 434947, "loss_pct_after_ack": 0.0, "e2e_p50": 1332.0, "e2e_p99": 16100.3, "e2e_max": 17604, "n_over_5s": 73203, "n_over_30s": 0}
+expected 300000 in window 298375

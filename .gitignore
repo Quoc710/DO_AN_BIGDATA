@@ -23,3 +23,11 @@ ket-qua-cong-cu/*/runs/
 __pycache__/
 *.pyc
 /results.csv
+
+# V2: raw per-run load generator files are too large (about 15 GB); summary CSVs are kept
+v2/ket-qua/**/runs/
+v2/data/hdfs_5m.log.gz
+v2/**/*.bak*
+v2/_git-*.txt
+v2/GIT-*.bat
+v2/muc7/bat-nham-vi-tri.txt

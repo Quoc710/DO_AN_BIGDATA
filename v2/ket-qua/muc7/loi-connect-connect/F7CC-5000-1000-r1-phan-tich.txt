@@ -1,0 +1,2 @@
+{"run_id": "F7CC-5000-1000-r1", "engine": "connect", "fault": "connect", "rate": 5000, "expected": 300000, "stored_in_window": 299549, "loss_pct_total": 0.15, "acked_in_window": 299549, "acked_missing": 0, "n_reprocessed": 299549, "n_total_in_index": 434975, "loss_pct_after_ack": 0.0, "e2e_p50": 27412.0, "e2e_p99": 52890.0, "e2e_max": 53438, "n_over_5s": 232016, "n_over_30s": 133911}
+expected 300000 in window 299549

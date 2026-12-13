@@ -1,0 +1,28 @@
+00:37:34 Bat container ...
+00:38:16 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+00:38:16 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+00:38:16 Khoi dong Kafka Connect (B2)
+00:38:47 201
+00:38:48   RUNNING ['RUNNING', 'RUNNING']
+00:39:18 Chay WUM6B2-1000: 1000 log/s, trigger 1000 ms
+00:40:51   cho 65 giay de pipeline xa het
+00:41:57 Chay M6B2-5000-1000-r1: 5000 log/s, trigger 1000 ms
+00:43:30   cho 65 giay de pipeline xa het
+00:44:36   expected 300000 in window 0
+00:44:57 Chay M6B2-5000-1000-r2: 5000 log/s, trigger 1000 ms
+00:46:30   cho 65 giay de pipeline xa het
+00:47:36   expected 300000 in window 0
+00:47:56 Chay M6B2-6000-1000-r1: 6000 log/s, trigger 1000 ms
+00:49:29   cho 65 giay de pipeline xa het
+00:50:36   expected 360000 in window 0
+00:50:56 Chay M6B2-6000-1000-r2: 6000 log/s, trigger 1000 ms
+00:52:29   cho 65 giay de pipeline xa het
+00:53:35   expected 360000 in window 0
+00:53:56 Chay M6B2-7000-1000-r1: 7000 log/s, trigger 1000 ms
+00:55:29   cho 65 giay de pipeline xa het
+00:56:35   expected 420000 in window 0
+00:56:55 Chay M6B2-7000-1000-r2: 7000 log/s, trigger 1000 ms
+00:58:28   cho 65 giay de pipeline xa het
+00:59:35   expected 420000 in window 0
+01:00:01 Dung cac container da bat
+01:00:03 XONG

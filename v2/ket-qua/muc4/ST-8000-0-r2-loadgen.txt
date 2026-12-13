@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-8000-0-r2: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 21,333  ok 20,933  loi 0  bo qua 18,505  worker dang ban 400/400
+   10s  da gui 52,446  ok 52,047  loi 0  bo qua 27,388  worker dang ban 400/400
+   15s  da gui 85,259  ok 84,859  loi 0  bo qua 34,515  worker dang ban 400/400
+   20s  da gui 117,683  ok 117,283  loi 0  bo qua 42,011  worker dang ban 400/400
+   25s  da gui 148,875  ok 148,475  loi 0  bo qua 50,771  worker dang ban 400/400
+   30s  da gui 181,639  ok 181,240  loi 0  bo qua 58,062  worker dang ban 400/400
+   35s  da gui 215,590  ok 215,190  loi 0  bo qua 64,022  worker dang ban 400/400
+   40s  da gui 247,109  ok 246,709  loi 0  bo qua 72,603  worker dang ban 400/400
+   45s  da gui 278,976  ok 278,576  loi 0  bo qua 80,680  worker dang ban 400/400
+   50s  da gui 312,488  ok 312,088  loi 0  bo qua 87,159  worker dang ban 400/400
+   55s  da gui 344,604  ok 344,204  loi 0  bo qua 95,245  worker dang ban 400/400
+   60s  da gui 377,296  ok 376,896  loi 0  bo qua 102,444  worker dang ban 400/400
+   65s  da gui 409,999  ok 409,599  loi 0  bo qua 109,638  worker dang ban 400/400
+   70s  da gui 442,938  ok 442,538  loi 0  bo qua 116,805  worker dang ban 400/400
+   75s  da gui 474,952  ok 474,552  loi 0  bo qua 124,664  worker dang ban 400/400
+   80s  da gui 506,144  ok 505,744  loi 0  bo qua 133,579  worker dang ban 400/400
+   85s  da gui 538,860  ok 538,460  loi 0  bo qua 140,784  worker dang ban 400/400
+
+===== TONG KET ST-8000-0-r2 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 572,724 / 572,724 / 0
+Bo qua (qua tai phia gui): 147,276   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-8000-0-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-8000-0-r2.properties

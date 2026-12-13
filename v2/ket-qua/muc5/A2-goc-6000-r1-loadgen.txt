@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-goc-6000-r1: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 21,992  ok 21,592  loi 0  bo qua 7,835  worker dang ban 400/400
+   10s  da gui 51,486  ok 51,093  loi 0  bo qua 8,513  worker dang ban 394/400
+   15s  da gui 81,122  ok 80,737  loi 0  bo qua 8,878  worker dang ban 385/400
+   20s  da gui 111,063  ok 110,736  loi 0  bo qua 8,937  worker dang ban 327/400
+   25s  da gui 140,639  ok 140,356  loi 0  bo qua 9,361  worker dang ban 283/400
+   30s  da gui 170,638  ok 170,349  loi 0  bo qua 9,361  worker dang ban 289/400
+   35s  da gui 200,557  ok 200,315  loi 0  bo qua 9,442  worker dang ban 242/400
+   40s  da gui 230,361  ok 230,012  loi 0  bo qua 9,639  worker dang ban 349/400
+   45s  da gui 260,084  ok 259,747  loi 0  bo qua 9,916  worker dang ban 337/400
+   50s  da gui 289,947  ok 289,634  loi 0  bo qua 10,052  worker dang ban 313/400
+   55s  da gui 319,859  ok 319,582  loi 0  bo qua 10,141  worker dang ban 277/400
+   60s  da gui 349,818  ok 349,551  loi 0  bo qua 10,181  worker dang ban 267/400
+   65s  da gui 379,497  ok 379,178  loi 0  bo qua 10,502  worker dang ban 319/400
+   70s  da gui 409,323  ok 408,980  loi 0  bo qua 10,676  worker dang ban 343/400
+   75s  da gui 439,321  ok 439,054  loi 0  bo qua 10,678  worker dang ban 267/400
+   80s  da gui 469,031  ok 468,784  loi 0  bo qua 10,969  worker dang ban 247/400
+   85s  da gui 498,989  ok 498,729  loi 0  bo qua 11,011  worker dang ban 260/400
+
+===== TONG KET A2-goc-6000-r1 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 528,870 / 528,870 / 0
+Bo qua (qua tai phia gui): 11,130   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-goc-6000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-goc-6000-r1.properties

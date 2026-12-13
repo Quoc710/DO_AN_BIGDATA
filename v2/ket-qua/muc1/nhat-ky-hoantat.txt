@@ -1,0 +1,28 @@
+ 0:57:45.14 Q3 va do lai ES 
+la-elasticsearch
+la-postgres
+la-bench
+A client, mac dinh (song song 2 worker)                 p50    688.9 ms  min    627.0  max    819.9
+B client, max_parallel_workers_per_gather=0             p50    430.2 ms  min    426.2  max    606.6
+Finalize GroupAggregate  (cost=1000.46..134307.11 rows=2 width=14)
+  Group Key: level
+  ->  Gather Merge  (cost=1000.46..134307.07 rows=4 width=14)
+        Workers Planned: 2
+        ->  Partial GroupAggregate  (cost=0.43..133306.59 rows=2 width=14)
+              Group Key: level
+C kieu V1: DO block EXECUTE, do trong may chu           p50    678.2 ms  min    620.1  max    780.9
+la-postgres
+ 0:58:42.55 Elasticsearch 100 lan 
+la-elasticsearch
+nodelay=False: GET / p50=0.75 ms; POST match_none p50=2.56 ms
+nodelay=True: GET / p50=0.53 ms; POST match_none p50=1.99 ms
+segments=1; indices=[{'health': 'green', 'status': 'open', 'index': 'log_q', 'uuid': 'YqCLcnE8SaiLWDtO6K7C3A', 'pri': '1', 'rep': '0', 'docs.count': '5000000', 'docs.deleted': '0', 'store.size': '259418585', 'pri.store.size': '259418585', 'dataset.size': '259418585'}]
+docs=5000000 store_mb=247.4
+Q1 tim chu forbidden           client p50     2.32 p95     2.97 | took p50    1.0 | ket qua 80,000
+Q2 tim cum error state         client p50     1.77 p95     8.79 | took p50    0.0 | ket qua 1,347,500
+Q3 dem theo level              client p50     2.48 p95     3.16 | took p50    1.0 | ket qua 2
+Q4 dem theo service 1 ngay     client p50     4.49 p95    31.09 | took p50    3.0 | ket qua 6
+Q5 100 log error moi nhat      client p50     9.76 p95    42.84 | took p50    7.0 | ket qua 100
+la-elasticsearch
+la-bench
+ 1:00:18.81 XONG 

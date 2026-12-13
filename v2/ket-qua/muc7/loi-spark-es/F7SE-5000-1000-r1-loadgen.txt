@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=F7SE-5000-1000-r1: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 17,119  ok 16,722  loi 0  bo qua 7,784  worker dang ban 398/400
+   10s  da gui 40,739  ok 40,603  loi 0  bo qua 9,260  worker dang ban 136/400
+   15s  da gui 65,070  ok 64,947  loi 0  bo qua 9,929  worker dang ban 123/400
+   20s  da gui 90,071  ok 89,962  loi 0  bo qua 9,929  worker dang ban 109/400
+   25s  da gui 114,384  ok 114,274  loi 0  bo qua 10,616  worker dang ban 110/400
+   30s  da gui 139,384  ok 139,285  loi 0  bo qua 10,616  worker dang ban 99/400
+   35s  da gui 164,354  ok 164,232  loi 0  bo qua 10,645  worker dang ban 122/400
+   40s  da gui 189,354  ok 189,214  loi 0  bo qua 10,645  worker dang ban 140/400
+   45s  da gui 214,114  ok 213,969  loi 0  bo qua 10,886  worker dang ban 145/400
+   50s  da gui 239,114  ok 238,970  loi 0  bo qua 10,886  worker dang ban 145/400
+   55s  da gui 263,965  ok 263,834  loi 0  bo qua 11,035  worker dang ban 131/400
+   60s  da gui 288,923  ok 288,824  loi 0  bo qua 11,077  worker dang ban 99/400
+   65s  da gui 313,726  ok 313,627  loi 0  bo qua 11,274  worker dang ban 99/400
+   70s  da gui 338,726  ok 338,623  loi 0  bo qua 11,274  worker dang ban 103/400
+   75s  da gui 363,725  ok 363,656  loi 0  bo qua 11,274  worker dang ban 69/400
+   80s  da gui 388,691  ok 388,513  loi 0  bo qua 11,311  worker dang ban 178/400
+   85s  da gui 413,306  ok 413,206  loi 0  bo qua 11,693  worker dang ban 100/400
+
+===== TONG KET F7SE-5000-1000-r1 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 438,307 / 438,307 / 0
+Bo qua (qua tai phia gui): 11,693   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-F7SE-5000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-F7SE-5000-1000-r1.properties

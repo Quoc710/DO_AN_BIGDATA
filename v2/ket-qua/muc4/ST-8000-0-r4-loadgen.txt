@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=ST-8000-0-r4: 8,000 log/s trong 90 giay = 720,000 log
+    5s  da gui 24,865  ok 24,465  loi 0  bo qua 14,790  worker dang ban 400/400
+   10s  da gui 53,379  ok 52,979  loi 0  bo qua 26,404  worker dang ban 400/400
+   15s  da gui 86,778  ok 86,378  loi 0  bo qua 32,950  worker dang ban 400/400
+   20s  da gui 121,127  ok 120,727  loi 0  bo qua 38,474  worker dang ban 400/400
+   25s  da gui 154,783  ok 154,383  loi 0  bo qua 45,081  worker dang ban 400/400
+   30s  da gui 188,684  ok 188,372  loi 0  bo qua 51,315  worker dang ban 312/400
+   35s  da gui 221,742  ok 221,342  loi 0  bo qua 57,944  worker dang ban 400/400
+   40s  da gui 255,999  ok 255,599  loi 0  bo qua 63,725  worker dang ban 400/400
+   45s  da gui 289,169  ok 288,769  loi 0  bo qua 70,807  worker dang ban 400/400
+   50s  da gui 320,599  ok 320,199  loi 0  bo qua 79,002  worker dang ban 400/400
+   55s  da gui 354,272  ok 353,872  loi 0  bo qua 85,541  worker dang ban 400/400
+   60s  da gui 387,274  ok 386,874  loi 0  bo qua 92,549  worker dang ban 400/400
+   65s  da gui 421,120  ok 420,720  loi 0  bo qua 98,779  worker dang ban 400/400
+   70s  da gui 454,485  ok 454,085  loi 0  bo qua 105,374  worker dang ban 400/400
+   75s  da gui 487,909  ok 487,509  loi 0  bo qua 111,806  worker dang ban 400/400
+   80s  da gui 520,966  ok 520,566  loi 0  bo qua 118,698  worker dang ban 400/400
+   85s  da gui 553,069  ok 552,669  loi 0  bo qua 126,901  worker dang ban 400/400
+
+===== TONG KET ST-8000-0-r4 =====
+Tai dat (offered load) : 8,000 log/s, thuc te ban 8,000 log/s
+Tong so log can gui    : 720,000
+Gui di / OK / loi      : 586,517 / 586,517 / 0
+Bo qua (qua tai phia gui): 133,483   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-ST-8000-0-r4.txt
+Metadata de tinh metrics: /work/muc3/runs/run-ST-8000-0-r4.properties

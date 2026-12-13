@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B2-5000-1000-r9: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 18,592  ok 18,192  loi 0  bo qua 6,010  worker dang ban 400/400
+   10s  da gui 40,351  ok 39,951  loi 0  bo qua 9,326  worker dang ban 400/400
+   15s  da gui 64,552  ok 64,152  loi 0  bo qua 10,160  worker dang ban 400/400
+   20s  da gui 87,859  ok 87,493  loi 0  bo qua 12,141  worker dang ban 366/400
+   25s  da gui 112,859  ok 112,735  loi 0  bo qua 12,141  worker dang ban 124/400
+   30s  da gui 137,858  ok 137,663  loi 0  bo qua 12,141  worker dang ban 195/400
+   35s  da gui 162,856  ok 162,736  loi 0  bo qua 12,141  worker dang ban 120/400
+   40s  da gui 187,807  ok 187,567  loi 0  bo qua 12,193  worker dang ban 240/400
+   45s  da gui 212,806  ok 212,670  loi 0  bo qua 12,193  worker dang ban 136/400
+   50s  da gui 237,806  ok 237,543  loi 0  bo qua 12,193  worker dang ban 263/400
+   55s  da gui 262,646  ok 262,246  loi 0  bo qua 12,193  worker dang ban 400/400
+   60s  da gui 287,731  ok 287,534  loi 0  bo qua 12,269  worker dang ban 197/400
+   65s  da gui 312,731  ok 312,646  loi 0  bo qua 12,269  worker dang ban 85/400
+   70s  da gui 337,731  ok 337,421  loi 0  bo qua 12,269  worker dang ban 311/400
+   75s  da gui 362,503  ok 362,103  loi 0  bo qua 12,269  worker dang ban 400/400
+   80s  da gui 387,375  ok 387,189  loi 0  bo qua 12,625  worker dang ban 187/400
+   85s  da gui 412,372  ok 412,250  loi 0  bo qua 12,625  worker dang ban 122/400
+
+===== TONG KET M6B2-5000-1000-r9 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 437,375 / 437,375 / 0
+Bo qua (qua tai phia gui): 12,625   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B2-5000-1000-r9.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B2-5000-1000-r9.properties

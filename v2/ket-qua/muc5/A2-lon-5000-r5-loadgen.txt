@@ -1,0 +1,30 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=A2-lon-5000-r5: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,886  ok 21,872  loi 0  bo qua 3,114  worker dang ban 14/400
+   10s  da gui 46,886  ok 46,877  loi 0  bo qua 3,114  worker dang ban 10/400
+   15s  da gui 71,886  ok 71,876  loi 0  bo qua 3,114  worker dang ban 10/400
+   20s  da gui 96,885  ok 96,872  loi 0  bo qua 3,114  worker dang ban 14/400
+   25s  da gui 121,886  ok 121,878  loi 0  bo qua 3,114  worker dang ban 8/400
+   30s  da gui 146,886  ok 146,875  loi 0  bo qua 3,114  worker dang ban 11/400
+   35s  da gui 171,885  ok 171,877  loi 0  bo qua 3,114  worker dang ban 8/400
+   40s  da gui 196,886  ok 196,878  loi 0  bo qua 3,114  worker dang ban 8/400
+   45s  da gui 221,886  ok 221,877  loi 0  bo qua 3,114  worker dang ban 9/400
+   50s  da gui 246,886  ok 246,877  loi 0  bo qua 3,114  worker dang ban 9/400
+   55s  da gui 271,887  ok 271,875  loi 0  bo qua 3,114  worker dang ban 12/400
+   60s  da gui 296,886  ok 296,877  loi 0  bo qua 3,114  worker dang ban 9/400
+   65s  da gui 321,885  ok 321,877  loi 0  bo qua 3,114  worker dang ban 8/400
+   70s  da gui 346,885  ok 346,874  loi 0  bo qua 3,114  worker dang ban 11/400
+   75s  da gui 371,886  ok 371,876  loi 0  bo qua 3,114  worker dang ban 10/400
+   80s  da gui 396,885  ok 396,867  loi 0  bo qua 3,114  worker dang ban 18/400
+   85s  da gui 421,886  ok 421,834  loi 0  bo qua 3,114  worker dang ban 52/400
+   90s  da gui 446,886  ok 446,876  loi 0  bo qua 3,114  worker dang ban 10/400
+
+===== TONG KET A2-lon-5000-r5 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,886 / 446,886 / 0
+Bo qua (qua tai phia gui): 3,114   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-A2-lon-5000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-A2-lon-5000-r5.properties

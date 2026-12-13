@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M6B1-6000-1000-r5: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 15,166  ok 14,766  loi 0  bo qua 14,435  worker dang ban 400/400
+   10s  da gui 36,761  ok 36,361  loi 0  bo qua 23,141  worker dang ban 400/400
+   15s  da gui 64,144  ok 63,744  loi 0  bo qua 25,751  worker dang ban 400/400
+   20s  da gui 92,685  ok 92,420  loi 0  bo qua 27,315  worker dang ban 265/400
+   25s  da gui 120,664  ok 120,267  loi 0  bo qua 29,337  worker dang ban 398/400
+   30s  da gui 150,002  ok 149,910  loi 0  bo qua 29,997  worker dang ban 92/400
+   35s  da gui 179,096  ok 178,957  loi 0  bo qua 30,903  worker dang ban 139/400
+   40s  da gui 208,690  ok 208,645  loi 0  bo qua 31,311  worker dang ban 46/400
+   45s  da gui 237,495  ok 237,405  loi 0  bo qua 32,505  worker dang ban 90/400
+   50s  da gui 267,412  ok 267,173  loi 0  bo qua 32,587  worker dang ban 239/400
+   55s  da gui 297,412  ok 297,339  loi 0  bo qua 32,587  worker dang ban 73/400
+   60s  da gui 327,326  ok 327,201  loi 0  bo qua 32,674  worker dang ban 125/400
+   65s  da gui 355,963  ok 355,944  loi 0  bo qua 34,037  worker dang ban 19/400
+   70s  da gui 385,610  ok 385,583  loi 0  bo qua 34,389  worker dang ban 27/400
+   75s  da gui 414,881  ok 414,510  loi 0  bo qua 35,119  worker dang ban 371/400
+   80s  da gui 443,929  ok 443,738  loi 0  bo qua 36,073  worker dang ban 191/400
+   85s  da gui 473,159  ok 472,843  loi 0  bo qua 36,840  worker dang ban 316/400
+
+===== TONG KET M6B1-6000-1000-r5 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 502,528 / 502,528 / 0
+Bo qua (qua tai phia gui): 37,472   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M6B1-6000-1000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M6B1-6000-1000-r5.properties

@@ -1,0 +1,29 @@
+Da doc 500,000 dong tu /opt/bench/loadgen/apache_500k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 3 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=WUF7SE-1000: 1,000 log/s trong 90 giay = 90,000 log
+    5s  da gui 2,603  ok 2,203  loi 0  bo qua 2,013  worker dang ban 400/400
+   10s  da gui 7,863  ok 7,820  loi 0  bo qua 2,137  worker dang ban 43/400
+   15s  da gui 12,863  ok 12,786  loi 0  bo qua 2,137  worker dang ban 78/400
+   20s  da gui 17,856  ok 17,824  loi 0  bo qua 2,137  worker dang ban 32/400
+   25s  da gui 22,863  ok 22,862  loi 0  bo qua 2,137  worker dang ban 1/400
+   30s  da gui 27,863  ok 27,862  loi 0  bo qua 2,137  worker dang ban 2/400
+   35s  da gui 32,863  ok 32,820  loi 0  bo qua 2,137  worker dang ban 44/400
+   40s  da gui 37,863  ok 37,862  loi 0  bo qua 2,137  worker dang ban 1/400
+   45s  da gui 42,863  ok 42,862  loi 0  bo qua 2,137  worker dang ban 1/400
+   50s  da gui 47,863  ok 47,862  loi 0  bo qua 2,137  worker dang ban 2/400
+   55s  da gui 52,863  ok 52,812  loi 0  bo qua 2,137  worker dang ban 51/400
+   60s  da gui 57,863  ok 57,862  loi 0  bo qua 2,137  worker dang ban 1/400
+   65s  da gui 62,863  ok 62,863  loi 0  bo qua 2,137  worker dang ban 1/400
+   70s  da gui 67,863  ok 67,862  loi 0  bo qua 2,137  worker dang ban 1/400
+   75s  da gui 72,863  ok 72,862  loi 0  bo qua 2,137  worker dang ban 1/400
+   80s  da gui 77,863  ok 77,862  loi 0  bo qua 2,137  worker dang ban 1/400
+   85s  da gui 82,863  ok 82,863  loi 0  bo qua 2,137  worker dang ban 0/400
+
+===== TONG KET WUF7SE-1000 =====
+Tai dat (offered load) : 1,000 log/s, thuc te ban 1,000 log/s
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 87,863 / 87,863 / 0
+Bo qua (qua tai phia gui): 2,137   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-WUF7SE-1000.txt
+Metadata de tinh metrics: /work/muc3/runs/run-WUF7SE-1000.properties
