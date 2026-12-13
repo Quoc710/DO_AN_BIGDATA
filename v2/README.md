@@ -38,6 +38,14 @@ Run every command from the repository root. Each launcher writes to `v2\ket-qua\
 
 `CHAY-MUC7.bat` runs all ten blocks in one go (about 4 h 30 min). It can be interrupted and started again: a block with a `.done` file is skipped. `CHAY-MUC6-DUNG.bat` stops a running section 6 and its containers.
 
+The HDFS sample `v2\data\hdfs_5m.log.gz` is not stored in the repository (69 MB). To rebuild it, download `HDFS_v1.zip` from Loghub (<https://github.com/logpai/loghub>, dataset HDFS_v1), unzip `HDFS.log`, and from the repository root run:
+
+```
+python -c "import gzip,itertools; o=gzip.open('v2/data/hdfs_5m.log.gz','wb'); [o.write(l) for l in itertools.islice(open('HDFS.log','rb'),5000000)]; o.close()"
+```
+
+This keeps the first 5,000,000 lines unchanged, as in the paper (Section 4.1).
+
 Quick checks (a few minutes each, not in the paper): `CHAY-MUC3-THU.bat`, `CHAY-MUC4-THU.bat`, `CHAY-MUC5-THU.bat` run one rate once and are useful to see that the setup works before starting a long section.
 
 ## How the numbers are produced
@@ -75,5 +83,7 @@ Thư mục này chứa vòng đo thứ hai (Mục 5.4 tới 5.12 của `Bai-bao-
 | 5.10 Mười lần chạy xen kẽ mỗi ô | Bảng 11 | `v2\CHAY-MUC6.bat`, rồi `tonghop.py` | khoảng 5 giờ |
 | 5.11 Gây lỗi | Bảng 12 | `v2\CHAY-MUC7.bat`, rồi `CHAY-MUC7-PHUC-HOI.bat`, rồi `tonghop7.py` | khoảng 2 giờ 20 phút và 50 phút |
 | 5.12 Trần với bộ nhận 3 CPU | Bảng 13 | ba khối cuối của `v2\CHAY-MUC7.bat` | khoảng 2 giờ 30 phút |
+
+File mẫu HDFS `v2\data\hdfs_5m.log.gz` không nằm trong kho (69 MB). Để tạo lại: tải `HDFS_v1.zip` từ Loghub (<https://github.com/logpai/loghub>, bộ HDFS_v1), giải nén lấy `HDFS.log`, rồi chạy từ thư mục gốc của kho lệnh `python` ở trên. Lệnh này giữ nguyên 5.000.000 dòng đầu, đúng như trong bài (Mục 4.1).
 
 Số tuyệt đối sẽ khác trên máy khác; những gì nên lặp lại là hình dạng kết quả (xem phần tiếng Anh ở trên). Giới hạn đã biết: một máy, bộ bắn tải cùng máy, một broker, không replica, A2 chưa thử dưới lỗi.
