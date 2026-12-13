@@ -1,0 +1,13 @@
+=== log_q
+Q1: ILIKE 80,000 (e03fbcae7dd848a0)  tsvector 80,000 (e03fbcae7dd848a0)  Elasticsearch 80,000 (e03fbcae7dd848a0)  identical=True  only_ILIKE=0 only_ES=0 only_tsv=0
+Q2: ILIKE 1,347,500 (820b8f5c3a8abdeb)  tsvector 1,347,500 (820b8f5c3a8abdeb)  Elasticsearch 1,347,500 (820b8f5c3a8abdeb)  identical=True  only_ILIKE=0 only_ES=0 only_tsv=0
+Q3: groups PG 2 ES 2 identical counts per group=True
+Q4: groups PG 6 ES 6 identical counts per group=True
+Q5: 100 newest error: 99 rows strictly newer than the cut-off, 1 rows tied at it; ES set consistent with PG (all strictly newer included, rest from the tie)=True; identical sets=True
+=== log_h
+Q1: ILIKE 101,607 (53df680582e126e3)  tsvector 101,607 (53df680582e126e3)  Elasticsearch 101,607 (53df680582e126e3)  identical=True  only_ILIKE=0 only_ES=0 only_tsv=0
+Q2: ILIKE 1,248,377 (72b1e2816601fdcf)  tsvector 1,248,377 (72b1e2816601fdcf)  Elasticsearch 1,248,377 (72b1e2816601fdcf)  identical=True  only_ILIKE=0 only_ES=0 only_tsv=0
+Q3: groups PG 2 ES 2 identical counts per group=True
+Q4: groups PG 9 ES 9 identical counts per group=True
+Q5: 100 newest WARN: 88 rows strictly newer than the cut-off, 107 rows tied at it; ES set consistent with PG (all strictly newer included, rest from the tie)=True; identical sets=True
+ALL CONSISTENT=True

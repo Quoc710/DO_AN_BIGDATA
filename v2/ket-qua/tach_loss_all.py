@@ -1,4 +1,4 @@
-"""Reconcile every write run of Tables 3, 9, 11 and 13 by log identifier.
+"""Per-run, identifier-based count reconciliation of every write run of Tables 3, 9, 11 and 13.
 
 For each run the load generator writes the ids it got HTTP 2xx for (accepted-<run>.txt),
 the ids it skipped because its pending queue was full (skipped-<run>.txt), and a summary
@@ -50,15 +50,17 @@ for blk, sysname, pre in (('muc4', 'B2', ''), ('muc4-b1', 'B1', 'muc4-b1__')):  
 a2 = {}                                                                         # exact A2 counts
 for m in glob.glob(os.path.join(K, 'muc6', 'a2-v*', 'metrics.csv')) + [os.path.join(K, 'muc7', 'tran-a2', 'metrics.csv')]:
     for r in csv.DictReader(open(m)): a2[r['run_id']] = int(r['da_luu'])
+DISCARDED = {'b2-v1-loi-0log'}  # block discarded in Section 5.10 (Connect read from an old offset); it reused run ids r1, r2
+def b_source(blocks, rid):
+    """the one completed, non-discarded block that holds the analysis of this run"""
+    found = [p for p in glob.glob(os.path.join(K, blocks, f'{rid}-phan-tich.txt'))
+             if os.path.exists(os.path.join(os.path.dirname(p), '.done')) and os.path.basename(os.path.dirname(p)) not in DISCARDED]
+    assert len(found) == 1, (rid, found)
+    return found[0]
 for f, tab, blocks in (('muc6/tong-hop.csv', '11', 'muc6/b?-v*'), ('muc7/tong-hop-tran.csv', '13', 'muc7/tran-b?')):  # Tables 11, 13
     for r in csv.DictReader(open(os.path.join(K, f))):
         rid, rate = r['run'], int(r['rate'])
-        if r['system'] == 'A2': stored = a2[rid]
-        else:
-            exact = round(60 * rate * (1 - float(r['loss_pct']) / 100))
-            cand = [in_window(p) for p in glob.glob(os.path.join(K, blocks, f'{rid}-phan-tich.txt'))]
-            assert exact in cand, (rid, exact, cand)
-            stored = exact
+        stored = a2[rid] if r['system'] == 'A2' else in_window(b_source(blocks, rid))
         rows.append(reconcile(tab, r['system'], rate, rid, stored, RUNS))
 with open(os.path.join(K, 'tach-loss-all.csv'), 'w', newline='') as fo:
     w = csv.DictWriter(fo, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
