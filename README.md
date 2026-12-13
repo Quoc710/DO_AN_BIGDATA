@@ -102,7 +102,7 @@ Column names were kept as produced by the first version of the tool; several are
 | Elasticsearch (B) | 8.13.4, 1 shard, 0 replicas, refresh 1 s | 1.5 | 1,200 MB |
 | Load generator + tool | `bench/` (Python 3.11, OpenJDK 17), 400 sender threads | 3 | |
 
-System B (without PostgreSQL) is limited to 6.5 CPUs and about 6.4 GB RAM in total. The dataset `loadgen/apache_500k.jsonl.gz` is 2,000 Apache log lines from LogHub (Apache_2k) repeated 250 times: 500,000 lines with columns `log_id`, `service_id`, `level`, `message`. The 5 queries run on PostgreSQL with a GIN trigram index (`pg_trgm`) on `message` and B-tree indexes on `(level, ts)` and `(ts, service_id)` (see `q-index.sql`); `ILIKE` is used for text search. Full-text search with `tsvector` was not tested.
+System B (without PostgreSQL) is limited to 6.5 CPUs and about 6.4 GB RAM in total. The dataset `loadgen/apache_500k.jsonl.gz` is 2,000 Apache log lines from LogHub (Apache_2k) repeated 250 times: 500,000 lines with columns `log_id`, `service_id`, `level`, `message`. The 5 queries run on PostgreSQL with a GIN trigram index (`pg_trgm`) on `message` and B-tree indexes on `(level, ts)` and `(ts, service_id)` (see `q-index.sql`); `ILIKE` is used for text search. Full-text search with `tsvector` was not tested in this first-round tool; the paper V2 adds it (Table 6, `v2/README.md`).
 
 Python packages of the tool are pinned in `bench/requirements.txt` (Flask 3.0.3, docker 7.1.0, pandas 2.2.2, numpy 1.26.4, SciPy 1.13.1, Matplotlib 3.9.0).
 

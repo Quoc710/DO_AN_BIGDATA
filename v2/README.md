@@ -50,9 +50,9 @@ Quick checks (a few minutes each, not in the paper): `CHAY-MUC3-THU.bat`, `CHAY-
 
 ## How the numbers are produced
 
-* **Load:** an open-loop generator (`loadgen\LoadGen.java`) offers a fixed rate for 90 s; the window is the logs with `log_id` in (30 x rate, 90 x rate]. Loss = 1 - n / (60 x rate), counted in Elasticsearch (B) or PostgreSQL (A2).
+* **Load:** an open-loop generator (`loadgen\LoadGen.java`) offers a fixed rate for 90 s; the window is the logs with `log_id` in (30 x rate, 90 x rate]. Shortfall = 1 - n / (60 x rate), counted in Elasticsearch (B) or PostgreSQL (A2). The paper calls this the shortfall, not loss: by log identifier, every log the receiver accepted was stored in all 351 write runs, and the whole shortfall is logs the generator could not send (see below).
 * **Latency:** a timestamp is added to each document at storage time by an ingest pipeline (`stored_ts`); latency up to storage = `stored_ts` minus the time the log was created. Details of each stage are in `v2\muc3\analyze.py`.
-* **Skipped logs:** `LoadGen` reports how many logs it could not send at the offered rate (`Bo qua`); most of the loss above 5,000 logs/s equals this count (Section 5.10 of the paper).
+* **Skipped logs:** `LoadGen` skips a log when all 400 sender threads are still waiting for an answer, and writes the ids it accepted, failed and skipped to `accepted-`, `failed-` and `skipped-<run_id>.txt`. `python v2\ket-qua\tach_loss_all.py` splits the shortfall of Tables 3, 9, 11 and 13 by these ids (output `v2\ket-qua\tach-loss-all.csv`). These per-run files (about 1 GB) are not in the repository; on our machine they are kept once each in `v2\ket-qua\_runs\` with a `_manifest.csv`.
 * **Statistics:** `ket-qua\muc6\tonghop.py` builds the table of 90 runs; the Mann-Whitney, Holm, Cliff's delta and bootstrap computations of Table 11 are in `stats6.py` (`v2\ket-qua\muc6\stats6.py` reads `tong-hop.csv` and writes `stats6.csv`; it needs `pandas`, `numpy` and `scipy`).
 * **Fault injection:** `v2\muc7\run_stages7.py` kills a container with `docker kill` at second 45, starts it 15 s later and waits 120 s (240 s in recovery blocks) before `v2\muc7\analyze7.py` reads Elasticsearch. The `--recover` option re-submits the Spark job with its old checkpoint, or restarts the failed Connect tasks through the REST API.
 
@@ -85,5 +85,7 @@ Thư mục này chứa vòng đo thứ hai (Mục 5.4 tới 5.12 của `Bai-bao-
 | 5.12 Trần với bộ nhận 3 CPU | Bảng 13 | ba khối cuối của `v2\CHAY-MUC7.bat` | khoảng 2 giờ 30 phút |
 
 File mẫu HDFS `v2\data\hdfs_5m.log.gz` không nằm trong kho (69 MB). Để tạo lại: tải `HDFS_v1.zip` từ Loghub (<https://github.com/logpai/loghub>, bộ HDFS_v1), giải nén lấy `HDFS.log`, rồi chạy từ thư mục gốc của kho lệnh `python` ở trên. Lệnh này giữ nguyên 5.000.000 dòng đầu, đúng như trong bài (Mục 4.1).
+
+Về "mất log": bài gọi đại lượng này là tỉ lệ hụt. Đối chiếu theo mã log cho thấy ở cả 351 lần chạy ghi, mọi log bộ nhận đã nhận đều được lưu; phần hụt là log bộ bắn tải không gửi được vì 400 luồng gửi đều đang chờ. Lệnh `python v2\ket-qua\tach_loss_all.py` tách phần hụt của Bảng 3, 9, 11 và 13 (kết quả `v2\ket-qua\tach-loss-all.csv`). Các file theo lần chạy (khoảng 1 GB) không nằm trong kho; trên máy của nhóm chúng được giữ mỗi bản một lần trong `v2\ket-qua\_runs\` kèm `_manifest.csv`.
 
 Số tuyệt đối sẽ khác trên máy khác; những gì nên lặp lại là hình dạng kết quả (xem phần tiếng Anh ở trên). Giới hạn đã biết: một máy, bộ bắn tải cùng máy, một broker, không replica, A2 chưa thử dưới lỗi.

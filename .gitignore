@@ -31,3 +31,7 @@ v2/**/*.bak*
 v2/_git-*.txt
 v2/GIT-*.bat
 v2/muc7/bat-nham-vi-tri.txt
+v2/ket-qua/_runs/
+v2/ket-qua/_gop-trung-log.txt
+v2/GOP-TRUNG.bat
+v2/gop-trung.ps1

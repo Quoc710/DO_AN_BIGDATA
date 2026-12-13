@@ -134,7 +134,7 @@ def results(sid):
         for (rate, sy), v in sorted(g.items()):
             c = lambda k: [float(x[k]) for x in v if x[k] not in ('', None)]
             body.append([f'{rate:,}', sy, len(v), f"{f(med(c('loss_pct')))} ({f(max(c('loss_pct')))})", f(med(c('stored_per_s')), 0), f"{f(med(c('p50_ms')), 0)} ({f(med(c('p95_ms')), 0)})"])
-        tables.append(dict(title='Table 11 (median, maximum loss in brackets)', head=['Rate', 'System', 'Runs', 'Loss % (max)', 'Stored/s', 'p50 (p95) ms'], rows=body))
+        tables.append(dict(title='Table 11 (median, maximum shortfall in brackets)', head=['Rate', 'System', 'Runs', 'Shortfall % (max)', 'Stored/s', 'p50 (p95) ms'], rows=body))
         st = read_csv(out / 'stats6.csv')
         if st:
             tables.append(dict(title='Tests (Mann-Whitney, Holm, Cliff delta, bootstrap CI)', head=list(st[0].keys()), rows=[[(f(float(x), 4) if _isnum(x) else x) for x in r.values()] for r in st]))
@@ -145,7 +145,7 @@ def results(sid):
         for (rate, sy), v in sorted(g.items()):
             c = lambda k: [float(x[k]) for x in v if x[k] not in ('', None)]
             body.append([f'{rate:,}', sy, len(v), f"{f(med(c('loss_pct')))} ({f(max(c('loss_pct')))})", f(med(c('stored_per_s')), 0), f"{f(med(c('p50_ms')), 1)} ({f(med(c('p95_ms')), 1)})", f(med(c('cpu_app')), 0)])
-        tables.append(dict(title='Table 13 (median, maximum loss in brackets)', head=['Rate', 'System', 'Runs', 'Loss % (max)', 'Stored/s', 'p50 (p95) ms', 'CPU receiver %'], rows=body))
+        tables.append(dict(title='Table 13 (median, maximum shortfall in brackets)', head=['Rate', 'System', 'Runs', 'Shortfall % (max)', 'Stored/s', 'p50 (p95) ms', 'CPU receiver %'], rows=body))
     elif sid == 'muc7-loi':
         rows = read_csv(out / 'tong-hop-loi.csv'); g = {}
         for r in rows: g.setdefault(r['block'], []).append(r)
