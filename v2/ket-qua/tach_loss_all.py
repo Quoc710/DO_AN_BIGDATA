@@ -1,43 +1,70 @@
-"""Split the loss of Tables 3, 9, 11 and 13 into: logs the load generator never sent
-(skipped), requests that failed, and accepted logs that were not stored. Counts only
-log ids in the window (30*rate, 90*rate] from the per-run id lists
-(accepted-/failed-/skipped-<run_id>.txt). Writes tach-loss-all.csv next to this file."""
+"""Reconcile every write run of Tables 3, 9, 11 and 13 by log identifier.
+
+For each run the load generator writes the ids it got HTTP 2xx for (accepted-<run>.txt),
+the ids it skipped because its pending queue was full (skipped-<run>.txt), and a summary
+(run-<run>.properties: attempted, sent, http_2xx, http_failed, conflict, skipped).
+The window is the ids above 30*rate and up to 90*rate. The stored count in the window is
+the exact count from the analysis of each run (rows in PostgreSQL, documents in
+Elasticsearch; one row or document per id, the id is a key).
+
+Argument: if a run has no failed request (http_failed = 0, conflict = 0), every id that was
+sent is in the accepted list. Only sent ids can reach the store, so the stored ids form a
+subset of the accepted ids. If the stored count in the window equals the number of accepted
+ids in the window, the two sets are equal: every accepted log was stored. The script checks
+each step and writes tach-loss-all.csv."""
 import csv, os, re, glob, statistics as st
 from collections import defaultdict
 K = os.path.dirname(os.path.abspath(__file__)); RUNS = os.path.join(K, '_runs')
 V1 = os.path.join(K, '..', '..', 'ket-qua-cong-cu', '20261118-1300-day-du')
-def ids(path, lo, hi):
-    if not os.path.exists(path): return None
-    with open(path) as f: return sum(1 for l in f if l.strip() and lo < int(l) <= hi)
-def split(table, system, rate, rid, stored, d, prefix=''):
-    exp, lo, hi = 60 * rate, 30 * rate, 90 * rate
-    def p(kind):
-        q = os.path.join(d, f'{prefix}{kind}-{rid}.txt')
-        return q if os.path.exists(q) else os.path.join(d, f'{kind}-{rid}.txt')
-    sk, fa, ac = ids(p('skipped'), lo, hi), ids(p('failed'), lo, hi) or 0, ids(p('accepted'), lo, hi)
+
+def lines(p): return [int(l) for l in open(p) if l.strip()]
+def props(p): return dict(l.strip().split('=', 1) for l in open(p) if '=' in l)
+def in_window(path):  # exact stored count written by the per-run analysis
+    m = re.search(r'in window (\d+)', open(path).read()); return int(m.group(1))
+
+def reconcile(table, system, rate, rid, stored, d, prefix=''):
+    def f(kind, ext='txt'):
+        q = os.path.join(d, f'{prefix}{kind}-{rid}.{ext}')
+        return q if os.path.exists(q) else os.path.join(d, f'{kind}-{rid}.{ext}')
+    p = props(f('run', 'properties')); acc = lines(f('accepted')); skp = lines(f('skipped'))
+    lo, hi = 30 * rate, 90 * rate; exp = hi - lo
+    aw = sum(lo < i <= hi for i in acc); sw = sum(lo < i <= hi for i in skp)
+    checks = dict(no_failed=int(p['http_failed']) == 0 and int(p['conflict']) == 0,
+                  accepted_file_matches=len(acc) == len(set(acc)) == int(p['http_2xx']),
+                  skipped_file_matches=len(skp) == int(p['skipped']),
+                  window_partition=aw + sw == exp,
+                  stored_equals_accepted=stored == aw)
     return dict(table=table, system=system, rate=rate, run=rid, expected=exp, stored=stored,
-                loss_pct=100 * (exp - stored) / exp, unsent_pct=100 * sk / exp, failed=fa,
-                accepted=ac, accepted_not_stored=ac - stored, unaccounted=exp - sk - fa - ac)
+                accepted_in_window=aw, skipped_in_window=sw, shortfall_pct=100 * (exp - stored) / exp,
+                skipped_pct=100 * sw / exp, http_failed=p['http_failed'], conflict=p['conflict'],
+                every_accepted_log_stored=all(checks.values()), **checks)
+
 rows = []
-for f, sysname in (('ket-qua-A.csv', None), ('ket-qua-B.csv', 'B')):
+for f, sysname in (('ket-qua-A.csv', None), ('ket-qua-B.csv', 'B')):          # Table 3
     for r in csv.DictReader(open(os.path.join(V1, f))):
-        rows.append(split('3', sysname or r['he_thong'], int(r['rate']), r['run_id'], int(r['da_luu']), os.path.join(V1, 'runs')))
-for blk, sysname, pre in (('muc4', 'B2', ''), ('muc4-b1', 'B1', 'muc4-b1__')):
+        rows.append(reconcile('3', sysname or r['he_thong'], int(r['rate']), r['run_id'], int(r['da_luu']), os.path.join(V1, 'runs')))
+for blk, sysname, pre in (('muc4', 'B2', ''), ('muc4-b1', 'B1', 'muc4-b1__')):  # Table 9
     for t in sorted(glob.glob(os.path.join(K, blk, 'ST-*-phan-tich.txt'))):
         rid = os.path.basename(t)[:-len('-phan-tich.txt')]
-        m = re.search(r'e2e_stored\s+n=\s*(\d+)', open(t).read())
-        if not m: continue
-        rows.append(split('9', sysname, int(rid.split('-')[1]), rid, int(m.group(1)), RUNS, pre))
-for f, tab in (('muc6/tong-hop.csv', '11'), ('muc7/tong-hop-tran.csv', '13')):
+        rows.append(reconcile('9', sysname, int(rid.split('-')[1]), rid, in_window(t), RUNS, pre))
+a2 = {}                                                                         # exact A2 counts
+for m in glob.glob(os.path.join(K, 'muc6', 'a2-v*', 'metrics.csv')) + [os.path.join(K, 'muc7', 'tran-a2', 'metrics.csv')]:
+    for r in csv.DictReader(open(m)): a2[r['run_id']] = int(r['da_luu'])
+for f, tab, blocks in (('muc6/tong-hop.csv', '11', 'muc6/b?-v*'), ('muc7/tong-hop-tran.csv', '13', 'muc7/tran-b?')):  # Tables 11, 13
     for r in csv.DictReader(open(os.path.join(K, f))):
-        rate = int(r['rate'])
-        rows.append(split(tab, r['system'], rate, r['run'], round((1 - float(r['loss_pct']) / 100) * 60 * rate), RUNS))
-with open(os.path.join(K, 'tach-loss-all.csv'), 'w', newline='') as f:
-    w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+        rid, rate = r['run'], int(r['rate'])
+        if r['system'] == 'A2': stored = a2[rid]
+        else:
+            exact = round(60 * rate * (1 - float(r['loss_pct']) / 100))
+            cand = [in_window(p) for p in glob.glob(os.path.join(K, blocks, f'{rid}-phan-tich.txt'))]
+            assert exact in cand, (rid, exact, cand)
+            stored = exact
+        rows.append(reconcile(tab, r['system'], rate, rid, stored, RUNS))
+with open(os.path.join(K, 'tach-loss-all.csv'), 'w', newline='') as fo:
+    w = csv.DictWriter(fo, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 g = defaultdict(list)
 for x in rows: g[(x['table'], x['system'], x['rate'])].append(x)
-print('table system rate n | loss% mean | unsent% mean | failed max | acc-not-stored max | unaccounted max')
-for k in sorted(g, key=lambda k: (int(k[0]), k[2], k[1])):
-    v = g[k]
-    print(k, len(v), '%.2f' % st.mean(x['loss_pct'] for x in v), '%.2f' % st.mean(x['unsent_pct'] for x in v),
-          max(x['failed'] for x in v), max(x['accepted_not_stored'] for x in v), max(abs(x['unaccounted']) for x in v))
+print('runs', len(rows), '| every accepted log stored in all runs:', all(x['every_accepted_log_stored'] for x in rows))
+for k in ('no_failed', 'accepted_file_matches', 'skipped_file_matches', 'window_partition', 'stored_equals_accepted'):
+    bad = [x['run'] for x in rows if not x[k]]; print(k, 'failed in', len(bad), bad[:5])
+print('max |shortfall - skipped| (percentage points):', max(abs(x['shortfall_pct'] - x['skipped_pct']) for x in rows))

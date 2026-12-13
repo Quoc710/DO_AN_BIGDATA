@@ -28,7 +28,13 @@ for sysname, pre, g in (('B1', 'M6B1', 'b1-v*'), ('B2', 'M6B2', 'b2-v*')):
             last[r[0]] = r
     for rid, r in sorted(last.items()):
         owners = [d for d in sorted(glob.glob(g)) if os.path.exists(f'{d}/{rid}-cpu.csv') and os.path.exists(f'{d}/.done')]
-        d = owners[-1]
+        # the block that really ran this run: its analysis file reports the same stored count
+        # (a discarded block, b2-v1-loi-0log, reused the run ids r1 and r2 and stored nothing)
+        def n_in(dd):
+            m = re.search(r'in window (\d+)', open(f'{dd}/{rid}-phan-tich.txt').read()) if os.path.exists(f'{dd}/{rid}-phan-tich.txt') else None
+            return int(m.group(1)) if m else None
+        match = [dd for dd in owners if n_in(dd) == int(r[5])]
+        d = match[-1] if match else owners[-1]
         rate = int(r[3]); exp = int(r[4]); n = int(r[5])
         if sysname == 'B1': p50, p95, sp50 = float(r[44]), float(r[45]), float(r[51])
         else: p50, p95, sp50 = float(r[23]), float(r[24]), float(r[30])

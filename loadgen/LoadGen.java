@@ -119,11 +119,11 @@ public class LoadGen {
                             if (code / 100 == 2) { ok.incrementAndGet(); acceptedIds.add(logId); }
                             else if (code == 409) { conflict.incrementAndGet(); failedIds.add(logId); }
                             else {
-                                failed.incrementAndGet();
+                                failed.incrementAndGet(); failedIds.add(logId);   // record every failed id, not only 409
                                 errors.computeIfAbsent("HTTP " + code, k -> new LongAdder()).increment();
                             }
                         } catch (IOException e) {
-                            failed.incrementAndGet();
+                            failed.incrementAndGet(); failedIds.add(logId);
                             errors.computeIfAbsent(e.getClass().getSimpleName(), k -> new LongAdder()).increment();
                         } finally {
                             busy.decrementAndGet();

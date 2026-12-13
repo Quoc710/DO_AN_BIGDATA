@@ -130,10 +130,12 @@ bao-cao/                            project report (Vietnamese)
 
 The interface, messages, run log and report text live in `bench/lang/<code>.json` (English text to translation). English is built into the code; `vi.json` is the Vietnamese translation. To add a language, run `python bench/i18n_check.py --template`, copy `bench/lang/_template.json` to `bench/lang/<code>.json`, translate the values, set `_name`, `_decimal` and `_thousands`, and run `python bench/i18n_check.py` to list what is still missing. The language appears in the selector without further changes.
 
-## Known limitations
+## Known limitations of the first-round tool
+
+This section describes the first-round tool (Tables 3 to 5). The second round in `v2/` measures query time at the client for both stores, adds a tsvector index, measures peak memory, and reconciles every write run by log id (see `v2/README.md`).
 
 One machine and one session; the load generator and all systems share the same laptop. Kafka has a single broker and Elasticsearch has no replica, so durability is not equal across A and B (A answers after the PostgreSQL commit, B after Kafka acknowledges). Resources of PostgreSQL and Elasticsearch are not equal in the query test. Query times are reported by the databases, not measured at the client for both. Only CPU is analysed in depth. See the paper for the full list.
 
 ## License
 
-No license file has been added yet, so by default the authors keep all rights. Add a `LICENSE` file before others reuse the code.
+MIT License, see [LICENSE](LICENSE).
