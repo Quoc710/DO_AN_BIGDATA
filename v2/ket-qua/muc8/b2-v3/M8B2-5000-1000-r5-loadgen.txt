@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-5000-1000-r5: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 19,096  ok 18,696  loi 0  bo qua 5,846  worker dang ban 400/400
+   10s  da gui 41,417  ok 41,018  loi 0  bo qua 8,566  worker dang ban 400/400
+   15s  da gui 66,425  ok 66,218  loi 0  bo qua 8,576  worker dang ban 207/400
+   20s  da gui 91,422  ok 91,184  loi 0  bo qua 8,576  worker dang ban 238/400
+   25s  da gui 116,421  ok 116,255  loi 0  bo qua 8,576  worker dang ban 166/400
+   30s  da gui 141,393  ok 141,157  loi 0  bo qua 8,606  worker dang ban 236/400
+   35s  da gui 166,393  ok 166,129  loi 0  bo qua 8,606  worker dang ban 264/400
+   40s  da gui 191,394  ok 191,099  loi 0  bo qua 8,606  worker dang ban 295/400
+   45s  da gui 216,393  ok 216,170  loi 0  bo qua 8,606  worker dang ban 223/400
+   50s  da gui 241,328  ok 241,107  loi 0  bo qua 8,670  worker dang ban 221/400
+   55s  da gui 266,329  ok 266,164  loi 0  bo qua 8,670  worker dang ban 165/400
+   60s  da gui 291,330  ok 291,099  loi 0  bo qua 8,670  worker dang ban 231/400
+   65s  da gui 316,330  ok 316,085  loi 0  bo qua 8,670  worker dang ban 245/400
+   70s  da gui 341,326  ok 341,102  loi 0  bo qua 8,670  worker dang ban 224/400
+   75s  da gui 366,328  ok 366,098  loi 0  bo qua 8,670  worker dang ban 230/400
+   80s  da gui 391,330  ok 391,043  loi 0  bo qua 8,670  worker dang ban 287/400
+   85s  da gui 416,331  ok 416,061  loi 0  bo qua 8,670  worker dang ban 270/400
+
+===== TONG KET M8B2-5000-1000-r5 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 441,305 / 441,305 / 0
+Bo qua (qua tai phia gui): 8,695   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-5000-1000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-5000-1000-r5.properties

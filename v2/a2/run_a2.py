@@ -8,6 +8,7 @@ from pathlib import Path
 ap = argparse.ArgumentParser()
 ap.add_argument('--rates', default='1000,3000,5000,6000,8000'); ap.add_argument('--reps', type=int, default=5)
 ap.add_argument('--configs', default='goc:1:512,lon:5:5632'); ap.add_argument('--out', default='v2/ket-qua/muc5'); ap.add_argument('--rep-start', type=int, default=1); ap.add_argument('--prefix', default='A2')
+ap.add_argument('--data', default='/opt/bench/loadgen/apache_500k.jsonl.gz')  # file du lieu trong la-bench; muc 8 dung HDFS khong lap
 a = ap.parse_args()
 OUT = Path(a.out); OUT.mkdir(parents=True, exist_ok=True)
 LOG = open(OUT / 'nhat-ky-chay.txt', 'a', encoding='utf-8')
@@ -68,7 +69,7 @@ def one_run(run_id, rate, record=True):
     log(f'Chay {run_id}: {rate} log/s')
     psql('-c', 'TRUNCATE app_log')
     stop = threading.Event(); th = threading.Thread(target=sampler, args=(run_id, stop), daemon=True); th.start()
-    r = bench('java', '-Xmx1g', '/opt/bench/loadgen/LoadGen.java', '--url', 'http://app:8080', '--file', '/opt/bench/loadgen/apache_500k.jsonl.gz',
+    r = bench('java', '-Xmx1g', '/opt/bench/loadgen/LoadGen.java', '--url', 'http://app:8080', '--file', a.data,
               '--rate', str(rate), '--run-id', run_id, '--path', '/logs-batch', '--workers', '400', workdir='/work/muc3/runs', check=False, timeout=900)
     stop.set(); time.sleep(2)
     (OUT / f'{run_id}-loadgen.txt').write_text(r.stdout + r.stderr, encoding='utf-8')

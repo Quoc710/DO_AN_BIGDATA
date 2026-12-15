@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B1-5000-1000-r6: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 22,506  ok 22,447  loi 0  bo qua 2,505  worker dang ban 62/400
+   10s  da gui 47,495  ok 47,485  loi 0  bo qua 2,505  worker dang ban 10/400
+   15s  da gui 72,495  ok 72,447  loi 0  bo qua 2,505  worker dang ban 49/400
+   20s  da gui 97,466  ok 97,406  loi 0  bo qua 2,534  worker dang ban 61/400
+   25s  da gui 122,466  ok 122,427  loi 0  bo qua 2,534  worker dang ban 39/400
+   30s  da gui 147,466  ok 147,408  loi 0  bo qua 2,534  worker dang ban 58/400
+   35s  da gui 172,466  ok 172,322  loi 0  bo qua 2,534  worker dang ban 144/400
+   40s  da gui 197,127  ok 197,074  loi 0  bo qua 2,872  worker dang ban 54/400
+   45s  da gui 222,128  ok 222,010  loi 0  bo qua 2,872  worker dang ban 118/400
+   50s  da gui 247,128  ok 247,064  loi 0  bo qua 2,872  worker dang ban 65/400
+   55s  da gui 272,127  ok 271,865  loi 0  bo qua 2,872  worker dang ban 262/400
+   60s  da gui 296,978  ok 296,916  loi 0  bo qua 3,021  worker dang ban 62/400
+   65s  da gui 321,979  ok 321,888  loi 0  bo qua 3,021  worker dang ban 91/400
+   70s  da gui 346,979  ok 346,911  loi 0  bo qua 3,021  worker dang ban 68/400
+   75s  da gui 371,978  ok 371,727  loi 0  bo qua 3,021  worker dang ban 251/400
+   80s  da gui 396,843  ok 396,765  loi 0  bo qua 3,156  worker dang ban 78/400
+   85s  da gui 421,843  ok 421,769  loi 0  bo qua 3,156  worker dang ban 74/400
+
+===== TONG KET M8B1-5000-1000-r6 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,844 / 446,844 / 0
+Bo qua (qua tai phia gui): 3,156   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B1-5000-1000-r6.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B1-5000-1000-r6.properties

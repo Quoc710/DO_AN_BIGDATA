@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8A2-goc-7000-r10: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 24,667  ok 24,267  loi 0  bo qua 9,934  worker dang ban 400/400
+   10s  da gui 54,006  ok 53,606  loi 0  bo qua 15,596  worker dang ban 400/400
+   15s  da gui 85,490  ok 85,090  loi 0  bo qua 19,369  worker dang ban 400/400
+   20s  da gui 118,026  ok 117,626  loi 0  bo qua 21,899  worker dang ban 400/400
+   25s  da gui 150,700  ok 150,300  loi 0  bo qua 24,169  worker dang ban 400/400
+   30s  da gui 181,853  ok 181,453  loi 0  bo qua 27,749  worker dang ban 400/400
+   35s  da gui 214,835  ok 214,435  loi 0  bo qua 30,143  worker dang ban 400/400
+   40s  da gui 247,307  ok 246,907  loi 0  bo qua 32,653  worker dang ban 400/400
+   45s  da gui 279,048  ok 278,648  loi 0  bo qua 35,845  worker dang ban 400/400
+   50s  da gui 310,332  ok 309,932  loi 0  bo qua 39,382  worker dang ban 400/400
+   55s  da gui 342,446  ok 342,046  loi 0  bo qua 42,460  worker dang ban 400/400
+   60s  da gui 373,286  ok 372,886  loi 0  bo qua 46,403  worker dang ban 400/400
+   65s  da gui 404,742  ok 404,342  loi 0  bo qua 50,228  worker dang ban 400/400
+   70s  da gui 436,246  ok 435,846  loi 0  bo qua 53,552  worker dang ban 400/400
+   75s  da gui 468,800  ok 468,400  loi 0  bo qua 55,910  worker dang ban 400/400
+   80s  da gui 501,251  ok 500,853  loi 0  bo qua 58,748  worker dang ban 398/400
+   85s  da gui 533,635  ok 533,235  loi 0  bo qua 61,346  worker dang ban 400/400
+
+===== TONG KET M8A2-goc-7000-r10 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 565,840 / 565,840 / 0
+Bo qua (qua tai phia gui): 64,160   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8A2-goc-7000-r10.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8A2-goc-7000-r10.properties

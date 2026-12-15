@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-6000-1000-r7: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 22,680  ok 22,281  loi 0  bo qua 6,939  worker dang ban 400/400
+   10s  da gui 50,711  ok 50,680  loi 0  bo qua 9,093  worker dang ban 32/400
+   15s  da gui 80,076  ok 79,904  loi 0  bo qua 9,923  worker dang ban 172/400
+   20s  da gui 110,021  ok 110,010  loi 0  bo qua 9,979  worker dang ban 11/400
+   25s  da gui 139,862  ok 139,836  loi 0  bo qua 10,138  worker dang ban 26/400
+   30s  da gui 169,724  ok 169,698  loi 0  bo qua 10,276  worker dang ban 26/400
+   35s  da gui 198,727  ok 198,683  loi 0  bo qua 11,272  worker dang ban 44/400
+   40s  da gui 228,718  ok 228,680  loi 0  bo qua 11,272  worker dang ban 38/400
+   45s  da gui 258,505  ok 258,348  loi 0  bo qua 11,497  worker dang ban 157/400
+   50s  da gui 288,257  ok 287,857  loi 0  bo qua 11,556  worker dang ban 400/400
+   55s  da gui 317,493  ok 317,406  loi 0  bo qua 12,506  worker dang ban 87/400
+   60s  da gui 347,468  ok 347,247  loi 0  bo qua 12,509  worker dang ban 221/400
+   65s  da gui 377,411  ok 377,344  loi 0  bo qua 12,588  worker dang ban 67/400
+   70s  da gui 407,403  ok 407,045  loi 0  bo qua 12,597  worker dang ban 358/400
+   75s  da gui 437,114  ok 437,075  loi 0  bo qua 12,886  worker dang ban 39/400
+   80s  da gui 467,104  ok 466,891  loi 0  bo qua 12,896  worker dang ban 213/400
+   85s  da gui 497,035  ok 497,020  loi 0  bo qua 12,964  worker dang ban 15/400
+
+===== TONG KET M8B2-6000-1000-r7 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 526,375 / 526,375 / 0
+Bo qua (qua tai phia gui): 13,625   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-6000-1000-r7.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-6000-1000-r7.properties

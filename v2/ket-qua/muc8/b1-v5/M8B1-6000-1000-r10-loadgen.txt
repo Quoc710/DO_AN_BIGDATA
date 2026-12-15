@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B1-6000-1000-r10: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 23,457  ok 23,136  loi 0  bo qua 6,315  worker dang ban 322/400
+   10s  da gui 53,085  ok 52,854  loi 0  bo qua 6,777  worker dang ban 233/400
+   15s  da gui 77,194  ok 76,794  loi 0  bo qua 12,407  worker dang ban 400/400
+   20s  da gui 107,083  ok 106,800  loi 0  bo qua 12,917  worker dang ban 283/400
+   25s  da gui 137,038  ok 136,638  loi 0  bo qua 12,960  worker dang ban 400/400
+   30s  da gui 166,538  ok 166,282  loi 0  bo qua 13,462  worker dang ban 256/400
+   35s  da gui 194,866  ok 194,466  loi 0  bo qua 14,735  worker dang ban 400/400
+   40s  da gui 224,766  ok 224,366  loi 0  bo qua 15,165  worker dang ban 400/400
+   45s  da gui 253,891  ok 253,568  loi 0  bo qua 16,108  worker dang ban 323/400
+   50s  da gui 283,172  ok 282,772  loi 0  bo qua 16,429  worker dang ban 400/400
+   55s  da gui 312,993  ok 312,629  loi 0  bo qua 17,007  worker dang ban 364/400
+   60s  da gui 342,713  ok 342,421  loi 0  bo qua 17,286  worker dang ban 292/400
+   65s  da gui 372,590  ok 372,190  loi 0  bo qua 17,393  worker dang ban 400/400
+   70s  da gui 401,807  ok 401,407  loi 0  bo qua 18,083  worker dang ban 400/400
+   75s  da gui 431,260  ok 430,860  loi 0  bo qua 18,722  worker dang ban 400/400
+   80s  da gui 460,524  ok 460,124  loi 0  bo qua 19,379  worker dang ban 400/400
+   85s  da gui 490,523  ok 490,255  loi 0  bo qua 19,477  worker dang ban 268/400
+
+===== TONG KET M8B1-6000-1000-r10 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 519,031 / 519,031 / 0
+Bo qua (qua tai phia gui): 20,969   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B1-6000-1000-r10.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B1-6000-1000-r10.properties

@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8A2-goc-7000-r1: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 24,780  ok 24,380  loi 0  bo qua 9,915  worker dang ban 400/400
+   10s  da gui 55,431  ok 55,031  loi 0  bo qua 14,264  worker dang ban 400/400
+   15s  da gui 86,126  ok 85,726  loi 0  bo qua 18,755  worker dang ban 400/400
+   20s  da gui 117,657  ok 117,257  loi 0  bo qua 22,191  worker dang ban 400/400
+   25s  da gui 148,683  ok 148,283  loi 0  bo qua 26,282  worker dang ban 400/400
+   30s  da gui 180,676  ok 180,303  loi 0  bo qua 29,323  worker dang ban 373/400
+   35s  da gui 213,005  ok 212,605  loi 0  bo qua 31,809  worker dang ban 400/400
+   40s  da gui 245,197  ok 244,797  loi 0  bo qua 34,404  worker dang ban 400/400
+   45s  da gui 278,795  ok 278,603  loi 0  bo qua 36,133  worker dang ban 193/400
+   50s  da gui 312,131  ok 311,731  loi 0  bo qua 37,807  worker dang ban 400/400
+   55s  da gui 344,518  ok 344,118  loi 0  bo qua 40,086  worker dang ban 400/400
+   60s  da gui 378,651  ok 378,313  loi 0  bo qua 41,349  worker dang ban 338/400
+   65s  da gui 412,190  ok 411,975  loi 0  bo qua 42,810  worker dang ban 216/400
+   70s  da gui 445,141  ok 444,741  loi 0  bo qua 44,461  worker dang ban 400/400
+   75s  da gui 479,012  ok 478,776  loi 0  bo qua 45,988  worker dang ban 236/400
+   80s  da gui 512,161  ok 511,845  loi 0  bo qua 47,839  worker dang ban 316/400
+   85s  da gui 545,415  ok 545,016  loi 0  bo qua 49,235  worker dang ban 400/400
+
+===== TONG KET M8A2-goc-7000-r1 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 579,757 / 579,757 / 0
+Bo qua (qua tai phia gui): 50,243   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8A2-goc-7000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8A2-goc-7000-r1.properties

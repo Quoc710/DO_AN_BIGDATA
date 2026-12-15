@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 3 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=WUM8B1-1000: 1,000 log/s trong 90 giay = 90,000 log
+    5s  da gui 2,895  ok 2,496  loi 0  bo qua 1,742  worker dang ban 400/400
+   10s  da gui 8,195  ok 8,193  loi 0  bo qua 1,805  worker dang ban 3/400
+   15s  da gui 13,195  ok 13,190  loi 0  bo qua 1,805  worker dang ban 6/400
+   20s  da gui 18,195  ok 18,193  loi 0  bo qua 1,805  worker dang ban 2/400
+   25s  da gui 23,195  ok 23,194  loi 0  bo qua 1,805  worker dang ban 1/400
+   30s  da gui 28,195  ok 28,194  loi 0  bo qua 1,805  worker dang ban 2/400
+   35s  da gui 33,195  ok 33,174  loi 0  bo qua 1,805  worker dang ban 21/400
+   40s  da gui 38,195  ok 38,195  loi 0  bo qua 1,805  worker dang ban 0/400
+   45s  da gui 43,195  ok 43,194  loi 0  bo qua 1,805  worker dang ban 1/400
+   50s  da gui 48,195  ok 48,195  loi 0  bo qua 1,805  worker dang ban 0/400
+   55s  da gui 53,195  ok 53,195  loi 0  bo qua 1,805  worker dang ban 0/400
+   60s  da gui 58,195  ok 58,194  loi 0  bo qua 1,805  worker dang ban 1/400
+   65s  da gui 63,195  ok 63,194  loi 0  bo qua 1,805  worker dang ban 1/400
+   70s  da gui 68,195  ok 68,194  loi 0  bo qua 1,805  worker dang ban 1/400
+   75s  da gui 73,195  ok 73,193  loi 0  bo qua 1,805  worker dang ban 2/400
+   80s  da gui 78,195  ok 78,194  loi 0  bo qua 1,805  worker dang ban 1/400
+   85s  da gui 83,195  ok 83,195  loi 0  bo qua 1,805  worker dang ban 0/400
+
+===== TONG KET WUM8B1-1000 =====
+Tai dat (offered load) : 1,000 log/s, thuc te ban 1,000 log/s
+Tong so log can gui    : 90,000
+Gui di / OK / loi      : 88,195 / 88,195 / 0
+Bo qua (qua tai phia gui): 1,805   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-WUM8B1-1000.txt
+Metadata de tinh metrics: /work/muc3/runs/run-WUM8B1-1000.properties

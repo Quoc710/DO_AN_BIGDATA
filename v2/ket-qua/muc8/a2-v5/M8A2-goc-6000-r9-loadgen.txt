@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8A2-goc-6000-r9: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 25,246  ok 24,993  loi 0  bo qua 4,715  worker dang ban 254/400
+   10s  da gui 53,625  ok 53,410  loi 0  bo qua 6,375  worker dang ban 216/400
+   15s  da gui 83,447  ok 83,298  loi 0  bo qua 6,554  worker dang ban 149/400
+   20s  da gui 112,539  ok 112,471  loi 0  bo qua 7,460  worker dang ban 68/400
+   25s  da gui 142,177  ok 141,777  loi 0  bo qua 7,718  worker dang ban 400/400
+   30s  da gui 171,833  ok 171,508  loi 0  bo qua 8,166  worker dang ban 325/400
+   35s  da gui 201,672  ok 201,272  loi 0  bo qua 8,191  worker dang ban 400/400
+   40s  da gui 231,132  ok 230,732  loi 0  bo qua 8,802  worker dang ban 400/400
+   45s  da gui 261,154  ok 260,944  loi 0  bo qua 8,846  worker dang ban 211/400
+   50s  da gui 290,709  ok 290,381  loi 0  bo qua 9,290  worker dang ban 328/400
+   55s  da gui 320,705  ok 320,411  loi 0  bo qua 9,290  worker dang ban 295/400
+   60s  da gui 350,439  ok 350,251  loi 0  bo qua 9,561  worker dang ban 188/400
+   65s  da gui 380,169  ok 379,992  loi 0  bo qua 9,831  worker dang ban 177/400
+   70s  da gui 410,020  ok 409,757  loi 0  bo qua 9,980  worker dang ban 263/400
+   75s  da gui 439,884  ok 439,484  loi 0  bo qua 9,998  worker dang ban 400/400
+   80s  da gui 469,874  ok 469,557  loi 0  bo qua 10,125  worker dang ban 317/400
+   85s  da gui 499,783  ok 499,715  loi 0  bo qua 10,216  worker dang ban 70/400
+
+===== TONG KET M8A2-goc-6000-r9 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 528,670 / 528,670 / 0
+Bo qua (qua tai phia gui): 11,330   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8A2-goc-6000-r9.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8A2-goc-6000-r9.properties

@@ -1,0 +1,32 @@
+15/12 02:19:11 BAT DAU muc 8 (HDFS khong lap): 5 vong x 3 he thong x 3 muc x 2 lan = 90 lan chay
+15/12 02:19:12 Vong 1 a2: chay (lan thu 1)
+15/12 02:33:02 Vong 1 a2: xong
+15/12 02:33:02 Vong 1 b1: chay (lan thu 1)
+15/12 02:55:58 Vong 1 b1: xong
+15/12 02:55:59 Vong 1 b2: chay (lan thu 1)
+15/12 03:30:27 Vong 1 b2: xong
+15/12 03:30:27 Vong 2 b1: chay (lan thu 1)
+15/12 03:53:28 Vong 2 b1: xong
+15/12 03:53:28 Vong 2 b2: chay (lan thu 1)
+15/12 04:27:47 Vong 2 b2: xong
+15/12 04:27:47 Vong 2 a2: chay (lan thu 1)
+15/12 04:41:38 Vong 2 a2: xong
+15/12 04:41:39 Vong 3 b2: chay (lan thu 1)
+15/12 05:15:47 Vong 3 b2: xong
+15/12 05:15:47 Vong 3 a2: chay (lan thu 1)
+15/12 05:29:38 Vong 3 a2: xong
+15/12 05:29:39 Vong 3 b1: chay (lan thu 1)
+15/12 05:52:39 Vong 3 b1: xong
+15/12 05:52:39 Vong 4 a2: chay (lan thu 1)
+15/12 06:06:29 Vong 4 a2: xong
+15/12 06:06:29 Vong 4 b2: chay (lan thu 1)
+15/12 06:41:09 Vong 4 b2: xong
+15/12 06:41:09 Vong 4 b1: chay (lan thu 1)
+15/12 07:04:10 Vong 4 b1: xong
+15/12 07:04:11 Vong 5 b1: chay (lan thu 1)
+15/12 07:27:12 Vong 5 b1: xong
+15/12 07:27:13 Vong 5 a2: chay (lan thu 1)
+15/12 07:41:03 Vong 5 a2: xong
+15/12 07:41:04 Vong 5 b2: chay (lan thu 1)
+15/12 08:15:26 Vong 5 b2: xong
+15/12 08:15:26 XONG

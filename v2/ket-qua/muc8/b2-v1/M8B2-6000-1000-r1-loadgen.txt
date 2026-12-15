@@ -1,0 +1,30 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-6000-1000-r1: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 19,844  ok 19,444  loi 0  bo qua 9,757  worker dang ban 400/400
+   10s  da gui 47,715  ok 47,466  loi 0  bo qua 12,193  worker dang ban 250/400
+   15s  da gui 77,774  ok 77,525  loi 0  bo qua 12,225  worker dang ban 249/400
+   20s  da gui 103,962  ok 103,562  loi 0  bo qua 15,997  worker dang ban 400/400
+   25s  da gui 128,871  ok 128,644  loi 0  bo qua 21,129  worker dang ban 227/400
+   30s  da gui 156,118  ok 155,947  loi 0  bo qua 23,883  worker dang ban 172/400
+   35s  da gui 184,082  ok 183,921  loi 0  bo qua 25,917  worker dang ban 161/400
+   40s  da gui 213,188  ok 212,791  loi 0  bo qua 26,811  worker dang ban 397/400
+   45s  da gui 241,407  ok 241,007  loi 0  bo qua 28,577  worker dang ban 400/400
+   50s  da gui 271,117  ok 270,856  loi 0  bo qua 28,882  worker dang ban 261/400
+   55s  da gui 298,790  ok 298,390  loi 0  bo qua 30,926  worker dang ban 400/400
+   60s  da gui 326,512  ok 326,112  loi 0  bo qua 33,369  worker dang ban 400/400
+   65s  da gui 350,827  ok 350,427  loi 0  bo qua 38,922  worker dang ban 400/400
+   70s  da gui 376,081  ok 375,970  loi 0  bo qua 43,919  worker dang ban 111/400
+   75s  da gui 405,894  ok 405,783  loi 0  bo qua 44,106  worker dang ban 111/400
+   80s  da gui 434,871  ok 434,471  loi 0  bo qua 44,730  worker dang ban 400/400
+   85s  da gui 464,238  ok 464,028  loi 0  bo qua 45,761  worker dang ban 210/400
+   90s  da gui 492,530  ok 492,344  loi 0  bo qua 47,469  worker dang ban 186/400
+
+===== TONG KET M8B2-6000-1000-r1 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 492,531 / 492,531 / 0
+Bo qua (qua tai phia gui): 47,469   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-6000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-6000-1000-r1.properties

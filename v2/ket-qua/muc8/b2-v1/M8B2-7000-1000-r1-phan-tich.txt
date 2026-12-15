@@ -1,0 +1,6 @@
+s1_http_kafka              n=383281 p50=    17.0 p95=    76.0 p99=   124.0 max=283
+s5_stored_to_searchable    n=383281 p50=   606.0 p95=  1078.0 p99=  1131.0 max=1190
+e2e_stored                 n=383281 p50=    91.0 p95=   166.0 p99=   212.0 max=327
+e2e_searchable             n=383281 p50=   696.0 p95=  1166.0 p99=  1247.0 max=1460
+s24_kafka_to_stored        n=383281 p50=    62.0 p95=   116.0 p99=   160.0 max=260
+expected 420000 in window 383281

@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-5000-1000-r3: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 17,363  ok 16,982  loi 0  bo qua 7,637  worker dang ban 381/400
+   10s  da gui 40,578  ok 40,186  loi 0  bo qua 9,421  worker dang ban 394/400
+   15s  da gui 63,736  ok 63,336  loi 0  bo qua 10,974  worker dang ban 400/400
+   20s  da gui 88,649  ok 88,634  loi 0  bo qua 11,337  worker dang ban 15/400
+   25s  da gui 113,657  ok 113,361  loi 0  bo qua 11,337  worker dang ban 296/400
+   30s  da gui 138,662  ok 138,649  loi 0  bo qua 11,337  worker dang ban 14/400
+   35s  da gui 163,663  ok 163,519  loi 0  bo qua 11,337  worker dang ban 144/400
+   40s  da gui 188,533  ok 188,244  loi 0  bo qua 11,466  worker dang ban 289/400
+   45s  da gui 213,534  ok 213,368  loi 0  bo qua 11,466  worker dang ban 167/400
+   50s  da gui 238,534  ok 238,513  loi 0  bo qua 11,466  worker dang ban 21/400
+   55s  da gui 263,534  ok 263,417  loi 0  bo qua 11,466  worker dang ban 117/400
+   60s  da gui 288,409  ok 288,314  loi 0  bo qua 11,590  worker dang ban 95/400
+   65s  da gui 313,406  ok 313,244  loi 0  bo qua 11,590  worker dang ban 162/400
+   70s  da gui 338,409  ok 338,352  loi 0  bo qua 11,590  worker dang ban 57/400
+   75s  da gui 363,146  ok 362,746  loi 0  bo qua 11,590  worker dang ban 400/400
+   80s  da gui 387,660  ok 387,647  loi 0  bo qua 12,340  worker dang ban 13/400
+   85s  da gui 412,659  ok 412,518  loi 0  bo qua 12,340  worker dang ban 141/400
+
+===== TONG KET M8B2-5000-1000-r3 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 437,660 / 437,660 / 0
+Bo qua (qua tai phia gui): 12,340   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-5000-1000-r3.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-5000-1000-r3.properties

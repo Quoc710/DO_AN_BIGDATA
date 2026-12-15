@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-7000-1000-r1: 7,000 log/s trong 90 giay = 630,000 log
+    5s  da gui 24,724  ok 24,324  loi 0  bo qua 10,054  worker dang ban 400/400
+   10s  da gui 55,547  ok 55,148  loi 0  bo qua 14,359  worker dang ban 400/400
+   15s  da gui 83,915  ok 83,515  loi 0  bo qua 20,710  worker dang ban 400/400
+   20s  da gui 116,154  ok 115,754  loi 0  bo qua 23,568  worker dang ban 400/400
+   25s  da gui 148,681  ok 148,338  loi 0  bo qua 26,310  worker dang ban 343/400
+   30s  da gui 182,121  ok 181,721  loi 0  bo qua 27,693  worker dang ban 400/400
+   35s  da gui 210,850  ok 210,450  loi 0  bo qua 33,835  worker dang ban 400/400
+   40s  da gui 244,377  ok 243,977  loi 0  bo qua 35,524  worker dang ban 400/400
+   45s  da gui 275,446  ok 275,046  loi 0  bo qua 39,218  worker dang ban 400/400
+   50s  da gui 308,434  ok 308,035  loi 0  bo qua 41,455  worker dang ban 400/400
+   55s  da gui 339,367  ok 338,967  loi 0  bo qua 45,486  worker dang ban 400/400
+   60s  da gui 372,550  ok 372,150  loi 0  bo qua 47,320  worker dang ban 400/400
+   65s  da gui 404,909  ok 404,509  loi 0  bo qua 49,842  worker dang ban 400/400
+   70s  da gui 437,518  ok 437,118  loi 0  bo qua 52,343  worker dang ban 400/400
+   75s  da gui 466,931  ok 466,531  loi 0  bo qua 57,783  worker dang ban 400/400
+   80s  da gui 500,274  ok 499,874  loi 0  bo qua 59,486  worker dang ban 400/400
+   85s  da gui 532,008  ok 531,608  loi 0  bo qua 62,917  worker dang ban 400/400
+
+===== TONG KET M8B2-7000-1000-r1 =====
+Tai dat (offered load) : 7,000 log/s, thuc te ban 7,000 log/s
+Tong so log can gui    : 630,000
+Gui di / OK / loi      : 565,588 / 565,588 / 0
+Bo qua (qua tai phia gui): 64,412   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-7000-1000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-7000-1000-r1.properties

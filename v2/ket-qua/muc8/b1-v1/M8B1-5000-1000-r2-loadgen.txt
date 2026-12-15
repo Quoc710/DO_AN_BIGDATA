@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B1-5000-1000-r2: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 22,711  ok 22,696  loi 0  bo qua 2,288  worker dang ban 15/400
+   10s  da gui 47,713  ok 47,686  loi 0  bo qua 2,288  worker dang ban 27/400
+   15s  da gui 72,350  ok 72,205  loi 0  bo qua 2,649  worker dang ban 145/400
+   20s  da gui 97,351  ok 97,182  loi 0  bo qua 2,649  worker dang ban 169/400
+   25s  da gui 122,350  ok 122,190  loi 0  bo qua 2,649  worker dang ban 160/400
+   30s  da gui 147,180  ok 146,780  loi 0  bo qua 2,649  worker dang ban 400/400
+   35s  da gui 172,224  ok 172,040  loi 0  bo qua 2,776  worker dang ban 184/400
+   40s  da gui 197,224  ok 197,032  loi 0  bo qua 2,776  worker dang ban 192/400
+   45s  da gui 222,224  ok 221,974  loi 0  bo qua 2,776  worker dang ban 250/400
+   50s  da gui 247,034  ok 246,634  loi 0  bo qua 2,841  worker dang ban 400/400
+   55s  da gui 272,159  ok 271,984  loi 0  bo qua 2,841  worker dang ban 175/400
+   60s  da gui 297,158  ok 296,991  loi 0  bo qua 2,841  worker dang ban 167/400
+   65s  da gui 322,159  ok 322,006  loi 0  bo qua 2,841  worker dang ban 153/400
+   70s  da gui 346,638  ok 346,498  loi 0  bo qua 3,362  worker dang ban 140/400
+   75s  da gui 371,638  ok 371,489  loi 0  bo qua 3,362  worker dang ban 149/400
+   80s  da gui 396,638  ok 396,452  loi 0  bo qua 3,362  worker dang ban 186/400
+   85s  da gui 421,638  ok 421,512  loi 0  bo qua 3,362  worker dang ban 126/400
+
+===== TONG KET M8B1-5000-1000-r2 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,363 / 446,363 / 0
+Bo qua (qua tai phia gui): 3,637   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B1-5000-1000-r2.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B1-5000-1000-r2.properties

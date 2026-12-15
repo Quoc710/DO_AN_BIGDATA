@@ -1,0 +1,8 @@
+s1_http_kafka              n=298280 p50=     6.0 p95=    45.0 p99=    75.0 max=1091
+s2_wait_trigger            n=298280 p50=   602.0 p95=  1048.0 p99=  1065.0 max=1200
+s3_spark_to_bulk           n=298280 p50=   331.0 p95=   576.0 p99=   658.0 max=780
+s4_bulk_to_stored          n=298280 p50=    10.0 p95=    45.0 p99=    69.0 max=77
+s5_stored_to_searchable    n=298280 p50=   517.0 p95=  1096.0 p99=  1158.0 max=1191
+e2e_stored                 n=298280 p50=   969.0 p95=  1469.0 p99=  1633.0 max=2441
+e2e_searchable             n=298280 p50=  1537.0 p95=  2278.0 p99=  2518.0 max=3302
+expected 300000 in window 298280

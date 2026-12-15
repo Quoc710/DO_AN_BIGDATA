@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-6000-1000-r9: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 22,081  ok 21,681  loi 0  bo qua 7,820  worker dang ban 400/400
+   10s  da gui 48,526  ok 48,507  loi 0  bo qua 11,472  worker dang ban 19/400
+   15s  da gui 78,483  ok 78,241  loi 0  bo qua 11,517  worker dang ban 243/400
+   20s  da gui 108,182  ok 108,119  loi 0  bo qua 11,818  worker dang ban 63/400
+   25s  da gui 137,763  ok 137,604  loi 0  bo qua 12,234  worker dang ban 159/400
+   30s  da gui 167,661  ok 167,553  loi 0  bo qua 12,338  worker dang ban 108/400
+   35s  da gui 197,432  ok 197,337  loi 0  bo qua 12,567  worker dang ban 95/400
+   40s  da gui 227,418  ok 227,342  loi 0  bo qua 12,582  worker dang ban 76/400
+   45s  da gui 256,260  ok 256,139  loi 0  bo qua 13,739  worker dang ban 121/400
+   50s  da gui 286,085  ok 286,021  loi 0  bo qua 13,880  worker dang ban 64/400
+   55s  da gui 315,716  ok 315,316  loi 0  bo qua 14,093  worker dang ban 400/400
+   60s  da gui 345,907  ok 345,816  loi 0  bo qua 14,093  worker dang ban 91/400
+   65s  da gui 374,540  ok 374,460  loi 0  bo qua 15,459  worker dang ban 80/400
+   70s  da gui 404,541  ok 404,441  loi 0  bo qua 15,459  worker dang ban 100/400
+   75s  da gui 434,526  ok 434,450  loi 0  bo qua 15,474  worker dang ban 76/400
+   80s  da gui 464,444  ok 464,093  loi 0  bo qua 15,557  worker dang ban 351/400
+   85s  da gui 493,539  ok 493,445  loi 0  bo qua 16,461  worker dang ban 94/400
+
+===== TONG KET M8B2-6000-1000-r9 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 523,539 / 523,539 / 0
+Bo qua (qua tai phia gui): 16,461   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-6000-1000-r9.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-6000-1000-r9.properties

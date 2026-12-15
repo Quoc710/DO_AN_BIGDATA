@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8A2-goc-6000-r5: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 23,260  ok 22,973  loi 0  bo qua 6,511  worker dang ban 287/400
+   10s  da gui 52,765  ok 52,647  loi 0  bo qua 7,090  worker dang ban 118/400
+   15s  da gui 82,861  ok 82,609  loi 0  bo qua 7,090  worker dang ban 253/400
+   20s  da gui 112,713  ok 112,353  loi 0  bo qua 7,287  worker dang ban 360/400
+   25s  da gui 142,200  ok 141,800  loi 0  bo qua 7,486  worker dang ban 400/400
+   30s  da gui 171,971  ok 171,665  loi 0  bo qua 8,029  worker dang ban 306/400
+   35s  da gui 201,795  ok 201,395  loi 0  bo qua 8,144  worker dang ban 400/400
+   40s  da gui 231,260  ok 230,904  loi 0  bo qua 8,739  worker dang ban 356/400
+   45s  da gui 261,032  ok 260,649  loi 0  bo qua 8,968  worker dang ban 383/400
+   50s  da gui 290,437  ok 290,129  loi 0  bo qua 9,562  worker dang ban 308/400
+   55s  da gui 319,802  ok 319,402  loi 0  bo qua 9,949  worker dang ban 400/400
+   60s  da gui 349,894  ok 349,545  loi 0  bo qua 10,105  worker dang ban 349/400
+   65s  da gui 379,314  ok 379,029  loi 0  bo qua 10,686  worker dang ban 285/400
+   70s  da gui 408,773  ok 408,373  loi 0  bo qua 11,160  worker dang ban 400/400
+   75s  da gui 438,639  ok 438,318  loi 0  bo qua 11,361  worker dang ban 321/400
+   80s  da gui 467,684  ok 467,284  loi 0  bo qua 12,190  worker dang ban 400/400
+   85s  da gui 497,549  ok 497,156  loi 0  bo qua 12,451  worker dang ban 393/400
+
+===== TONG KET M8A2-goc-6000-r5 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 526,980 / 526,980 / 0
+Bo qua (qua tai phia gui): 13,020   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8A2-goc-6000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8A2-goc-6000-r5.properties

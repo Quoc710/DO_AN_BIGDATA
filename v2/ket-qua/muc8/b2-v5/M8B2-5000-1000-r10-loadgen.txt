@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-5000-1000-r10: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,643  ok 21,529  loi 0  bo qua 3,279  worker dang ban 114/400
+   10s  da gui 46,722  ok 46,710  loi 0  bo qua 3,279  worker dang ban 12/400
+   15s  da gui 71,721  ok 71,491  loi 0  bo qua 3,279  worker dang ban 230/400
+   20s  da gui 96,720  ok 96,675  loi 0  bo qua 3,279  worker dang ban 46/400
+   25s  da gui 121,720  ok 121,680  loi 0  bo qua 3,279  worker dang ban 40/400
+   30s  da gui 146,721  ok 146,690  loi 0  bo qua 3,279  worker dang ban 31/400
+   35s  da gui 171,700  ok 171,351  loi 0  bo qua 3,299  worker dang ban 350/400
+   40s  da gui 196,701  ok 196,684  loi 0  bo qua 3,299  worker dang ban 17/400
+   45s  da gui 221,693  ok 221,624  loi 0  bo qua 3,299  worker dang ban 69/400
+   50s  da gui 246,701  ok 246,301  loi 0  bo qua 3,299  worker dang ban 400/400
+   55s  da gui 271,664  ok 271,501  loi 0  bo qua 3,336  worker dang ban 163/400
+   60s  da gui 296,654  ok 296,644  loi 0  bo qua 3,345  worker dang ban 10/400
+   65s  da gui 321,654  ok 321,621  loi 0  bo qua 3,345  worker dang ban 35/400
+   70s  da gui 346,655  ok 346,549  loi 0  bo qua 3,345  worker dang ban 106/400
+   75s  da gui 371,105  ok 370,705  loi 0  bo qua 3,721  worker dang ban 400/400
+   80s  da gui 396,279  ok 396,268  loi 0  bo qua 3,721  worker dang ban 11/400
+   85s  da gui 421,277  ok 421,243  loi 0  bo qua 3,721  worker dang ban 34/400
+
+===== TONG KET M8B2-5000-1000-r10 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,279 / 446,279 / 0
+Bo qua (qua tai phia gui): 3,721   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-5000-1000-r10.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-5000-1000-r10.properties

@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8A2-goc-5000-r9: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 20,700  ok 20,503  loi 0  bo qua 4,300  worker dang ban 197/400
+   10s  da gui 45,127  ok 45,116  loi 0  bo qua 4,874  worker dang ban 12/400
+   15s  da gui 70,127  ok 70,118  loi 0  bo qua 4,874  worker dang ban 9/400
+   20s  da gui 95,126  ok 95,117  loi 0  bo qua 4,874  worker dang ban 9/400
+   25s  da gui 120,126  ok 120,103  loi 0  bo qua 4,874  worker dang ban 23/400
+   30s  da gui 145,125  ok 145,112  loi 0  bo qua 4,874  worker dang ban 13/400
+   35s  da gui 170,126  ok 170,117  loi 0  bo qua 4,874  worker dang ban 9/400
+   40s  da gui 195,125  ok 195,095  loi 0  bo qua 4,874  worker dang ban 30/400
+   45s  da gui 220,125  ok 220,116  loi 0  bo qua 4,874  worker dang ban 10/400
+   50s  da gui 245,125  ok 245,116  loi 0  bo qua 4,874  worker dang ban 9/400
+   55s  da gui 270,126  ok 270,115  loi 0  bo qua 4,874  worker dang ban 11/400
+   60s  da gui 295,126  ok 295,089  loi 0  bo qua 4,874  worker dang ban 37/400
+   65s  da gui 320,126  ok 320,116  loi 0  bo qua 4,874  worker dang ban 10/400
+   70s  da gui 345,125  ok 345,108  loi 0  bo qua 4,874  worker dang ban 17/400
+   75s  da gui 370,126  ok 370,115  loi 0  bo qua 4,874  worker dang ban 11/400
+   80s  da gui 395,126  ok 395,106  loi 0  bo qua 4,874  worker dang ban 20/400
+   85s  da gui 420,125  ok 420,055  loi 0  bo qua 4,874  worker dang ban 70/400
+
+===== TONG KET M8A2-goc-5000-r9 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 445,126 / 445,126 / 0
+Bo qua (qua tai phia gui): 4,874   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8A2-goc-5000-r9.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8A2-goc-5000-r9.properties

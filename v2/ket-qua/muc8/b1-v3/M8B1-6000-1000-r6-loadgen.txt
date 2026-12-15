@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 0 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B1-6000-1000-r6: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 25,370  ok 25,218  loi 0  bo qua 4,638  worker dang ban 152/400
+   10s  da gui 51,090  ok 50,875  loi 0  bo qua 8,911  worker dang ban 215/400
+   15s  da gui 81,088  ok 80,927  loi 0  bo qua 8,911  worker dang ban 161/400
+   20s  da gui 110,347  ok 109,947  loi 0  bo qua 9,517  worker dang ban 400/400
+   25s  da gui 140,391  ok 140,099  loi 0  bo qua 9,610  worker dang ban 292/400
+   30s  da gui 168,994  ok 168,594  loi 0  bo qua 10,885  worker dang ban 400/400
+   35s  da gui 198,793  ok 198,393  loi 0  bo qua 10,966  worker dang ban 400/400
+   40s  da gui 228,910  ok 228,620  loi 0  bo qua 11,090  worker dang ban 290/400
+   45s  da gui 258,144  ok 257,744  loi 0  bo qua 11,725  worker dang ban 400/400
+   50s  da gui 286,218  ok 285,921  loi 0  bo qua 13,784  worker dang ban 297/400
+   55s  da gui 315,922  ok 315,689  loi 0  bo qua 14,077  worker dang ban 233/400
+   60s  da gui 345,633  ok 345,347  loi 0  bo qua 14,367  worker dang ban 286/400
+   65s  da gui 374,626  ok 374,226  loi 0  bo qua 15,309  worker dang ban 400/400
+   70s  da gui 404,189  ok 403,941  loi 0  bo qua 15,810  worker dang ban 248/400
+   75s  da gui 433,682  ok 433,532  loi 0  bo qua 16,317  worker dang ban 150/400
+   80s  da gui 463,429  ok 463,144  loi 0  bo qua 16,570  worker dang ban 285/400
+   85s  da gui 492,822  ok 492,605  loi 0  bo qua 17,177  worker dang ban 217/400
+
+===== TONG KET M8B1-6000-1000-r6 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 522,165 / 522,165 / 0
+Bo qua (qua tai phia gui): 17,835   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B1-6000-1000-r6.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B1-6000-1000-r6.properties

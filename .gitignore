@@ -35,3 +35,8 @@ v2/ket-qua/_runs/
 v2/ket-qua/_gop-trung-log.txt
 v2/GOP-TRUNG.bat
 v2/gop-trung.ps1
+
+# Muc 8: danh sach ma theo lan chay (dang tren Zenodo) va file tar trung gian
+v2/ket-qua/_runs_muc8/
+v2/ket-qua/muc8/m8runs.tar
+v2/ket-qua/muc8-thu/

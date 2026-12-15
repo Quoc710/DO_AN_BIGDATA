@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8A2-goc-6000-r1: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 24,369  ok 23,969  loi 0  bo qua 5,407  worker dang ban 400/400
+   10s  da gui 54,003  ok 53,944  loi 0  bo qua 5,993  worker dang ban 59/400
+   15s  da gui 84,007  ok 83,850  loi 0  bo qua 5,993  worker dang ban 158/400
+   20s  da gui 113,978  ok 113,965  loi 0  bo qua 6,016  worker dang ban 13/400
+   25s  da gui 143,984  ok 143,787  loi 0  bo qua 6,016  worker dang ban 198/400
+   30s  da gui 173,985  ok 173,763  loi 0  bo qua 6,016  worker dang ban 222/400
+   35s  da gui 203,984  ok 203,936  loi 0  bo qua 6,016  worker dang ban 49/400
+   40s  da gui 233,983  ok 233,872  loi 0  bo qua 6,016  worker dang ban 111/400
+   45s  da gui 263,984  ok 263,912  loi 0  bo qua 6,016  worker dang ban 72/400
+   50s  da gui 293,984  ok 293,686  loi 0  bo qua 6,016  worker dang ban 298/400
+   55s  da gui 323,986  ok 323,714  loi 0  bo qua 6,016  worker dang ban 272/400
+   60s  da gui 353,985  ok 353,836  loi 0  bo qua 6,016  worker dang ban 149/400
+   65s  da gui 383,985  ok 383,784  loi 0  bo qua 6,016  worker dang ban 201/400
+   70s  da gui 413,983  ok 413,874  loi 0  bo qua 6,016  worker dang ban 109/400
+   75s  da gui 443,982  ok 443,806  loi 0  bo qua 6,016  worker dang ban 176/400
+   80s  da gui 473,977  ok 473,703  loi 0  bo qua 6,022  worker dang ban 274/400
+   85s  da gui 503,663  ok 503,594  loi 0  bo qua 6,338  worker dang ban 70/400
+
+===== TONG KET M8A2-goc-6000-r1 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 533,662 / 533,662 / 0
+Bo qua (qua tai phia gui): 6,338   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8A2-goc-6000-r1.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8A2-goc-6000-r1.properties

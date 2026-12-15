@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-5000-1000-r8: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,435  ok 21,205  loi 0  bo qua 3,487  worker dang ban 231/400
+   10s  da gui 46,375  ok 46,305  loi 0  bo qua 3,624  worker dang ban 70/400
+   15s  da gui 71,377  ok 71,312  loi 0  bo qua 3,624  worker dang ban 67/400
+   20s  da gui 96,376  ok 96,156  loi 0  bo qua 3,624  worker dang ban 220/400
+   25s  da gui 121,362  ok 121,179  loi 0  bo qua 3,638  worker dang ban 183/400
+   30s  da gui 146,362  ok 146,297  loi 0  bo qua 3,638  worker dang ban 65/400
+   35s  da gui 171,314  ok 170,914  loi 0  bo qua 3,638  worker dang ban 400/400
+   40s  da gui 196,309  ok 195,909  loi 0  bo qua 3,638  worker dang ban 400/400
+   45s  da gui 221,335  ok 221,277  loi 0  bo qua 3,664  worker dang ban 58/400
+   50s  da gui 246,336  ok 246,282  loi 0  bo qua 3,664  worker dang ban 54/400
+   55s  da gui 271,336  ok 271,271  loi 0  bo qua 3,664  worker dang ban 65/400
+   60s  da gui 296,272  ok 295,938  loi 0  bo qua 3,726  worker dang ban 335/400
+   65s  da gui 321,274  ok 321,225  loi 0  bo qua 3,726  worker dang ban 49/400
+   70s  da gui 346,274  ok 346,214  loi 0  bo qua 3,726  worker dang ban 60/400
+   75s  da gui 371,274  ok 371,197  loi 0  bo qua 3,726  worker dang ban 77/400
+   80s  da gui 396,214  ok 395,949  loi 0  bo qua 3,786  worker dang ban 265/400
+   85s  da gui 421,214  ok 421,137  loi 0  bo qua 3,786  worker dang ban 77/400
+
+===== TONG KET M8B2-5000-1000-r8 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,214 / 446,214 / 0
+Bo qua (qua tai phia gui): 3,786   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-5000-1000-r8.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-5000-1000-r8.properties

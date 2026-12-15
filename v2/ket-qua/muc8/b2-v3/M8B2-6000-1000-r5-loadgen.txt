@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 2 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8B2-6000-1000-r5: 6,000 log/s trong 90 giay = 540,000 log
+    5s  da gui 24,513  ok 24,115  loi 0  bo qua 5,147  worker dang ban 399/400
+   10s  da gui 49,874  ok 49,474  loi 0  bo qua 9,915  worker dang ban 400/400
+   15s  da gui 80,086  ok 79,921  loi 0  bo qua 9,915  worker dang ban 165/400
+   20s  da gui 110,018  ok 109,640  loi 0  bo qua 9,982  worker dang ban 378/400
+   25s  da gui 139,942  ok 139,551  loi 0  bo qua 10,058  worker dang ban 391/400
+   30s  da gui 169,617  ok 169,506  loi 0  bo qua 10,383  worker dang ban 111/400
+   35s  da gui 199,443  ok 199,299  loi 0  bo qua 10,556  worker dang ban 144/400
+   40s  da gui 229,410  ok 229,223  loi 0  bo qua 10,590  worker dang ban 188/400
+   45s  da gui 258,868  ok 258,468  loi 0  bo qua 10,799  worker dang ban 400/400
+   50s  da gui 287,780  ok 287,668  loi 0  bo qua 12,220  worker dang ban 112/400
+   55s  da gui 317,779  ok 317,759  loi 0  bo qua 12,220  worker dang ban 20/400
+   60s  da gui 347,625  ok 347,225  loi 0  bo qua 12,220  worker dang ban 400/400
+   65s  da gui 377,319  ok 376,919  loi 0  bo qua 12,521  worker dang ban 400/400
+   70s  da gui 406,840  ok 406,440  loi 0  bo qua 13,130  worker dang ban 400/400
+   75s  da gui 436,869  ok 436,805  loi 0  bo qua 13,130  worker dang ban 64/400
+   80s  da gui 466,512  ok 466,266  loi 0  bo qua 13,487  worker dang ban 246/400
+   85s  da gui 496,239  ok 496,199  loi 0  bo qua 13,761  worker dang ban 40/400
+
+===== TONG KET M8B2-6000-1000-r5 =====
+Tai dat (offered load) : 6,000 log/s, thuc te ban 6,000 log/s
+Tong so log can gui    : 540,000
+Gui di / OK / loi      : 525,298 / 525,298 / 0
+Bo qua (qua tai phia gui): 14,702   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8B2-6000-1000-r5.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8B2-6000-1000-r5.properties

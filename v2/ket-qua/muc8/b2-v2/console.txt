@@ -1,0 +1,59 @@
+03:53:29 Bat container ...
+03:54:00 /_ingest/pipeline/logs-ingest-time 200 | /_index_template/logs-benchmark-template 200
+03:54:00 Gioi han tai nguyen: /la-app cpus=1500000000 mem=805306368 ; /la-kafka cpus=1000000000 mem=1073741824 ; /la-elasticsearch cpus=1500000000 mem=1258291200 ; /la-spark-master cpus=1000000000 mem=1610612736 ; /la-spark-worker-1 cpus=750000000 mem=1073741824 ; /la-spark-worker-2 cpus=750000000 mem=1073741824 ; 
+03:54:00 Khoi dong Kafka Connect (B2)
+03:54:33 Dat offset group connect-logs-es-sink ve cuoi topic (bo backlog cu)
+03:54:34 201
+03:54:34   RUNNING ['RUNNING', 'RUNNING']
+03:55:04 Chay WUM8B2-1000: 1000 log/s, trigger 1000 ms
+03:56:37   cho 65 giay de pipeline xa het
+03:57:44 Chay M8B2-5000-1000-r3: 5000 log/s, trigger 1000 ms
+03:59:17   cho 65 giay de pipeline xa het
+04:01:49   s1_http_kafka              n=298997 p50=     6.0 p95=    44.0 p99=    78.0 max=1080
+04:01:49   s5_stored_to_searchable    n=298997 p50=   604.0 p95=  1070.0 p99=  1131.0 max=1174
+04:01:49   e2e_stored                 n=298997 p50=    74.0 p95=   140.0 p99=   187.0 max=1180
+04:01:49   e2e_searchable             n=298997 p50=   681.0 p95=  1149.0 p99=  1225.0 max=2213
+04:01:49   s24_kafka_to_stored        n=298997 p50=    62.0 p95=   108.0 p99=   150.0 max=267
+04:01:49   expected 300000 in window 298997
+04:02:09 Chay M8B2-5000-1000-r4: 5000 log/s, trigger 1000 ms
+04:03:42   cho 65 giay de pipeline xa het
+04:06:04   s1_http_kafka              n=299777 p50=     5.0 p95=    41.0 p99=    63.0 max=1078
+04:06:04   s5_stored_to_searchable    n=299777 p50=   619.0 p95=  1081.0 p99=  1145.0 max=1191
+04:06:04   e2e_stored                 n=299777 p50=    70.0 p95=   125.0 p99=   150.0 max=1132
+04:06:04   e2e_searchable             n=299777 p50=   687.0 p95=  1157.0 p99=  1229.0 max=1958
+04:06:04   s24_kafka_to_stored        n=299777 p50=    59.0 p95=   103.0 p99=   122.0 max=233
+04:06:04   expected 300000 in window 299777
+04:06:25 Chay M8B2-6000-1000-r3: 6000 log/s, trigger 1000 ms
+04:07:58   cho 65 giay de pipeline xa het
+04:11:14   s1_http_kafka              n=354868 p50=    14.0 p95=    65.0 p99=   104.0 max=207
+04:11:14   s5_stored_to_searchable    n=354868 p50=   610.0 p95=  1078.0 p99=  1139.0 max=1188
+04:11:14   e2e_stored                 n=354868 p50=    83.0 p95=   151.0 p99=   191.0 max=306
+04:11:14   e2e_searchable             n=354868 p50=   698.0 p95=  1163.0 p99=  1246.0 max=1406
+04:11:14   s24_kafka_to_stored        n=354868 p50=    60.0 p95=   108.0 p99=   152.0 max=264
+04:11:14   expected 360000 in window 354868
+04:11:35 Chay M8B2-6000-1000-r4: 6000 log/s, trigger 1000 ms
+04:13:08   cho 65 giay de pipeline xa het
+04:16:24   s1_http_kafka              n=355168 p50=    14.0 p95=    65.0 p99=   102.0 max=205
+04:16:24   s5_stored_to_searchable    n=355168 p50=   607.0 p95=  1075.0 p99=  1129.0 max=1221
+04:16:24   e2e_stored                 n=355168 p50=    85.0 p95=   154.0 p99=   187.0 max=308
+04:16:24   e2e_searchable             n=355168 p50=   696.0 p95=  1164.0 p99=  1245.0 max=1529
+04:16:24   s24_kafka_to_stored        n=355168 p50=    62.0 p95=   111.0 p99=   148.0 max=290
+04:16:24   expected 360000 in window 355168
+04:16:44 Chay M8B2-7000-1000-r3: 7000 log/s, trigger 1000 ms
+04:18:17   cho 65 giay de pipeline xa het
+04:21:58   s1_http_kafka              n=383534 p50=    17.0 p95=    73.0 p99=   123.0 max=254
+04:21:58   s5_stored_to_searchable    n=383534 p50=   608.0 p95=  1075.0 p99=  1126.0 max=1207
+04:21:58   e2e_stored                 n=383534 p50=    91.0 p95=   162.0 p99=   201.0 max=286
+04:21:58   e2e_searchable             n=383534 p50=   701.0 p95=  1167.0 p99=  1245.0 max=1413
+04:21:58   s24_kafka_to_stored        n=383534 p50=    64.0 p95=   110.0 p99=   152.0 max=225
+04:21:58   expected 420000 in window 383534
+04:22:18 Chay M8B2-7000-1000-r4: 7000 log/s, trigger 1000 ms
+04:23:51   cho 65 giay de pipeline xa het
+04:27:09   s1_http_kafka              n=385809 p50=    17.0 p95=    74.0 p99=   117.0 max=208
+04:27:09   s5_stored_to_searchable    n=385809 p50=   624.0 p95=  1085.0 p99=  1142.0 max=1178
+04:27:09   e2e_stored                 n=385809 p50=    90.0 p95=   163.0 p99=   207.0 max=298
+04:27:09   e2e_searchable             n=385809 p50=   707.0 p95=  1179.0 p99=  1258.0 max=1372
+04:27:09   s24_kafka_to_stored        n=385809 p50=    61.0 p95=   109.0 p99=   155.0 max=263
+04:27:09   expected 420000 in window 385809
+04:27:45 Dung cac container da bat
+04:27:47 XONG

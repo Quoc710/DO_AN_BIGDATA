@@ -8,6 +8,7 @@ from pathlib import Path
 ap = argparse.ArgumentParser()
 ap.add_argument('--rates', default='1000'); ap.add_argument('--triggers', default='1000')
 ap.add_argument('--reps', type=int, default=1); ap.add_argument('--out', default='v2/ket-qua/muc3'); ap.add_argument('--no-warmup', action='store_true'); ap.add_argument('--engine', default='spark', choices=['spark', 'connect']); ap.add_argument('--diag', action='store_true'); ap.add_argument('--rep-start', type=int, default=1); ap.add_argument('--prefix', default='ST')
+ap.add_argument('--data', default='/opt/bench/loadgen/apache_500k.jsonl.gz')  # file du lieu trong la-bench; muc 8 dung HDFS khong lap
 a = ap.parse_args()
 OUT = Path(a.out); OUT.mkdir(parents=True, exist_ok=True)
 LOG = open(OUT / 'nhat-ky-chay.txt', 'a', encoding='utf-8')
@@ -141,7 +142,7 @@ def one_run(run_id, rate, trigger, analyze=True):
     stop = threading.Event(); th = threading.Thread(target=sampler, args=(run_id, stop), daemon=True); th.start()
     sh(['docker', 'exec', '-d', 'la-bench', 'python3', '/work/muc3/probe.py', '--index', IDX(run_id),
         '--out', f'/work/muc3/runs/{run_id}-probe.csv', '--stop-file', f'/work/muc3/runs/{run_id}.stop'])
-    r = bench('java', '-Xmx1g', '/opt/bench/loadgen/LoadGen.java', '--url', 'http://app:8080', '--file', '/opt/bench/loadgen/apache_500k.jsonl.gz',
+    r = bench('java', '-Xmx1g', '/opt/bench/loadgen/LoadGen.java', '--url', 'http://app:8080', '--file', a.data,
               '--rate', str(rate), '--run-id', run_id, '--path', '/logs-kafka', '--workers', '400', workdir='/work/muc3/runs', check=False, timeout=900)
     open(OUT / f'{run_id}-loadgen.txt', 'w', encoding='utf-8').write(r.stdout + r.stderr)
     stop.set()  # CPU chi lay trong luc chay tai

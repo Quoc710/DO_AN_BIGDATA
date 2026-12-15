@@ -1,0 +1,29 @@
+Da doc 700,000 dong tu /opt/bench/loadgen/hdfs_700k.jsonl.gz
+Lech dong ho so voi PostgreSQL: 1 ms (sai so do 1 ms) -> cong vao sent_ts: 0 ms (--sync-clock)
+Bat dau run_id=M8A2-goc-5000-r8: 5,000 log/s trong 90 giay = 450,000 log
+    5s  da gui 21,942  ok 21,884  loi 0  bo qua 3,058  worker dang ban 59/400
+   10s  da gui 46,941  ok 46,781  loi 0  bo qua 3,058  worker dang ban 161/400
+   15s  da gui 71,942  ok 71,745  loi 0  bo qua 3,058  worker dang ban 197/400
+   20s  da gui 96,942  ok 96,656  loi 0  bo qua 3,058  worker dang ban 286/400
+   25s  da gui 121,942  ok 121,747  loi 0  bo qua 3,058  worker dang ban 195/400
+   30s  da gui 146,942  ok 146,744  loi 0  bo qua 3,058  worker dang ban 198/400
+   35s  da gui 171,942  ok 171,679  loi 0  bo qua 3,058  worker dang ban 263/400
+   40s  da gui 196,941  ok 196,721  loi 0  bo qua 3,058  worker dang ban 220/400
+   45s  da gui 221,942  ok 221,723  loi 0  bo qua 3,058  worker dang ban 219/400
+   50s  da gui 246,941  ok 246,731  loi 0  bo qua 3,058  worker dang ban 210/400
+   55s  da gui 271,942  ok 271,695  loi 0  bo qua 3,058  worker dang ban 247/400
+   60s  da gui 296,942  ok 296,746  loi 0  bo qua 3,058  worker dang ban 196/400
+   65s  da gui 321,941  ok 321,718  loi 0  bo qua 3,058  worker dang ban 223/400
+   70s  da gui 346,941  ok 346,707  loi 0  bo qua 3,058  worker dang ban 234/400
+   75s  da gui 371,942  ok 371,712  loi 0  bo qua 3,058  worker dang ban 230/400
+   80s  da gui 396,942  ok 396,728  loi 0  bo qua 3,058  worker dang ban 214/400
+   85s  da gui 421,941  ok 421,706  loi 0  bo qua 3,058  worker dang ban 235/400
+
+===== TONG KET M8A2-goc-5000-r8 =====
+Tai dat (offered load) : 5,000 log/s, thuc te ban 5,000 log/s
+Tong so log can gui    : 450,000
+Gui di / OK / loi      : 446,942 / 446,942 / 0
+Bo qua (qua tai phia gui): 3,058   Trung khoa (409): 0
+Da ghi them 1 dong vao results.csv
+Danh sach log nhan 2xx: /work/muc3/runs/accepted-M8A2-goc-5000-r8.txt
+Metadata de tinh metrics: /work/muc3/runs/run-M8A2-goc-5000-r8.properties
